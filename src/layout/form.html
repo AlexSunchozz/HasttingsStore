@@ -1,0 +1,51 @@
+<!-- Figma 94:1898, 94:1921 -->
+<div class="modal hs-modal" tabindex="-1" id="hs-@@id" aria-labelledby="hs-@@id-heading">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content hs-modal__card">
+      <button type="button" class="btn-close hs-modal__close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      <div class="text-center">
+        <h2 id="hs-@@id-heading">@@heading</h2>
+        <p>@@copy</p>
+      </div>
+      <form data-hs-form="@@id">
+        <input
+          class="form-control"
+          type="text"
+          name="name"
+          autocomplete="name"
+          placeholder="Имя"
+          aria-label="Имя"
+          required
+        />
+        <input
+          class="form-control"
+          type="tel"
+          name="phone"
+          autocomplete="tel"
+          placeholder="Телефон"
+          aria-label="Телефон"
+          required
+          pattern="(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+"
+        />
+        <div class="form-check d-flex align-items-center">
+          <input class="form-check-input" id="hs-@@id-consent" type="checkbox" name="consent" required />
+          <label class="form-check-label" for="hs-@@id-consent">
+            Нажимая кнопку «Жду звонка», вы подтверждаете,<br />что ознакомлены с <a
+              data-hs-link
+              class="text-decoration-underline"
+              >политикой конфиденциальности</a
+            >
+            и соглашаетесь на получение маркетинговых рассылок
+          </label>
+        </div>
+        <div class="hs-modal__actions d-flex align-items-center">
+          <button type="submit" class="btn hs-button flex-grow-1">Жду звонка</button>
+          <div class="d-flex gap-2">
+            <a data-hs-link><img src="@@root/img/header/max-dark.svg" alt="MAX" /></a
+            ><a data-hs-link><img src="@@root/img/header/telegram-dark.svg" alt="Telegram" /></a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

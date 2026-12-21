@@ -1,0 +1,38 @@
+.hs-benefit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 8px;
+  background: white;
+
+  h3 {
+    @include text(subtitle);
+    margin: 0;
+    flex: 1 1 auto;
+  }
+
+  p {
+    @include text(body);
+    margin: 0;
+    color: $secondary-text;
+  }
+
+  @include media-breakpoint-up(md) {
+    padding: 24px;
+    border-radius: 16px;
+
+    h3 {
+      font-size: 22px;
+      line-height: 0.9;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    gap: 16px;
+
+    h3 {
+      font-size: 32px;
+    }
+  }
+}

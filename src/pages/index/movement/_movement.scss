@@ -1,0 +1,327 @@
+.hs-movement {
+  --hs-movement-gap: 16px;
+  --hs-movement-padding: 16px;
+
+  padding-block: 40px;
+
+  &__grid {
+    display: grid;
+    gap: var(--hs-movement-gap);
+    margin-block-start: 32px;
+  }
+
+  &__card {
+    position: relative;
+    isolation: isolate;
+    min-width: 0;
+    min-height: 214px;
+    padding: var(--hs-movement-padding);
+    border-radius: 8px;
+    background: $surface;
+
+    &--cardio {
+      min-height: 390px;
+    }
+
+    &--strength {
+      min-height: 280px;
+    }
+  }
+
+  &__content {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  &__heading {
+    @include metrics(map-get($type, subtitle));
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  &__links {
+    @include text(body);
+    display: grid;
+    gap: 12px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    color: inherit;
+    cursor: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: from-font;
+    text-underline-position: from-font;
+    transition: all ease 0.3s;
+
+    &[href] {
+      cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  // The card clips only its artwork. Text and focus rings stay in normal flow.
+  &__art,
+  &__crop {
+    position: absolute;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  &__art {
+    z-index: -1;
+    inset: 0;
+    border-radius: inherit;
+  }
+
+  &__crop {
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__card--cardio &__crop {
+    right: -16px;
+    bottom: -125px;
+    width: 343px;
+    height: 455px;
+
+    img {
+      left: -19.5%;
+      width: 132.88%;
+      object-fit: fill;
+    }
+  }
+
+  &__dial {
+    --hs-movement-dial-logo: url('../img/movement/brand.svg');
+
+    position: absolute;
+    right: 184.21px;
+    bottom: -48.79px;
+    width: 188.795px;
+    aspect-ratio: 1;
+    // Figma 94:1084 и 94:1308: прогрессивное размытие применяется только к кольцу.
+    background:
+      var(--hs-movement-dial-logo) 49.694% 54.393% / 29.676% auto no-repeat,
+      url('../img/movement/dial-blurred.png') center / contain no-repeat;
+  }
+
+  &__card--rehab &__crop {
+    right: -117px;
+    bottom: -129px;
+    width: 437px;
+    height: 239px;
+
+    img {
+      top: -2.09%;
+      left: -3.28%;
+      width: 93.06%;
+      height: 102.09%;
+      object-fit: fill;
+    }
+  }
+
+  &__card--trampoline &__crop {
+    right: -122px;
+    bottom: -24px;
+    width: 450px;
+    height: 222px;
+  }
+
+  &__orbit {
+    position: absolute;
+    top: 103.895px;
+    left: 366.635px;
+    width: 460.257px;
+    height: 354px;
+    background: url('../img/movement/orbit.svg') center / contain no-repeat;
+    transform: translate(-50%, -50%) rotate(-120.15deg);
+  }
+
+  &__card--strength &__crop {
+    right: -204px;
+    bottom: -45px;
+    width: 524px;
+    height: 257px;
+    transform: scaleX(-1);
+  }
+
+  &__card--professional &__crop {
+    right: -29px;
+    bottom: -24px;
+    width: 320px;
+    height: 158px;
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-movement-padding: 24px;
+    --hs-movement-cardio-height: 274px;
+    --hs-movement-cardio-inset: 31.96px;
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__card {
+      min-height: 310px;
+      border-radius: 16px;
+
+      &--cardio {
+        grid-column: span 2;
+        min-height: var(--hs-movement-cardio-height);
+      }
+    }
+
+    &__heading {
+      font-size: nth(map-get($type, title), 2);
+      line-height: 1.2;
+    }
+
+    &__links {
+      gap: 16px;
+      margin-block-start: 24px;
+      color: $secondary-text;
+      line-height: 1.24;
+      transition: all ease 0.3s;
+    }
+
+    &__card--cardio &__art {
+      // The tablet art grows with the featured card between its two sizes.
+      --hs-movement-cardio-art-width: calc(var(--hs-movement-cardio-height) * 1.11328);
+    }
+
+    &__card--cardio &__crop {
+      top: 0;
+      right: var(--hs-movement-cardio-inset);
+      bottom: auto;
+      width: calc(var(--hs-movement-cardio-height) * 0.98438);
+      height: var(--hs-movement-cardio-height);
+
+      img {
+        left: -16.67%;
+        width: 116.67%;
+        height: 115.36%;
+      }
+    }
+
+    &__dial {
+      --hs-movement-dial-logo: url('../img/movement/brand-tablet.svg');
+
+      top: calc(var(--hs-movement-cardio-height) * 0.46289);
+      right: calc(var(--hs-movement-cardio-inset) + var(--hs-movement-cardio-art-width) * 0.66877);
+      bottom: auto;
+      width: calc(var(--hs-movement-cardio-height) * 0.36874);
+    }
+
+    &__card--rehab &__crop {
+      right: -30px;
+      bottom: -74.249px;
+      width: 376px;
+      height: 266.249px;
+
+      img {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &__card--trampoline &__crop {
+      top: 54.955px;
+      right: auto;
+      bottom: auto;
+      left: 100px;
+      width: 384px;
+      height: 256px;
+    }
+
+    &__orbit {
+      top: 96.9525px;
+      left: 442.504px;
+      width: 354px;
+      background-image: url('../img/movement/orbit-tablet.svg');
+    }
+
+    &__card--strength &__crop {
+      top: 64px;
+      right: auto;
+      bottom: auto;
+      left: 189px;
+      width: 297px;
+      height: 297px;
+    }
+
+    &__card--professional &__crop {
+      top: 130px;
+      right: auto;
+      bottom: auto;
+      left: 164px;
+      width: 289px;
+      height: 202px;
+    }
+
+    &__card--trampoline &__crop img,
+    &__card--strength &__crop img,
+    &__card--professional &__crop img {
+      object-fit: cover;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-movement-gap: 20px;
+    --hs-movement-padding: 32px;
+    --hs-movement-cardio-height: 290px;
+    --hs-movement-cardio-inset: 32.15px;
+
+    padding-block: 64px;
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 128px;
+
+    &__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-block-start: 64px;
+    }
+
+    &__card--cardio {
+      grid-column: auto;
+      grid-row: span 2;
+      min-height: 640px;
+    }
+
+    &__card--cardio &__crop {
+      top: 175px;
+      right: auto;
+      left: 18px;
+      width: 504px;
+      height: 512px;
+    }
+
+    &__dial {
+      --hs-movement-dial-logo: url('../img/movement/brand.svg');
+
+      top: 412px;
+      right: auto;
+      left: -48px;
+      width: 188.795px;
+    }
+
+    &__orbit {
+      background-image: url('../img/movement/orbit-desktop.svg');
+    }
+  }
+}

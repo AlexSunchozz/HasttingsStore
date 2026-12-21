@@ -1,0 +1,36 @@
+<!-- Figma 94:693 / 743 / 1035 / 994 / 953 / 875. С md фото уходит вправо. -->
+<section class="hs-about" id="hs-about" aria-labelledby="hs-about-title">
+  <div class="hs-wrap hs-about__inner">
+    <div class="hs-about__content d-flex flex-column">
+      <div>
+        <h2 class="hs-title" id="hs-about-title">
+          Спортивное оборудование <span class="hs-accent">Hasttings</span> напрямую от производителя
+        </h2>
+        <p class="hs-about__subtitle">По ценам ниже, чем на маркетплейсах</p>
+      </div>
+      <ul class="hs-about__list d-flex flex-column">
+        <li>Эксклюзивный дистрибьютор Spirit и Xterra</li>
+        <li>Официальная гарантия и собственный сервис</li>
+        <li>Подбор под ваш бюджет за 15 минут</li>
+      </ul>
+      <div class="hs-about__actions d-flex flex-column flex-md-row flex-wrap">
+        <button class="hs-button" data-bs-toggle="modal" data-bs-target="#hs-call">Подобрать оборудование</button>
+        <button class="hs-button hs-button--secondary" data-hs-panel="catalog">Перейти в каталог</button>
+      </div>
+    </div>
+    <div class="hs-about__media">
+      <picture>
+        <source media="(min-width:768px)" srcset="@@root/img/about/fusion-desktop.png" />
+        <img
+          class="hs-about__image"
+          src="@@root/img/about/fusion-mobile.png"
+          alt="Беговая дорожка Hasttings Fusion"
+          width="358"
+          height="280"
+          loading="lazy"
+        />
+      </picture>
+      <div class="hs-about__model">@@include('ui/model/model.html',{"name":"Fusion","modifier":""})</div>
+    </div>
+  </div>
+</section>

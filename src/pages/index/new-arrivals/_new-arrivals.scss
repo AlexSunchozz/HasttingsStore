@@ -1,0 +1,51 @@
+.hs-new-arrivals {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background-color: $artwork-charcoal;
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset-block-start: -20px;
+    inset-inline-start: calc(50% + 235px);
+    width: 896px;
+    height: max(533px, calc(100% + 65px));
+    background:
+      linear-gradient(#0000008c, #0000008c),
+      url('../img/new-arrivals/background.png') center top / 100.04% 116.58% no-repeat;
+    filter: blur(19px);
+    transform: translateX(-50%);
+    content: '';
+  }
+
+  .hs-title,
+  .hs-featured-products__navigation {
+    color: $white;
+  }
+
+  .hs-featured-products__card {
+    background: $white;
+  }
+
+  .hs-featured-products__media {
+    background: $surface;
+  }
+
+  @include media-breakpoint-up(md) {
+    background-color: $surface;
+
+    &::before {
+      // До 1440 px фон сохраняет смещение от левого края, как в макетах.
+      inset-inline-start: max(-40px, -40px);
+      width: max(1520px, calc(100% + 80px));
+      height: max(905px, calc(100% + 56px));
+      transform: none;
+    }
+
+    .hs-featured-products__price {
+      // В Figma строка цены высотой 29,76 px перекрывает следующую на 2 px.
+      line-height: 27.76px;
+    }
+  }
+}

@@ -1,0 +1,46 @@
+html {
+  // prettier-ignore
+  font-size: 16PX;
+  @media (max-width: 389.98px) {
+    // prettier-ignore
+    font-size: max(4.102564vw, 13.128205PX);
+  }
+  @media (min-width: 1920px) {
+    font-size: calc(100vw / 120);
+  }
+}
+body {
+  overflow-wrap: anywhere;
+}
+.hs-page .btn-close {
+  --bs-btn-close-opacity: 1;
+  --bs-btn-close-hover-opacity: 0.7;
+}
+@media (hover: hover) {
+  .hs-page :is(a, button, [role='button']):not(:disabled, [aria-disabled='true'], .disabled) {
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 0.2s ease-out;
+    }
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+.hs-wrap {
+  width: 100%;
+  max-width: 1440px;
+  padding-inline: var(--hs-gutter);
+  margin-inline: auto;
+}
+.hs-plain {
+  background: none;
+  border: 0;
+  color: inherit;
+  padding: 0;
+  text-decoration: none;
+}
+.hs-plain:focus-visible,
+.hs-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

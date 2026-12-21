@@ -1,0 +1,96 @@
+<!-- Figma 93:3170, 94:663, 93:3039. Одна панель для исходного и закреплённого меню. -->
+<header class="hs-header" data-hs-header>
+  <div class="hs-top">
+    <div class="hs-wrap d-flex align-items-center">
+      <span class="d-md-none">Официальный магазин производителя</span>
+      <span class="d-none d-md-inline">Москва, Кировоградская, 11 к1</span>
+      <span class="d-none d-md-inline">Доставка по России</span>
+      <div class="hs-top__contacts ms-auto d-flex align-items-center">
+        <a href="tel:+74993021590">+7 499 302-15-90</a>
+        <div class="d-none d-md-flex align-items-center gap-3">
+          <button
+            class="hs-plain text-decoration-underline"
+            type="button"
+            data-bs-toggle="modal"
+            data-bs-target="#hs-call"
+          >
+            Заказать звонок
+          </button>
+          <div class="d-flex gap-2">
+            <a data-hs-link><img src="@@root/img/header/max.svg" alt="MAX" /></a
+            ><a data-hs-link><img src="@@root/img/header/telegram.svg" alt="Telegram" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hs-header__bar">
+    <div class="hs-wrap hs-header__row d-flex">
+      @@include('layout/header-logo.html')
+      <div class="hs-header__panel offcanvas-xl offcanvas-start" id="hs-menu" tabindex="-1" aria-label="Меню сайта">
+        <div class="hs-header__panel-head offcanvas-header">
+          @@include('layout/header-logo.html')
+          <button
+            class="hs-plain hs-header__close ms-auto"
+            type="button"
+            data-bs-dismiss="offcanvas"
+            data-bs-target="#hs-menu"
+            aria-label="Закрыть меню"
+          ></button>
+        </div>
+        <div class="hs-header__body offcanvas-body">
+          @@include('layout/search.html')
+          <nav class="hs-header__nav" aria-label="Основная навигация">
+            <button class="hs-plain" type="button" data-hs-panel="catalog">Каталог</button>
+            <a data-hs-link>Домашний спортзал</a>
+            <button class="hs-plain" type="button" data-hs-panel="business">Для бизнеса</button>
+            <a data-hs-link>Бренды</a><a data-hs-link>Блог</a>
+            <a class="hs-plain" href="#hs-about">О компании</a>
+            <a class="hs-plain" href="#hs-footer-contacts">Контакты</a>
+          </nav>
+          <div class="hs-header__contacts">
+            <span class="d-flex align-items-center"><img src="@@root/img/header/pin.svg" alt="" />Москва, Кировоградская, 11 к1</span>
+            <a href="tel:+74993021590">+7 499 302-15-90</a
+            ><button class="hs-plain text-decoration-underline" type="button" data-hs-modal="#hs-call">
+              Заказать звонок
+            </button>
+            <div class="d-flex gap-2">
+              <a data-hs-link><img src="@@root/img/header/max-dark.svg" alt="MAX" /></a
+              ><a data-hs-link><img src="@@root/img/header/telegram-dark.svg" alt="Telegram" /></a>
+            </div>
+          </div>
+          @@include('layout/catalog.html')
+          <div class="hs-header__flyout hs-header__flyout--business collapse" id="hs-business" data-hs-view="business">
+            <div class="hs-header__business">
+              <a data-hs-link>Профессиональное оборудование</a>
+              <a data-hs-link>Реабилитационное оборудование для бизнеса</a>
+              <a data-hs-link>Оснащение спортивных залов</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hs-header__tools d-flex ms-auto gap-3">
+        <button
+          class="hs-plain d-xl-none"
+          aria-label="Заказать звонок"
+          data-bs-toggle="modal"
+          data-bs-target="#hs-call"
+        >
+          <img src="@@root/img/header/phone.svg" alt="" />
+        </button>
+        <button class="hs-plain hs-header__search" aria-label="Поиск" data-hs-panel="search"></button>
+        <a class="hs-header__cart" aria-label="Корзина" data-hs-link></a>
+        <a class="hs-header__profile" aria-label="Профиль" data-hs-link></a>
+        <button class="hs-plain hs-header__toggle d-xl-none" aria-label="Меню" data-hs-panel="menu"></button>
+      </div>
+    </div>
+  </div>
+  <nav class="hs-dock d-flex d-md-none" aria-label="Быстрый доступ">
+    <a class="hs-plain" href="#hs-top"><img src="@@root/img/header/home.svg" alt="" />Главная</a>
+    <button class="hs-plain" type="button" data-hs-panel="catalog"><img src="@@root/img/header/catalog.svg" alt="" />Каталог</button>
+    <button class="hs-plain" data-hs-panel="search"><img src="@@root/img/header/find.svg" alt="" />Поиск</button>
+    <a class="hs-plain" data-hs-link><img src="@@root/img/header/basket.svg" alt="" />Корзина</a>
+    <a class="hs-plain" data-hs-link><img src="@@root/img/header/person.svg" alt="" />Профиль</a>
+  </nav>
+</header>
+@@loop('layout/form.html','data/forms.json')

@@ -1,0 +1,10 @@
+import initCore from './core.js';
+import initHero from '../pages/index/hero/hero.js';
+import initFeaturedProducts from '../pages/index/featured-products/featured-products.js';
+import initSpecialOffers from '../pages/index/special-offers/special-offers.js';
+import initJournal from '../pages/index/journal/journal.js';
+initCore();
+initHero();
+initFeaturedProducts();
+initSpecialOffers();
+initJournal();

@@ -1,0 +1,182 @@
+.hs-distributor {
+  padding-block: 40px;
+  background: $artwork-charcoal;
+  color: $white;
+
+  &__title {
+    text-transform: uppercase;
+  }
+
+  &__brands {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 32px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    --hs-distributor-outline-opacity: 0.603448;
+
+    position: relative;
+    min-block-size: 70px;
+    border-radius: 9.655px;
+
+    &::before {
+      position: absolute;
+      inset: 0;
+      padding: 1px;
+      border-radius: inherit;
+      background: url('../img/distributor/card-outline.svg') center / 100% 100%;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      opacity: var(--hs-distributor-outline-opacity);
+      pointer-events: none;
+      content: '';
+    }
+
+    &--hasttings {
+      --hs-distributor-outline-opacity: 0.487294;
+
+      grid-column: 1 / -1;
+      min-block-size: 57px;
+      border-radius: 7.797px;
+    }
+
+    &--ufc {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__hasttings,
+  &__spirit {
+    display: block;
+    max-inline-size: 100%;
+
+    img {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
+  }
+
+  &__hasttings {
+    inline-size: 214px;
+    translate: 0 -0.734px;
+  }
+
+  &__spirit {
+    inline-size: 104px;
+    translate: -0.5px 1.5px;
+  }
+
+  &__xterra {
+    display: block;
+    inline-size: 77px;
+    max-inline-size: 100%;
+    block-size: auto;
+    translate: -0.5px 0.5px;
+  }
+
+  &__ufc {
+    display: block;
+    inline-size: 88.103px;
+    block-size: auto;
+  }
+
+  &__badge {
+    @include metrics(map-get($type, button));
+
+    position: absolute;
+    inset-block-end: calc(100% - 14px);
+    inset-inline-start: 15px;
+    max-inline-size: calc(100% - 30px);
+    margin: 0;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: $white;
+    color: $ink;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  @include media-breakpoint-up(md) {
+    background: $ink;
+
+    &__card {
+      --hs-distributor-outline-opacity: 1;
+
+      min-block-size: 116px;
+      border-radius: 16px;
+
+      &--hasttings,
+      &--ufc {
+        grid-column: auto;
+      }
+    }
+
+    &__hasttings {
+      inline-size: min(calc(100% - 34px), 440px);
+      aspect-ratio: 440 / 46;
+      overflow: clip;
+      translate: none;
+    }
+
+    &__spirit {
+      inline-size: 196px;
+      translate: 0 -0.81px;
+    }
+
+    &__xterra {
+      inline-size: 126px;
+      translate: none;
+    }
+
+    &__ufc {
+      inline-size: 146px;
+    }
+
+    &__badge {
+      inset-block-end: calc(100% - 16px);
+      inset-inline-start: calc(50% + 0.5px);
+      min-inline-size: 133px;
+      padding: 8px 16px;
+      font-size: 16px;
+      translate: -50%;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding-block: 64px;
+
+    &__brands {
+      grid-template-columns: minmax(0, 1fr) repeat(3, 210px);
+      gap: 20px;
+    }
+
+    &__spirit {
+      inline-size: 176px;
+      translate: none;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 100px;
+
+    &__brands {
+      margin-block-start: 64px;
+    }
+  }
+
+  @media (min-width: 1440px) {
+    // At 1440, the original Figma vector extends past its 440 × 46 frame.
+    &__hasttings {
+      position: relative;
+    }
+
+    &__spirit {
+      inline-size: 172px;
+    }
+  }
+}

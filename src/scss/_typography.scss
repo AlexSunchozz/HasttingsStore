@@ -1,0 +1,7 @@
+.hs-title {
+  margin: 0;
+  @include text(title);
+}
+.hs-accent {
+  color: var(--hs-brand);
+}

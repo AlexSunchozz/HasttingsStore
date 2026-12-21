@@ -1,0 +1,48 @@
+<!-- Figma: 125:2632 (390), 125:2578 (576), 125:2551 (768), 125:2524 (992), 125:2497 (1200), 125:2443 (1440). -->
+<section class="hs-equipment-selection" aria-labelledby="hs-equipment-selection-title">
+  <div class="hs-wrap hs-equipment-selection__inner">
+    <div class="hs-equipment-selection__intro d-flex flex-column">
+      <h2 class="hs-title" id="hs-equipment-selection-title">
+        <span>Подберём оборудование</span> <span class="hs-accent">или&nbsp;спроектируем зал</span>
+      </h2>
+      <p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>
+    </div>
+    <form class="hs-equipment-selection__form d-flex flex-column" data-hs-form="equipment-selection" method="post">
+      <div class="hs-equipment-selection__contacts d-flex flex-column flex-md-row">
+        <input class="form-control" type="text" name="name" autocomplete="name" placeholder="Имя" aria-label="Имя" required />
+        <input
+          class="form-control"
+          type="tel"
+          name="phone"
+          autocomplete="tel"
+          placeholder="Телефон"
+          aria-label="Телефон"
+          pattern="(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+"
+          required
+        />
+      </div>
+      <textarea
+        class="form-control hs-equipment-selection__comment"
+        name="comment"
+        rows="3"
+        aria-label="Что нужно подобрать?"
+        placeholder="Что&nbsp;нужно подобрать?&#10;Например: беговая дорожка для&nbsp;квартиры или&nbsp;комплект оборудования для&nbsp;зала"
+      ></textarea>
+      <div class="form-check hs-equipment-selection__consent d-flex">
+        <input class="form-check-input" id="hs-equipment-selection-consent" type="checkbox" name="consent" required />
+        <label class="form-check-label" for="hs-equipment-selection-consent">
+          Нажимая кнопку «Подобрать оборудование», вы подтверждаете, что ознакомлены с
+          <a class="text-decoration-underline" data-hs-link>политикой конфиденциальности</a>
+          и&nbsp;соглашаетесь на&nbsp;получение маркетинговых рассылок
+        </label>
+      </div>
+      <div class="hs-equipment-selection__actions d-flex flex-wrap align-items-center">
+        <button type="submit" class="hs-button hs-equipment-selection__submit">Подобрать оборудование</button>
+        <div class="hs-equipment-selection__messengers d-none d-md-flex gap-2">
+          <a class="hs-plain" data-hs-link><img src="@@root/img/header/max.svg" width="24" height="24" alt="MAX" loading="lazy" /></a>
+          <a class="hs-plain" data-hs-link><img src="@@root/img/header/telegram.svg" width="24" height="24" alt="Telegram" loading="lazy" /></a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>

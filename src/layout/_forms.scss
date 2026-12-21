@@ -1,0 +1,67 @@
+.hs-modal {
+  --bs-modal-width: 439px;
+  &__card {
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(133.885deg, $surface 37.742%, $light-line 86.906%);
+    padding: 24px;
+    gap: 30px;
+  }
+  &__close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+  }
+  h2 {
+    padding-inline: 8px;
+    @include text(h4);
+    margin: 0 0 16px;
+  }
+  p {
+    margin: 0;
+    @include text(body);
+    letter-spacing: -0.02em;
+    color: $secondary-text;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .form-control {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    min-width: 0;
+  }
+  label a[data-hs-link] {
+    color: inherit;
+  }
+  .form-check {
+    padding: 0;
+    margin: 0;
+    gap: 12px;
+  }
+  .form-check-label {
+    font-size: 12px;
+    line-height: 1;
+  }
+  .form-check-input {
+    margin: 0;
+    border: 0;
+    border-radius: 4px;
+    &:checked {
+      background-color: $brand;
+    }
+    flex: 0 0 16px;
+    height: 16px;
+  }
+  &__actions {
+    gap: 20px;
+    img {
+      width: 24px;
+    }
+  }
+}

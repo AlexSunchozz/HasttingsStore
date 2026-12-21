@@ -1,0 +1,193 @@
+.hs-official-store {
+  padding-block: 40px;
+  background: $surface;
+
+  &__inner {
+    display: grid;
+    gap: 24px;
+  }
+
+  &__content,
+  &__details {
+    min-width: 0;
+    gap: 24px;
+  }
+
+  &__title {
+    text-transform: uppercase;
+  }
+
+  &__description {
+    @include text(body);
+
+    margin: 8px 0 0;
+    color: $secondary-text;
+  }
+
+  &__benefits {
+    @include metrics(map-get($type, medium));
+
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    color: $secondary-text;
+    line-height: 24px;
+    list-style: none;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+
+      &::before {
+        flex: none;
+        width: 20px;
+        height: 20px;
+        background: url('../img/about/check.svg') center / contain no-repeat;
+        content: '';
+      }
+    }
+  }
+
+  &__catalog {
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 24px;
+  }
+
+  &__photo {
+    position: relative;
+    min-width: 0;
+    aspect-ratio: 358 / 240;
+    overflow: clip;
+    border-radius: 8px;
+
+    img {
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-start: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-official-store-angle: 124.151428deg;
+
+    background: linear-gradient(var(--hs-official-store-angle), $surface 37.742%, $light-line 86.906%);
+
+    &__inner,
+    &__details {
+      gap: 32px;
+    }
+
+    &__content {
+      gap: 48px;
+    }
+
+    &__description {
+      margin-top: 16px;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    &__benefits {
+      @include metrics(map-get(map-get($type-steps, lg), benefit));
+
+      grid-template-columns: repeat(2, minmax(0, max-content));
+      grid-template-rows: repeat(2, auto);
+      grid-auto-flow: column;
+      gap: 16px 41px;
+
+      li::before {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    &__catalog {
+      line-height: 1.3;
+    }
+
+    &__photo {
+      aspect-ratio: 670 / 511;
+      border-radius: 16px;
+
+      // Кадр Figma на 768–1440 использует увеличенный исходник со смещением.
+      img {
+        inset-block-start: -63.17%;
+        inset-inline-start: -5.67%;
+        width: 123.28%;
+        height: 242.44%;
+        object-fit: fill;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-official-store-angle: 145.84618deg;
+
+    padding-block: 0 64px;
+
+    &__edge {
+      position: relative;
+      max-width: 100%;
+      height: 40px;
+      margin: 0 auto 64px;
+      overflow: clip;
+
+      &::before {
+        position: absolute;
+        inset-block-end: 0;
+        left: 0;
+        width: 1482.002px;
+        height: 187px;
+        background: url('../img/official-store/edge.svg') center / contain no-repeat;
+        transform: scaleX(-1);
+        content: '';
+      }
+    }
+
+    &__inner {
+      grid-template-columns: 506px minmax(0, 1fr);
+      align-items: start;
+      gap: 0;
+    }
+
+    &__description {
+      max-width: 466px;
+    }
+
+    &__catalog {
+      width: 224px;
+      align-self: flex-start;
+    }
+
+    &__photo {
+      justify-self: end;
+      width: 100%;
+      max-width: 670px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-official-store-angle: 147.000061deg;
+
+    padding-bottom: 80px;
+
+    &__edge {
+      margin-bottom: 80px;
+    }
+
+    &__inner {
+      align-items: center;
+    }
+  }
+
+  @media (min-width: 1440px) {
+    --hs-official-store-angle: 150.07069deg;
+  }
+}

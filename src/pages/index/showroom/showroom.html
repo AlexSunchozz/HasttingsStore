@@ -1,0 +1,29 @@
+<!-- Figma 125:1494, 125:1521, 125:1551, 125:1581, 125:1611, 125:1636 -->
+<section class="hs-showroom" aria-labelledby="hs-showroom-title">
+  <div class="hs-wrap hs-showroom__layout">
+    <div class="hs-showroom__intro">
+      <h2 class="hs-title" id="hs-showroom-title">Попробуйте <br class="d-md-none d-xl-inline" /><span class="hs-accent">перед&nbsp;покупкой</span></h2>
+      <p>Не&nbsp;выбирайте тренажёр только по&nbsp;характеристикам. Приезжайте в&nbsp;шоурум Hasttings, протестируйте разные модели и&nbsp;сравните их&nbsp;в&nbsp;работе.</p>
+    </div>
+    <p class="hs-showroom__address d-flex align-items-center">
+      <img src="@@root/img/header/pin.svg" width="24" height="24" alt="" />
+      <span>Москва, Кировоградская, 11&nbsp;к1</span>
+    </p>
+    <div class="hs-showroom__map" role="region" aria-label="Карта проезда к шоуруму">
+      <iframe
+        class="hs-showroom__map-frame"
+        src="https://yandex.ru/map-widget/v1/?lang=ru_RU&amp;scroll=false&amp;source=constructor-api&amp;um=constructor%3Ab76037d25247c6f7aa0b9d730ecec4c9a903d23ed4e8eb001985d05e282dff3c"
+        title="Яндекс Карта проезда к шоуруму Hasttings"
+        loading="lazy"
+        allow="geolocation"
+      ></iframe>
+    </div>
+    <a class="hs-button hs-showroom__directions" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~Москва%2C%20Кировоградская%20улица%2C%2011к1">Как&nbsp;добраться</a>
+    <ul class="hs-showroom__benefits list-unstyled">
+      @@include('ui/benefit-card/benefit-card.html',{"title":"Протестировать оборудование","copy":"Оценить тренажёр в&nbsp;работе до&nbsp;покупки"})
+      @@include('ui/benefit-card/benefit-card.html',{"title":"Сравнить <span>модели</span>","copy":"Попробовать несколько вариантов и&nbsp;выбрать подходящий"})
+      @@include('ui/benefit-card/benefit-card.html',{"title":"Получить консультацию","copy":"Задать вопросы по&nbsp;характеристикам и&nbsp;подбору оборудования"})
+      @@include('ui/benefit-card/benefit-card.html',{"title":"Просторный шоурум <span>в&nbsp;Москве</span>","copy":"Удобное расположение, актуальные модели, помощь наших специалистов."})
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,11 @@
+:root {
+  --hs-brand: #{$brand};
+  --hs-gutter: 16px;
+  --hs-dock: 62px;
+  @include media-breakpoint-up(lg) {
+    --hs-gutter: 24px;
+  }
+  @include media-breakpoint-up(xl) {
+    --hs-gutter: 40px;
+  }
+}

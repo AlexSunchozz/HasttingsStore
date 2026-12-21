@@ -1,0 +1,23 @@
+.hs-button {
+  &.btn {
+    --bs-btn-hover-color: #{$ink};
+    --bs-btn-active-color: #{$ink};
+    --bs-btn-hover-bg: var(--hs-brand);
+    --bs-btn-active-bg: var(--hs-brand);
+  }
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 0;
+  padding: 12px 24px;
+  background: $brand;
+  color: $ink;
+  border-radius: 8px;
+  text-decoration: none;
+  @include text(button);
+  &--secondary {
+    background: white;
+    box-shadow: inset 0 0 0 1px $line;
+  }
+}

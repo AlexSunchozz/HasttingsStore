@@ -1,0 +1,182 @@
+.hs-about {
+  background: $surface;
+  overflow: clip;
+  scroll-margin-top: 76px;
+  &__inner {
+    position: relative;
+    isolation: isolate;
+    padding-top: 40px;
+  }
+  &__content {
+    gap: 24px;
+    max-width: 862px;
+  }
+  &__subtitle {
+    margin: 16px 0 0;
+    background: linear-gradient(var(--hs-title-angle, 100.659deg), #504f4f -1.632%, #d0d0d0 105.88%);
+    background-clip: text;
+    color: transparent;
+    @include text(subtitle);
+  }
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+    color: $secondary-text;
+    @include text(benefit);
+    li {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 24px;
+      &::before {
+        content: '';
+        background: url('../img/about/check.svg') center/contain no-repeat;
+        flex: none;
+        width: 20px;
+        height: 20px;
+      }
+    }
+  }
+  &__actions {
+    gap: 8px;
+  }
+  &__media {
+    position: relative;
+    margin-top: 24px;
+    background: url('../img/about/ring.svg') center bottom/383px auto no-repeat;
+  }
+  &__image {
+    display: block;
+    width: 358px;
+    height: 280px;
+    max-width: 100%;
+    margin: auto;
+    object-fit: contain;
+  }
+  &__model {
+    position: absolute;
+    right: 8px;
+    top: 140px;
+  }
+  @include media-breakpoint-up(sm) {
+    --hs-title-angle: 105.96deg;
+    &__media {
+      background-image: url('../img/about/ring-sm.svg');
+    }
+  }
+  @include media-breakpoint-up(md) {
+    --hs-title-angle: 102.681deg;
+    --hs-surface-angle: 137.19deg;
+    background: linear-gradient(var(--hs-surface-angle), $surface 37.742%, $light-line 86.906%);
+    &__inner {
+      min-height: 611px;
+      padding-bottom: 40px;
+    }
+    &__subtitle {
+      margin-top: 8px;
+      max-width: 428px;
+    }
+    &__list {
+      gap: 16px;
+      max-width: 461px;
+      li::before {
+        width: 24px;
+        height: 24px;
+      }
+    }
+    &__actions {
+      gap: 12px;
+      max-width: 461px;
+    }
+    &__media {
+      position: absolute;
+      inset: 0 var(--hs-gutter);
+      margin: 0;
+      background: none;
+      pointer-events: none;
+    }
+    &__image {
+      position: absolute;
+      right: -148px;
+      top: 102px;
+      width: 575px;
+      height: 509px;
+      max-width: none;
+      z-index: -1;
+    }
+    &__model {
+      right: 0;
+      top: 333px;
+      pointer-events: auto;
+    }
+  }
+  @include media-breakpoint-up(lg) {
+    --hs-title-angle: 101.138deg;
+    --hs-surface-angle: 141.57deg;
+    &__inner {
+      padding-block: 64px;
+      min-height: 676px;
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 1440px;
+        height: 40px;
+        background: url('../img/about/edge.svg') center/contain no-repeat;
+        pointer-events: none;
+      }
+    }
+    &__content {
+      gap: 32px;
+    }
+    &__image {
+      top: 109px;
+      width: 731px;
+      height: 647px;
+      right: -244px;
+    }
+    &__model {
+      top: 353px;
+    }
+  }
+  @include media-breakpoint-up(xl) {
+    --hs-surface-angle: 146.738deg;
+    &__inner {
+      padding-block: 128px;
+    }
+    &__content {
+      gap: 48px;
+    }
+    &__image {
+      top: 28px;
+      right: -270px;
+    }
+    &__model {
+      top: 203px;
+    }
+  }
+  @include media-breakpoint-up(xxl) {
+    --hs-surface-angle: 151.339deg;
+    // Фото и плашка привязаны к секции, текст и нижний декор остаются в центре.
+    position: relative;
+    &__inner {
+      position: static;
+      &::after {
+        left: 0;
+        margin-inline: auto;
+      }
+    }
+    &__media {
+      right: 0;
+    }
+    &__image {
+      right: 0;
+    }
+    &__model {
+      right: 75.516px;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<!-- Figma: 113:2914 (390), 113:2847 (576), 113:2725 (768), 113:2641 (992), 113:2473 (1200), 113:2389 (1440). -->
+<section class="hs-featured-products hs-new-arrivals" aria-labelledby="hs-new-arrivals-title" data-hs-featured-products>
+  <div class="hs-wrap hs-featured-products__header d-flex align-items-center justify-content-between">
+    <h2 class="hs-title" id="hs-new-arrivals-title">Новинки</h2>
+    <div class="hs-featured-products__navigation d-none d-md-flex">
+      <button class="hs-plain hs-featured-products__arrow hs-featured-products__arrow--prev" type="button" aria-label="Предыдущие товары" data-hs-featured-prev disabled></button>
+      <button class="hs-plain hs-featured-products__arrow" type="button" aria-label="Следующие товары" data-hs-featured-next disabled></button>
+    </div>
+  </div>
+  <div class="hs-wrap hs-featured-products__rail">
+    <div class="swiper hs-featured-products__slider" data-hs-featured-slider>
+      <div class="swiper-wrapper">
+        @@loop('pages/index/featured-products/product.html','data/new-arrivals.json')
+      </div>
+    </div>
+  </div>
+</section>

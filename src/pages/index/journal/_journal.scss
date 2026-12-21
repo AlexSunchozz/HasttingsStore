@@ -1,0 +1,215 @@
+.hs-journal {
+  position: relative;
+  padding-block: 40px;
+  background: $white;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'intro' 'rail' 'all';
+    row-gap: 32px;
+    padding-inline: 0;
+  }
+
+  &__intro {
+    grid-area: intro;
+    gap: 8px;
+    margin-inline: var(--hs-gutter);
+
+    p {
+      @include text(body);
+      margin: 0;
+      color: $secondary-text;
+    }
+  }
+
+  &__all {
+    grid-area: all;
+    min-height: 40px;
+    margin-inline: var(--hs-gutter);
+    padding-block: 8px;
+    background: $surface;
+    line-height: 24px;
+  }
+
+  &__rail {
+    grid-area: rail;
+    width: 100%;
+    padding-inline: var(--hs-gutter);
+    column-gap: 12px;
+    overflow: clip;
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    &:not(.swiper-initialized) .swiper-wrapper {
+      gap: inherit;
+    }
+  }
+
+  &__slide {
+    display: flex;
+    width: 309px;
+    height: auto;
+
+    &--home-kit,
+    &--home-space-alt {
+      width: 358px;
+    }
+  }
+
+  &__card {
+    width: 100%;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    background: $surface;
+  }
+
+  &__media {
+    position: relative;
+    height: 216px;
+    overflow: clip;
+    border-radius: 8px;
+    background: $white;
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__slide--home-space &__media {
+    border-radius: 4px;
+  }
+
+  &__copy {
+    flex: 1;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px;
+
+    h3 {
+      @include metrics(map-get($type, subtitle));
+      margin: 0;
+    }
+
+    time {
+      @include text(small);
+      color: $secondary-text;
+      line-height: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__inner {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: 'intro all' 'rail rail';
+      column-gap: 16px;
+    }
+
+    &__intro {
+      margin-inline-end: 0;
+
+      p {
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+    }
+
+    &__all {
+      align-self: start;
+      min-width: 135px;
+      margin-inline-start: 0;
+      line-height: 1.3;
+    }
+
+    &__rail {
+      column-gap: 16px;
+    }
+
+    &__slide {
+      width: 325px;
+    }
+
+    &__card {
+      gap: 30px;
+      padding-bottom: 24px;
+      border-radius: 16px;
+    }
+
+    &__media,
+    &__slide--home-space &__media {
+      height: 225px;
+      border-radius: 12px;
+    }
+
+    // Размеры и смещения слоёв Media / Image внутри кадра 309 × 225.
+    &__media img {
+      top: -5px;
+      height: 309px;
+    }
+
+    &__slide--exercise-bike img {
+      top: -26px;
+      height: 347px;
+    }
+
+    &__slide--home-kit img {
+      top: -9px;
+      left: -28px;
+      width: 366px;
+      height: 244px;
+      max-width: none;
+    }
+
+    &__slide--home-space-alt img {
+      top: -18px;
+      height: 333px;
+    }
+
+    &__copy {
+      gap: 16px;
+      padding: 0 16px;
+
+      h3 {
+        @include text(h4);
+      }
+
+      time {
+        line-height: 1.3;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding-block: 64px;
+
+    &__inner {
+      row-gap: 64px;
+    }
+
+    &__rail {
+      column-gap: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 128px;
+
+    // Белая кромка из макета лежит поверх предыдущей секции.
+    &::before {
+      content: '';
+      position: absolute;
+      inset: auto 0 100%;
+      height: 40px;
+      background: url('../img/journal/edge.svg') right -5px bottom / 1450px 40px no-repeat;
+      pointer-events: none;
+    }
+  }
+}

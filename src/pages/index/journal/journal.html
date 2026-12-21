@@ -1,0 +1,15 @@
+<!-- Figma: 125:2415 (390), 125:2387 (576), 125:2347 (768), 125:2227 (992), 125:2147 (1200), 125:2106 (1440). -->
+<section class="hs-journal" aria-labelledby="hs-journal-title">
+  <div class="hs-wrap hs-journal__inner">
+    <div class="hs-journal__intro d-flex flex-column">
+      <h2 class="hs-title" id="hs-journal-title">Журнал <span class="hs-accent">Hasttings</span></h2>
+      <p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>
+    </div>
+    <div class="swiper hs-journal__rail" data-hs-journal-slider role="region" aria-label="Статьи журнала">
+      <div class="swiper-wrapper">
+        @@loop('pages/index/journal/article.html','data/journal.json')
+      </div>
+    </div>
+    <a class="hs-button hs-button--secondary hs-journal__all" data-hs-link>Все статьи</a>
+  </div>
+</section>

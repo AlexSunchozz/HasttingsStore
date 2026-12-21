@@ -1,0 +1,20 @@
+@mixin metrics($values, $previous: ()) {
+  @each $property in font-family, font-size, line-height, font-weight, letter-spacing {
+    $i: index((font-family, font-size, line-height, font-weight, letter-spacing), $property);
+    @if length($previous) ==0 or nth($previous, $i) !=nth($values, $i) {
+      #{$property}: nth($values, $i);
+    }
+  }
+}
+@mixin text($name) {
+  $values: map-get($type, $name);
+  @include metrics($values);
+  @each $bp, $step in $type-steps {
+    @if map-has-key($step, $name) {
+      @include media-breakpoint-up($bp) {
+        @include metrics(map-get($step, $name), $values);
+      }
+      $values: map-get($step, $name);
+    }
+  }
+}

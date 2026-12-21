@@ -1,0 +1,171 @@
+.hs-equipment-selection {
+  padding-block: 40px;
+  background-color: $newsletter;
+  color: $white;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  &__intro {
+    gap: 8px;
+
+    p {
+      @include text(body);
+      margin: 0;
+    }
+  }
+
+  &__form,
+  &__contacts,
+  &__actions {
+    gap: 16px;
+  }
+
+  .form-control {
+    @include text(body);
+    min-width: 0;
+    min-height: 40px;
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 8px;
+
+    &::placeholder {
+      color: rgba($text-primary, 0.5);
+      opacity: 1;
+    }
+  }
+
+  .form-control#{&}__comment {
+    @include text(small);
+    min-height: 92px;
+    padding: 16px;
+    line-height: 20px;
+    overflow-wrap: anywhere;
+    resize: vertical;
+
+    @supports (field-sizing: content) {
+      field-sizing: content;
+      resize: none;
+    }
+  }
+
+  &__consent.form-check {
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+
+    .form-check-input {
+      flex: 0 0 16px;
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      border: 0;
+      border-radius: 4px;
+
+      &:checked {
+        background-color: $brand;
+      }
+    }
+
+    .form-check-label {
+      @include text(caption);
+      max-width: 638px;
+    }
+
+    a {
+      color: inherit;
+    }
+  }
+
+  &__submit {
+    width: 100%;
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 24px;
+  }
+
+  &__messengers img {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  :is(.form-control, .form-check-input, &__submit, a[href]):focus-visible {
+    outline: 2px solid $white;
+    outline-offset: 2px;
+  }
+
+  @include media-breakpoint-up(md) {
+    background: $newsletter url('../img/equipment-selection/brand.svg') calc(50% + 0.5px) -39.66px / 829px 889px no-repeat;
+
+    &__inner {
+      gap: 16px;
+    }
+
+    &__intro p {
+      font-size: 18px;
+      line-height: 23px;
+      letter-spacing: -0.02em;
+    }
+
+    &__form,
+    &__contacts,
+    &__actions {
+      gap: 20px;
+    }
+
+    &__contacts .form-control {
+      flex: 1 1 0;
+    }
+
+    .form-control#{&}__comment {
+      @include metrics(map-get($type, copy));
+      min-height: 91px;
+    }
+
+    &__consent.form-check {
+      align-items: center;
+
+      .form-check-label {
+        line-height: 1;
+      }
+    }
+
+    &__submit {
+      width: auto;
+      line-height: 1.3;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding-block: 64px;
+    background-position-y: -40px;
+
+    &__intro .hs-title {
+      line-height: 70px;
+
+      .hs-accent {
+        display: block;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 127.71px 120.29px;
+
+    &__inner {
+      grid-template-columns: minmax(0, 512fr) minmax(0, 592fr);
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    padding-block: 128px 120px;
+
+    &__inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 670px);
+    }
+  }
+}
