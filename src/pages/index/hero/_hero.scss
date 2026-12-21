@@ -51,7 +51,8 @@
   }
   @include media-breakpoint-up(sm) {
     &__model {
-      right: 24px;
+      right: 180px;
+      bottom: 128px;
     }
     &__media {
       aspect-ratio: 576/487;
@@ -65,8 +66,8 @@
       object-position: top;
     }
     &__model {
-      bottom: auto;
-      top: 190px;
+      right: 180px;
+      bottom: 128px;
     }
   }
   @include media-breakpoint-up(lg) {

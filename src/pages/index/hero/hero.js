@@ -10,8 +10,9 @@ export default function initHero() {
       modules: Object.values(SwiperModules),
       initialSlide: 0,
       autoplay: !reducedMotion && root.querySelectorAll('.swiper-slide').length > 1
-        ? { delay: 3000, disableOnInteraction: false }
+        ? { delay: 5000, disableOnInteraction: false }
         : false,
+        // autoplay: false,
       autoHeight: true,
       rewind: true,
       keyboard: { enabled: true },

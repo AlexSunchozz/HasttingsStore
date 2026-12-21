@@ -1,11 +1,23 @@
 <div class="swiper-slide hs-hero__slide">
-<div class="hs-wrap hs-hero__content">
-<div class="hs-hero__text @@variant"><@@tag class="hs-hero__heading">@@title</@@tag>
-<p class="hs-hero__copy">@@copy</p></div>
-<button class="hs-button" type="button" data-hs-panel="@@panel">@@label</button>
-</div>
-<div class="hs-hero__media">
-<picture><source media="(min-width: 768px)" srcset="@@root/img/hero/@@photo-desktop.webp"><img class="hs-hero__image" src="@@root/img/hero/@@photo-mobile.webp" width="780" height="660" alt=""></picture>
-<div class="hs-hero__model d-lg-none">@@include('ui/model/model.html',{"name":"Snailcle S1","modifier":"hs-model--bike"})</div>
-</div>
+    <div class="hs-wrap hs-hero__content">
+        <div class="hs-hero__text @@variant">
+            <@@tag class="hs-hero__heading">@@title</@@tag>
+            <p class="hs-hero__copy">@@copy</p>
+        </div>
+        <button class="hs-button" type="button" data-hs-panel="@@panel">@@label</button>
+    </div>
+    <div class="hs-hero__media">
+        <picture>
+            <source media="(min-width: 768px)" srcset="@@root/img/hero/@@photo-desktop.webp"><img class="hs-hero__image"
+                src="@@root/img/hero/@@photo-mobile.webp" width="780" height="660" alt="">
+        </picture>
+        @@if (showModel === true) {
+        <div class="hs-hero__model">
+            @@include('ui/model/model.html', {
+            "name": "Snailcle S1",
+            "modifier": "hs-model--bike"
+            })
+        </div>
+        }
+    </div>
 </div>

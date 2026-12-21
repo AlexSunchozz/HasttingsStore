@@ -6,7 +6,8 @@
     "tag": "h1",
     "panel": "catalog",
     "photo": "hero1",
-    "variant": ""
+    "variant": "",
+    "showModel": true
   },
   {
     "title": "Безопасные батуты для дома и дачи от производителя",
@@ -15,7 +16,8 @@
     "tag": "h2",
     "panel": "catalog",
     "photo": "hero2",
-    "variant": ""
+    "variant": "",
+    "showModel": false
   },
   {
     "title": "Оборудование для домашнего спортзала",
@@ -24,7 +26,8 @@
     "tag": "h2",
     "panel": "catalog",
     "photo": "hero3",
-    "variant": ""
+    "variant": "",
+    "showModel": false
   },
   {
     "title": "Профессиональное оборудование для фитнес-клубов и спортивных залов",
@@ -33,7 +36,8 @@
     "tag": "h2",
     "panel": "business",
     "photo": "hero4",
-    "variant": "hs-hero__text--compact"
+    "variant": "hs-hero__text--compact",
+    "showModel": false
   },
   {
     "title": "Реабилитационное оборудование для клиник и центров восстановления",
@@ -42,6 +46,7 @@
     "tag": "h2",
     "panel": "business",
     "photo": "hero5",
-    "variant": "hs-hero__text--compact"
+    "variant": "hs-hero__text--compact",
+    "showModel": false
   }
 ]
