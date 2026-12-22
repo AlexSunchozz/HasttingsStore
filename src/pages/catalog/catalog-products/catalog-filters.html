@@ -1,0 +1,352 @@
+<div class="offcanvas-xl offcanvas-end hs-catalog-filters" tabindex="-1" id="hs-catalog-filters" aria-labelledby="hs-catalog-filters-title">
+  <div class="offcanvas-header hs-catalog-filters__header">
+    <button class="hs-plain hs-catalog-filters__clear" type="reset" form="hs-catalog-filter-form" data-hs-catalog-clear hidden>Очистить</button>
+    <h2 id="hs-catalog-filters-title">Фильтры</h2>
+    <button class="btn-close" type="button" data-bs-dismiss="offcanvas" data-bs-target="#hs-catalog-filters" aria-label="Закрыть"></button>
+  </div>
+  <div class="offcanvas-body">
+    <form class="hs-catalog-filters__form" id="hs-catalog-filter-form" method="get">
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="all">
+        <legend class="visually-hidden">Все виды оборудования</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Категория</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="category" value="Домашнее оборудование" /> <span>Домашнее оборудование</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="category" value="Профессиональное" /> <span>Профессиональное</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="category" value="Батуты" /> <span>Батуты</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Цена, ₽</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="price-min" placeholder="от" aria-label="Цена, ₽: от" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="price-max" placeholder="до" aria-label="Цена, ₽: до" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Бренд</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="brand" value="Hasttings" /> <span>Hasttings</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="brand" value="Spirit" /> <span>Spirit</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="brand" value="Xterra" /> <span>Xterra</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Назначение</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="purpose" value="Для дома" /> <span>Для дома</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="purpose" value="Для фитнес-клуба" /> <span>Для фитнес-клуба</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="purpose" value="Для реабилитации" /> <span>Для реабилитации</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Наличие</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="availability" value="В наличии" /> <span>В наличии</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="availability" value="Есть в шоуруме" /> <span>Есть в шоуруме</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="availability" value="Под заказ" /> <span>Под заказ</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Вес пользователя, кг</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="weight-max" placeholder="до" aria-label="Вес пользователя, кг: до" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Рейтинг</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rating" value="4,5 и выше" /> <span>4,5 и выше</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rating" value="Только с отзывами" /> <span>Только с отзывами</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Акции и выгода</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="offers" value="Со скидкой" /> <span>Со скидкой</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="offers" value="Спецпредложение" /> <span>Спецпредложение</span></label>
+        </div>
+      </fieldset>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="treadmills" hidden disabled>
+        <legend class="visually-hidden">Беговые дорожки</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальная скорость</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="treadmills-speed-min" placeholder="от, км/ч" aria-label="Максимальная скорость: от, км/ч" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="treadmills-speed-max" placeholder="до, км/ч" aria-label="Максимальная скорость: до, км/ч" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Беговое полотно, см</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="treadmills-belt-length" placeholder="Длина" aria-label="Длина бегового полотна, см" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="treadmills-belt-width" placeholder="Ширина" aria-label="Ширина бегового полотна, см" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Наклон</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-incline" value="Без регулировки" /> <span>Без регулировки</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-incline" value="С регулировкой" /> <span>С регулировкой</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-incline" value="Электрическая регулировка" /> <span>Электрическая регулировка</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Складывание</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-folding" value="Складная" /> <span>Складная</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-folding" value="Нескладная" /> <span>Нескладная</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-folding" value="Компактное хранение" /> <span>Компактное хранение</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Дисплей</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-display" value="Сенсорный" /> <span>Сенсорный</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Контроль пульса</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-pulse" value="Датчики пульса" /> <span>Датчики пульса</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-pulse" value="Совместимость с нагрудным датчиком" /> <span>Совместимость с нагрудным датчиком</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальная скорость</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-speed-band" value="до 12 км/ч" /> <span>до 12 км/ч</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-speed-band" value="13–20 км/ч" /> <span>13–20 км/ч</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-speed-band" value="от 20 км/ч" /> <span>от 20 км/ч</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальный вес пользователя</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-max-weight" value="до 100 кг" /> <span>до 100 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-max-weight" value="101–120 кг" /> <span>101–120 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-max-weight" value="121–150 кг" /> <span>121–150 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="treadmills-max-weight" value="от 150 кг" /> <span>от 150 кг</span></label>
+        </div>
+      </fieldset>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="ellipticals" hidden disabled>
+        <legend class="visually-hidden">Эллиптические тренажёры</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Длина шага</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="ellipticals-stride-min" placeholder="от, см" aria-label="Длина шага: от, см" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="ellipticals-stride-max" placeholder="до, см" aria-label="Длина шага: до, см" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Расположение маховика</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-flywheel-position" value="Переднее" /> <span>Переднее</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-flywheel-position" value="Заднее" /> <span>Заднее</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-flywheel-position" value="Центральное" /> <span>Центральное</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Система нагрузки</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-resistance" value="Магнитная" /> <span>Магнитная</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-resistance" value="Электромагнитная" /> <span>Электромагнитная</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Контроль пульса</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-pulse" value="Датчики на рукоятках" /> <span>Датчики на рукоятках</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-pulse" value="Нагрудный датчик" /> <span>Нагрудный датчик</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Длина шага</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-stride-band" value="до 40 см" /> <span>до 40 см</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-stride-band" value="40–50 см" /> <span>40–50 см</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-stride-band" value="от 50 см" /> <span>от 50 см</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальный вес пользователя</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-max-weight" value="до 100 кг" /> <span>до 100 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-max-weight" value="101–120 кг" /> <span>101–120 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-max-weight" value="121–150 кг" /> <span>121–150 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="ellipticals-max-weight" value="от 150 кг" /> <span>от 150 кг</span></label>
+        </div>
+      </fieldset>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="exercise-bikes" hidden disabled>
+        <legend class="visually-hidden">Велотренажёры</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Тип посадки</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-position" value="Вертикальный" /> <span>Вертикальный</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-position" value="Горизонтальный" /> <span>Горизонтальный</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-position" value="Спин-байк" /> <span>Спин-байк</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Регулировки</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-adjustments" value="Сиденье по высоте" /> <span>Сиденье по высоте</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-adjustments" value="Сиденье по горизонтали" /> <span>Сиденье по горизонтали</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-adjustments" value="Руль" /> <span>Руль</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Контроль пульса</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-pulse" value="Датчики на рукоятках" /> <span>Датчики на рукоятках</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-pulse" value="Нагрудный датчик" /> <span>Нагрудный датчик</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Система нагрузки</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-resistance" value="Магнитная" /> <span>Магнитная</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-resistance" value="Электромагнитная" /> <span>Электромагнитная</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-resistance" value="Механическая" /> <span>Механическая</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Вес маховика</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-flywheel-weight" value="до 5 кг" /> <span>до 5 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-flywheel-weight" value="6–10 кг" /> <span>6–10 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-flywheel-weight" value="11–15 кг" /> <span>11–15 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-flywheel-weight" value="от 15 кг" /> <span>от 15 кг</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальный вес пользователя</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-max-weight" value="до 100 кг" /> <span>до 100 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-max-weight" value="101–120 кг" /> <span>101–120 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-max-weight" value="121–150 кг" /> <span>121–150 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="exercise-bikes-max-weight" value="от 150 кг" /> <span>от 150 кг</span></label>
+        </div>
+      </fieldset>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="rowing-machines" hidden disabled>
+        <legend class="visually-hidden">Гребные тренажёры</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Тип нагрузки</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-resistance" value="Магнитная" /> <span>Магнитная</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-resistance" value="Водная" /> <span>Водная</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Складная конструкция</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-folding" value="Да" /> <span>Да</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-folding" value="Нет" /> <span>Нет</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Контроль пульса</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-pulse" value="Датчики на рукоятках" /> <span>Датчики на рукоятках</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-pulse" value="Нагрудный датчик" /> <span>Нагрудный датчик</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальный вес пользователя</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-max-weight" value="до 100 кг" /> <span>до 100 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-max-weight" value="101–120 кг" /> <span>101–120 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-max-weight" value="121–150 кг" /> <span>121–150 кг</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="rowing-machines-max-weight" value="от 150 кг" /> <span>от 150 кг</span></label>
+        </div>
+      </fieldset>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="home-strength" hidden disabled>
+        <legend class="visually-hidden">Силовое оборудование</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Тип оборудования</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Мультистанции" /> <span>Мультистанции</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Скамьи" /> <span>Скамьи</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Стойки" /> <span>Стойки</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Свободные веса" /> <span>Свободные веса</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Гантели" /> <span>Гантели</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Блины" /> <span>Блины</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="strength-type" value="Грифы" /> <span>Грифы</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Тип нагрузки</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="home-strength-resistance" value="Весовой стек" /> <span>Весовой стек</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="home-strength-resistance" value="Свободные веса" /> <span>Свободные веса</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="home-strength-resistance" value="Собственный вес" /> <span>Собственный вес</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Вес стека</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="home-strength-stack-weight-min" placeholder="от, кг" aria-label="Вес стека: от, кг" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="home-strength-stack-weight-max" placeholder="до, кг" aria-label="Вес стека: до, кг" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__category" data-hs-catalog-filter-type="trampolines" hidden disabled>
+        <legend class="visually-hidden">Батуты</legend>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Назначение</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-purpose" value="Для дома" /> <span>Для дома</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-purpose" value="Для дачи" /> <span>Для дачи</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Диаметр / размер</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="trampolines-diameter-min" placeholder="от" aria-label="Диаметр / размер: от" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="trampolines-diameter-max" placeholder="до" aria-label="Диаметр / размер: до" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Максимальная нагрузка</legend>
+        <div class="hs-catalog-filters__range">
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="trampolines-load-min" placeholder="от, кг" aria-label="Максимальная нагрузка: от, кг" data-hs-catalog-number />
+          <input class="hs-catalog-filters__number" type="text" inputmode="numeric" pattern="[0-9]*" name="trampolines-load-max" placeholder="до, кг" aria-label="Максимальная нагрузка: до, кг" data-hs-catalog-number />
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Защитная сетка</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-net" value="В комплекте" /> <span>В комплекте</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-net" value="Без сетки" /> <span>Без сетки</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Комплектация</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-kit" value="Лестница" /> <span>Лестница</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-kit" value="Защитный мат" /> <span>Защитный мат</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-kit" value="Чехол" /> <span>Чехол</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-kit" value="Аксессуары" /> <span>Аксессуары</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="hs-catalog-filters__group">
+        <legend>Акции на комплект</legend>
+        <div class="hs-catalog-filters__options">
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-bundle" value="Батут + аксессуары" /> <span>Батут + аксессуары</span></label>
+          <label class="hs-catalog-filters__check"><input type="checkbox" name="trampolines-bundle" value="Со скидкой" /> <span>Со скидкой</span></label>
+        </div>
+      </fieldset>
+      </fieldset>
+      <p class="mb-0" role="status" data-hs-catalog-filter-empty hidden>Для&nbsp;этого типа оборудования пока нет фильтров.</p>
+      <div class="hs-catalog-filters__actions" data-hs-catalog-filter-actions>
+        <button class="hs-button hs-catalog-filters__apply" type="submit">Применить</button>
+        <button class="hs-button hs-catalog-filters__reset d-none d-xl-inline-flex" type="reset">Сбросить фильтры</button>
+      </div>
+    </form>
+  </div>
+</div>

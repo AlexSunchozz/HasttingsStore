@@ -1,5 +1,5 @@
 <!-- Figma 93:3170, 94:663, 93:3039. Одна панель для исходного и закреплённого меню. -->
-<header class="hs-header" data-hs-header>
+<header class="hs-header@@if (inner) { hs-header--inner}" data-hs-header>
   <div class="hs-top">
     <div class="hs-wrap d-flex align-items-center">
       <span class="d-md-none">Официальный магазин производителя</span>
@@ -26,10 +26,10 @@
   </div>
   <div class="hs-header__bar">
     <div class="hs-wrap hs-header__row d-flex">
-      @@include('layout/header-logo.html')
+      @@include('layout/header-logo.html',{"homeHref":"@@homeHref"})
       <div class="hs-header__panel offcanvas-xl offcanvas-start" id="hs-menu" tabindex="-1" aria-label="Меню сайта">
         <div class="hs-header__panel-head offcanvas-header">
-          @@include('layout/header-logo.html')
+          @@include('layout/header-logo.html',{"homeHref":"@@homeHref"})
           <button
             class="hs-plain hs-header__close ms-auto"
             type="button"
@@ -45,7 +45,7 @@
             <a data-hs-link>Домашний спортзал</a>
             <button class="hs-plain" type="button" data-hs-panel="business">Для бизнеса</button>
             <a data-hs-link>Бренды</a><a data-hs-link>Блог</a>
-            <a class="hs-plain" href="#hs-about">О компании</a>
+            <a class="hs-plain" href="@@aboutHref">О компании</a>
             <a class="hs-plain" href="#hs-footer-contacts">Контакты</a>
           </nav>
           <div class="hs-header__contacts">
@@ -86,7 +86,7 @@
     </div>
   </div>
   <nav class="hs-dock d-flex d-md-none" aria-label="Быстрый доступ">
-    <a class="hs-plain" href="#hs-top"><img src="@@root/img/header/home.svg" alt="" />Главная</a>
+    <a class="hs-plain" href="@@homeHref"><img src="@@root/img/header/home.svg" alt="" />Главная</a>
     <button class="hs-plain" type="button" data-hs-panel="catalog"><img src="@@root/img/header/catalog.svg" alt="" />Каталог</button>
     <button class="hs-plain" data-hs-panel="search"><img src="@@root/img/header/find.svg" alt="" />Поиск</button>
     <a class="hs-plain" data-hs-link><img src="@@root/img/header/basket.svg" alt="" />Корзина</a>

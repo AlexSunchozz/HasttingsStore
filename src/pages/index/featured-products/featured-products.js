@@ -30,12 +30,12 @@ export default function initFeaturedProducts() {
 
     const listeners = new AbortController();
     section.addEventListener('click', (event) => {
-      const button = event.target.closest('[data-hs-featured-cart]');
+      const button = event.target.closest('[data-hs-product-cart]');
       if (!button || !swiper.allowClick) return;
       button.dispatchEvent(
         new CustomEvent('hs:add-to-cart', {
           bubbles: true,
-          detail: { product: button.dataset.hsFeaturedCart },
+          detail: { product: button.dataset.hsProductCart },
         }),
       );
     }, { signal: listeners.signal });

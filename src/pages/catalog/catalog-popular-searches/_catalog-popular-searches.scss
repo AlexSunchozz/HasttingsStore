@@ -1,0 +1,58 @@
+.hs-catalog-popular-searches {
+  padding-block: 40px;
+  background: $surface;
+  overflow-wrap: anywhere;
+
+  &__layout {
+    gap: 32px;
+  }
+
+  &__list {
+    @include list-unstyled();
+    align-content: flex-start;
+    gap: 8px;
+    margin: 0;
+
+    > li {
+      min-width: 0;
+      max-width: 100%;
+    }
+  }
+
+  &__button {
+    @include text(small);
+    max-width: 100%;
+    padding: 5px 9px;
+    background: $surface;
+    box-shadow: inset 0 0 0 1px $light-line;
+    line-height: 20px;
+  }
+
+  @include media-breakpoint-up(md) {
+    &__list {
+      gap: 12px;
+    }
+
+    &__button {
+      @include text(body);
+      padding: 12px 16px;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__layout {
+      gap: 24px;
+
+      > * {
+        flex: 1;
+        min-width: 0;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__list {
+      flex: 0 0 785px;
+    }
+  }
+}

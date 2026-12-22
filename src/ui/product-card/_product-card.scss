@@ -1,0 +1,120 @@
+.hs-product-card {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  gap: 16px;
+  padding: 8px;
+  border-radius: 8px;
+  background: $surface;
+
+  &--slide {
+    width: 235px;
+  }
+
+  &__media {
+    display: block;
+    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 309 / 225;
+    border-radius: 4px;
+    background: $white;
+    object-fit: contain;
+  }
+
+  &__content,
+  &__actions {
+    gap: 8px;
+  }
+
+  &__content {
+    flex: 1;
+  }
+
+  &__details {
+    flex: 1;
+
+    h3 {
+      @include text(product);
+
+      margin: 0 0 8px;
+    }
+  }
+
+  &__price {
+    @include text(price);
+
+    margin: 0;
+  }
+
+  &__comparison {
+    @include text(caption);
+
+    margin: 0;
+    color: $secondary-text;
+  }
+
+  &__buy,
+  &__cart {
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 1.3;
+  }
+
+  &__buy {
+    width: 166px;
+    min-width: 0;
+  }
+
+  &__cart {
+    flex: 0 0 40px;
+    width: 40px;
+    padding-inline: 0;
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &--slide {
+      width: 325px;
+    }
+
+    & {
+      gap: 30px;
+      padding-bottom: 24px;
+      border-radius: 16px;
+    }
+
+    &__media {
+      border-radius: 12px;
+    }
+
+    &__content {
+      gap: 16px;
+      padding-inline: 16px;
+    }
+
+    &__details h3 {
+      @include text(h4);
+
+      max-width: 214px;
+      margin-bottom: 12px;
+    }
+
+    &__price {
+      font-size: 24px;
+      line-height: 28.8px;
+    }
+
+    &__comparison {
+      @include text(small);
+
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 8px;
+    }
+  }
+}

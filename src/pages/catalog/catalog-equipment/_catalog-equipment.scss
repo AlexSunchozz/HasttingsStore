@@ -1,0 +1,111 @@
+.hs-catalog-equipment {
+  --hs-catalog-equipment-angle: 111.928982deg;
+  --hs-catalog-equipment-dial: none;
+  padding-block: 40px;
+  background:
+    var(--hs-catalog-equipment-dial),
+    linear-gradient(var(--hs-catalog-equipment-angle), $surface 37.742%, $light-line 86.906%);
+
+  &__layout,
+  &__intro,
+  &__copy,
+  &__benefits {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__layout {
+    gap: 32px;
+  }
+
+  &__intro,
+  &__benefits {
+    gap: 8px;
+  }
+
+  &__copy {
+    @include text(body);
+    gap: 16px;
+    color: $secondary-text;
+    line-height: 21px;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__benefits {
+    @include list-unstyled();
+    margin: 0;
+
+    p {
+      line-height: 21px;
+    }
+  }
+
+  @include media-breakpoint-up(sm) {
+    --hs-catalog-equipment-angle: 124.641256deg;
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-catalog-equipment-angle: 140.228428deg;
+    padding-block: 48px;
+
+    &__intro,
+    &__benefits {
+      gap: 16px;
+    }
+
+    &__benefits {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      p {
+        letter-spacing: -0.02em;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-catalog-equipment-angle: 144.176363deg;
+    padding-block: 64px;
+
+    &__benefits p {
+      font-size: 18px;
+      line-height: 1.3;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-catalog-equipment-angle: 147.68132deg;
+    // Существующий ресурс сохраняет прогрессивное размытие шкалы из Figma.
+    --hs-catalog-equipment-dial: url('../img/special-offers/dial-blurred.png') calc(50% + 591.49px) 41px / 595px
+      595px no-repeat;
+    padding-block: 100px;
+
+    &__layout {
+      grid-template-columns: minmax(0, 1fr) 670px;
+      align-items: start;
+      gap: 16px;
+    }
+
+    &__benefits {
+      gap: 20px;
+
+      .hs-benefit-card {
+        min-height: 160px;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    --hs-catalog-equipment-angle: 156.412414deg;
+
+    &__layout {
+      align-items: center;
+    }
+
+    &__intro {
+      max-width: 622px;
+    }
+  }
+}

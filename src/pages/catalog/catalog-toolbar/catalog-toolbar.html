@@ -1,0 +1,28 @@
+<!-- Figma: 158:8013 (390), 158:6796 (576), 157:4918 (768), 157:3631 (992), 157:2645 (1200), 158:8667 (1440). -->
+<div class="hs-catalog-toolbar" data-hs-catalog-toolbar>
+  <div class="hs-wrap">
+    <div class="hs-catalog-toolbar__controls d-flex align-items-center d-md-none">
+      <div class="hs-catalog-toolbar__actions d-flex">
+        <button class="hs-plain hs-catalog-toolbar__icon" type="button" aria-label="Сортировка" data-bs-toggle="offcanvas" data-bs-target="#hs-catalog-sort" aria-controls="hs-catalog-sort">
+          <img src="@@root/img/catalog-toolbar/sort.svg" alt="" />
+        </button>
+        <button class="hs-plain hs-catalog-toolbar__icon" type="button" aria-label="Фильтры" data-bs-toggle="offcanvas" data-bs-target="#hs-catalog-filters" aria-controls="hs-catalog-filters">
+          <img src="@@root/img/catalog-toolbar/filter.svg" alt="" />
+        </button>
+      </div>
+      <button class="hs-plain hs-catalog-toolbar__toggle d-flex align-items-center justify-content-between"
+        type="button" data-bs-toggle="collapse" data-bs-target="#hs-catalog-product-types"
+        aria-expanded="false" aria-controls="hs-catalog-product-types"
+        aria-labelledby="hs-catalog-product-types-label hs-catalog-product-type-current">
+        <span id="hs-catalog-product-type-current" data-hs-catalog-type-label>Все</span>
+        <img src="@@root/img/catalog-toolbar/chevron.svg" alt="" />
+      </button>
+    </div>
+    <form class="collapse d-md-block" id="hs-catalog-product-types" method="get">
+      <fieldset class="hs-catalog-toolbar__group d-flex flex-wrap">
+        <legend class="visually-hidden" id="hs-catalog-product-types-label">Тип оборудования</legend>
+        @@loop('ui/choice-tag/choice-tag.html', 'data/catalog-product-types.json')
+      </fieldset>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,73 @@
+<!-- Figma: 158:8029 (390), 158:6812 (576), 157:2659 (1200), 158:8681 (1440), 163:5215 (фильтры). -->
+<section class="hs-catalog-products" aria-labelledby="hs-catalog-products-title" data-hs-catalog-products data-hs-catalog-demo>
+  <div class="hs-wrap hs-catalog-products__layout">
+    @@include('pages/catalog/catalog-products/catalog-filters.html')
+    <div class="hs-catalog-products__results">
+      <div class="hs-catalog-products__heading d-flex align-items-center justify-content-between">
+        <h2 id="hs-catalog-products-title" tabindex="-1">Спортивное оборудование</h2>
+        <div class="hs-catalog-products__tools d-none d-md-flex">
+          <button class="hs-plain hs-catalog-products__trigger d-xl-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hs-catalog-filters" aria-controls="hs-catalog-filters">
+            <img src="@@root/img/catalog-toolbar/filter.svg" alt="" /> Фильтры
+          </button>
+          <button class="hs-plain hs-catalog-products__trigger d-xl-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hs-catalog-sort" aria-controls="hs-catalog-sort">
+            <img src="@@root/img/catalog-toolbar/sort.svg" alt="" />
+            <span data-hs-catalog-sort-label>По&nbsp;популярности</span>
+          </button>
+          <div class="dropdown hs-catalog-products__sort d-none d-xl-block" data-hs-catalog-sort-menu>
+            <button class="hs-plain hs-catalog-products__trigger" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="hs-catalog-sort-options">
+              <img src="@@root/img/catalog-toolbar/sort.svg" alt="" />
+              <span data-hs-catalog-sort-label>По&nbsp;популярности</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" id="hs-catalog-sort-options" aria-label="Порядок сортировки">
+              <li><button class="dropdown-item active" type="button" data-hs-catalog-sort-value="popularity" aria-pressed="true">По&nbsp;популярности</button></li>
+              <li><button class="dropdown-item" type="button" data-hs-catalog-sort-value="price-asc" aria-pressed="false">Сначала дешевле</button></li>
+              <li><button class="dropdown-item" type="button" data-hs-catalog-sort-value="price-desc" aria-pressed="false">Сначала дороже</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="visually-hidden" role="status" data-hs-catalog-status></p>
+      <div class="hs-catalog-products__grid" data-hs-catalog-grid>
+        @@loop('ui/product-card/product-card.html', 'data/catalog-demo-products.json')
+        <aside class="hs-catalog-products__promo hs-catalog-products__promo--discount" data-hs-catalog-promo-after="4">
+          <div class="hs-catalog-products__copy">
+            <h3>На&nbsp;официальном сайте выгоднее</h3>
+            <p>Покупка напрямую у&nbsp;компании Hasttings: консультация, официальная гарантия, сервис и&nbsp;доставка по&nbsp;России.</p>
+          </div>
+          <div class="hs-catalog-products__discount-art">
+            <img src="@@root/img/catalog-products/discount.webp" alt="До 15%" loading="lazy" />
+          </div>
+        </aside>
+        <aside class="hs-catalog-products__promo hs-catalog-products__promo--showroom" data-hs-catalog-promo-after="10">
+          <div class="hs-catalog-products__copy">
+            <h3>Попробуйте тренажёр перед&nbsp;покупкой</h3>
+            <p>Приезжайте в&nbsp;шоурум Hasttings в&nbsp;Москве, протестируйте разные модели и&nbsp;сравните их&nbsp;в&nbsp;работе.</p>
+            <p class="hs-catalog-products__address d-flex align-items-center"><img src="@@root/img/header/pin.svg" alt="" /> Москва, Кировоградская, 11&nbsp;к1</p>
+            <a class="hs-button hs-button--secondary hs-catalog-products__directions" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~Москва%2C%20Кировоградская%20улица%2C%2011к1">Как&nbsp;добраться</a>
+          </div>
+        </aside>
+      </div>
+      <nav class="hs-catalog-products__pages" aria-label="Страницы каталога" data-hs-catalog-pages>
+        <a href="?page=1#hs-catalog-products-title" data-hs-catalog-page="1" aria-current="page">1</a>
+        <a href="?page=2#hs-catalog-products-title" data-hs-catalog-page="2">2</a>
+        <a href="?page=3#hs-catalog-products-title" data-hs-catalog-page="3">3</a>
+        <a href="?page=4#hs-catalog-products-title" data-hs-catalog-page="4">4</a>
+        <a href="?page=2#hs-catalog-products-title" rel="next" aria-label="Следующая страница" data-hs-catalog-next>&rsaquo;</a>
+      </nav>
+    </div>
+  </div>
+  <div class="offcanvas-xl offcanvas-end d-xl-none hs-catalog-filters" tabindex="-1" id="hs-catalog-sort" aria-labelledby="hs-catalog-sort-title">
+    <div class="offcanvas-header hs-catalog-filters__header">
+      <h2 id="hs-catalog-sort-title">Сортировка</h2>
+      <button class="btn-close" type="button" data-bs-dismiss="offcanvas" data-bs-target="#hs-catalog-sort" aria-label="Закрыть"></button>
+    </div>
+    <form class="offcanvas-body" method="get">
+      <fieldset class="hs-catalog-filters__options">
+        <legend class="visually-hidden">Порядок сортировки</legend>
+        <label class="hs-catalog-filters__check hs-catalog-filters__check--sort"><input type="radio" name="hs-catalog-sort" value="popularity" checked /> <span>По&nbsp;популярности</span></label>
+        <label class="hs-catalog-filters__check hs-catalog-filters__check--sort"><input type="radio" name="hs-catalog-sort" value="price-asc" /> <span>Сначала дешевле</span></label>
+        <label class="hs-catalog-filters__check hs-catalog-filters__check--sort"><input type="radio" name="hs-catalog-sort" value="price-desc" /> <span>Сначала дороже</span></label>
+      </fieldset>
+    </form>
+  </div>
+</section>

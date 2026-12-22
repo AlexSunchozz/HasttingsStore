@@ -326,6 +326,90 @@
     }
   }
 }
+// Каталог, Figma: 158:8638, 157:2616, 157:3602, 157:4874, 158:6769, 158:7986.
+.hs-header--inner {
+  .hs-header__logo {
+    color: $muted;
+  }
+
+  @include media-breakpoint-up(sm) {
+    --hs-height: 47px;
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-height: 76px;
+
+    .hs-top a[href^='tel:'] {
+      text-decoration: underline;
+    }
+
+    .hs-header__bar {
+      background: white;
+    }
+  }
+
+  @include media-breakpoint-between(md, lg) {
+    .hs-top .hs-wrap {
+      padding-inline: 24px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    // Сохраняем место под строку, когда существующий скрипт закрепляет её.
+    min-height: calc(40px + var(--hs-height));
+
+    .hs-header__bar {
+      &::before,
+      &::after {
+        display: none;
+      }
+    }
+
+    &:not(.hs-is-pinned) {
+      .hs-header__bar {
+        position: relative;
+        color: $ink;
+        background: white;
+      }
+
+      .hs-header__logo {
+        color: $secondary-text;
+
+        span {
+          background-image: url('../img/header/logo-dark.svg');
+        }
+      }
+
+      @each $icon in search, cart, profile {
+        .hs-header__#{$icon} {
+          background-image: url('../img/header/#{$icon}-dark.svg');
+        }
+      }
+    }
+
+    &.hs-is-pinned:not([data-hs-open='catalog']) .hs-header__logo {
+      color: inherit;
+    }
+
+    .hs-header__flyout,
+    .hs-search {
+      top: 100%;
+    }
+
+    .hs-header__nav {
+      padding-top: 3px;
+      line-height: 1.3;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    .hs-header__logo {
+      padding-top: 1px;
+      line-height: 16px;
+      letter-spacing: 0;
+    }
+  }
+}
 @keyframes hs-enter {
   from {
     transform: translateY(-100%);

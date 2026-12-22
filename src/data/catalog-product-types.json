@@ -1,0 +1,15 @@
+[
+  { "group": "hs-catalog-product-type", "value": "all", "label": "Все" },
+  { "group": "hs-catalog-product-type", "value": "treadmills", "label": "Беговые дорожки" },
+  { "group": "hs-catalog-product-type", "value": "ellipticals", "label": "Эллиптические тренажёры" },
+  { "group": "hs-catalog-product-type", "value": "exercise-bikes", "label": "Велотренажёры" },
+  { "group": "hs-catalog-product-type", "value": "rowing-machines", "label": "Гребные тренажёры" },
+  { "group": "hs-catalog-product-type", "value": "home-strength", "label": "Силовое оборудование" },
+  { "group": "hs-catalog-product-type", "value": "accessories", "label": "Аксессуары" },
+  { "group": "hs-catalog-product-type", "value": "cardio", "label": "Кардио тренажёры" },
+  { "group": "hs-catalog-product-type", "value": "professional-strength", "label": "Силовое оборудование" },
+  { "group": "hs-catalog-product-type", "value": "functional-training", "label": "Функциональный тренинг" },
+  { "group": "hs-catalog-product-type", "value": "rehab-cardio", "label": "Кардио для&nbsp;реабилитации" },
+  { "group": "hs-catalog-product-type", "value": "rehab-strength", "label": "Силовое для&nbsp;реабилитации" },
+  { "group": "hs-catalog-product-type", "value": "additional", "label": "Дополнительное оборудование" }
+]

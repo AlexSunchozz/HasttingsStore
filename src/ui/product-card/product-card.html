@@ -1,0 +1,17 @@
+<article class="hs-product-card @@if (context.slider) {swiper-slide hs-product-card--slide} @@if (!context.slider) {hs-product-card--catalog}" @@if (context.catalogDemo) {data-hs-catalog-item="@@type" data-hs-catalog-price="@@amount" data-hs-catalog-facets='@@facets'}>
+  <img class="hs-product-card__media" src="@@root/img/@@if (!context.catalogDemo) {featured-products/}@@photo" width="309" height="225" alt="" loading="lazy" />
+  <div class="hs-product-card__content d-flex flex-column">
+    <div class="hs-product-card__details">
+      <h3>@@name</h3>
+      <p class="hs-product-card__price">@@price</p>
+      <p class="hs-product-card__comparison"><s>@@marketPrice</s> <span>на&nbsp;маркетплейсах</span></p>
+    </div>
+    <div class="hs-product-card__actions d-flex align-items-center">
+      <button class="hs-button hs-product-card__buy" type="button" data-bs-toggle="modal" data-bs-target="#hs-buy" data-hs-product="@@product">Купить в&nbsp;1&nbsp;клик</button>
+      <button class="hs-button hs-product-card__cart" type="button" aria-label="В корзину — @@name" data-hs-product-cart="@@product">
+        <img src="@@root/img/featured-products/cart.svg" width="20" height="20" alt="" />
+        @@if (!context.slider) {<span class="hs-product-card__cart-label">В&nbsp;корзину</span>}
+      </button>
+    </div>
+  </div>
+</article>

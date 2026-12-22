@@ -9,6 +9,7 @@ export default {
   ],
   licenses: [
     { source: 'node_modules/bootstrap/LICENSE', filename: 'bootstrap-LICENSE.txt' },
+    { source: 'node_modules/@popperjs/core/LICENSE.md', filename: 'popper-LICENSE.txt' },
     { source: 'node_modules/swiper/LICENSE', filename: 'swiper-LICENSE.txt' },
     { source: 'node_modules/@fontsource-variable/rubik/LICENSE', filename: 'rubik-LICENSE.txt' },
   ],

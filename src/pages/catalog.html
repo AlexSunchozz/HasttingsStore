@@ -1,0 +1,16 @@
+@@include('layout/head.html',{"title":"Каталог тренажеров и спортивного оборудования Hasttings","description":"Тренажеры и спортивное оборудование Hasttings для дома, фитнес-клубов и реабилитационных центров. Беговые дорожки, велотренажеры, эллипсы, силовое оборудование и батуты. Доставка по России."})
+@@include('layout/header.html',{"inner":true,"homeHref":"/","aboutHref":"/#hs-about"})
+<main aria-label="Каталог">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Каталог',href:''}]"})
+  @@include('pages/catalog/catalog-categories/catalog-categories.html')
+  @@include('pages/catalog/catalog-toolbar/catalog-toolbar.html')
+  @@include('pages/catalog/catalog-products/catalog-products.html')
+  @@include('pages/catalog/catalog-popular-searches/catalog-popular-searches.html')
+  @@include('pages/index/distributor/distributor.html')
+  @@include('pages/index/new-arrivals/new-arrivals.html',{"title":"Хиты продаж","modifier":"hs-new-arrivals--catalog"})
+  @@include('pages/index/featured-products/featured-products.html',{"title":"Вы недавно посмотрели","modifier":"hs-featured-products--catalog"})
+  @@include('pages/catalog/catalog-equipment/catalog-equipment.html')
+  @@include('pages/catalog/catalog-newsletter/catalog-newsletter.html')
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

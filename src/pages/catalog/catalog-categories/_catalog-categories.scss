@@ -1,0 +1,196 @@
+.hs-catalog-categories {
+  display: grid;
+  gap: 32px;
+  padding-block: 40px;
+
+  &__intro {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  &__title {
+    @include metrics(map-get($type, hero));
+    margin: 0;
+  }
+
+  &__copy,
+  &__card .hs-catalog-categories__description {
+    @include text(small);
+    margin: 0;
+    line-height: 20px;
+    color: $secondary-text;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    --hs-category-art-height: 214px;
+    --hs-category-art-space: 94px;
+    position: relative;
+    isolation: isolate;
+    min-height: var(--hs-category-art-height);
+    padding-bottom: var(--hs-category-art-space);
+    overflow: hidden;
+    background: $surface;
+  }
+
+  &__heading {
+    @include metrics(map-get($type, subtitle));
+    margin: 0;
+  }
+
+  &__description {
+    max-width: 208px;
+  }
+
+  // Keep the source crop at the bottom when a longer label makes the card grow.
+  &__art {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0;
+    width: 358px;
+    height: var(--hs-category-art-height);
+    overflow: hidden;
+    pointer-events: none;
+
+    img {
+      position: absolute;
+      top: var(--hs-category-image-top);
+      left: var(--hs-category-image-left);
+      width: var(--hs-category-image-width);
+      height: auto;
+      max-width: none;
+    }
+  }
+
+  &__card--home {
+    --hs-category-art-height: 183px;
+    --hs-category-art-space: 63px;
+    --hs-category-image-top: -28.96%;
+    --hs-category-image-left: -9.46%;
+    --hs-category-image-width: 127.31%;
+  }
+
+  &__card--professional {
+    --hs-category-image-top: 39.72%;
+    --hs-category-image-left: 37.12%;
+    --hs-category-image-width: 63.19%;
+  }
+
+  &__card--rehab {
+    --hs-category-image-top: 38.32%;
+    --hs-category-image-left: 6.33%;
+    --hs-category-image-width: 113.59%;
+  }
+
+  &__card--trampoline {
+    --hs-category-image-top: 7.48%;
+    --hs-category-image-left: 24.69%;
+    --hs-category-image-width: 93.07%;
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-block: 16px;
+
+    &__title {
+      @include metrics(map-get(map-get($type-steps, md), hero), map-get($type, hero));
+    }
+
+    &__copy,
+    &__card .hs-catalog-categories__description {
+      @include text(body);
+    }
+
+    &__grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    &__card {
+      --hs-category-art-height: 273px;
+      --hs-category-art-space: 133px;
+      flex: 0 0 calc(50% - 8px);
+      min-width: 0;
+      gap: 16px;
+    }
+
+    // The first row has a 20px gap, the second has a 16px gap.
+    &__card:nth-child(-n + 2) {
+      flex-basis: calc(50% - 10px);
+    }
+
+    &__heading {
+      @include text(h4);
+    }
+
+    &__heading,
+    &__description {
+      max-width: 210px;
+    }
+
+    &__art {
+      width: 325px;
+    }
+
+    &__card--home {
+      --hs-category-image-top: 0%;
+      --hs-category-image-left: 13.28%;
+      --hs-category-image-width: 107.33%;
+    }
+
+    &__card--professional {
+      --hs-category-image-top: 42.49%;
+      --hs-category-image-left: 20.59%;
+      --hs-category-image-width: 82.82%;
+    }
+
+    &__card--rehab {
+      --hs-category-image-top: 39.19%;
+      --hs-category-image-left: 9.44%;
+      --hs-category-image-width: 111.28%;
+    }
+
+    &__card--trampoline {
+      --hs-category-image-top: 34.03%;
+      --hs-category-image-left: 12%;
+      --hs-category-image-width: 98.46%;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    gap: 40px;
+    padding-block: 40px;
+
+    &__heading,
+    &__description {
+      max-width: none;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    &__card--home .hs-catalog-categories__description {
+      max-width: 208px;
+    }
+
+    &__art {
+      right: auto;
+      left: 0;
+    }
+  }
+}

@@ -102,7 +102,9 @@ export default function initHeader() {
   controls.forEach((control) =>
     control.addEventListener('click', () => {
       const name = control.dataset.hsPanel;
-      setPanel(header.dataset.hsOpen === name ? '' : name, control);
+      const fillsSearch = name === 'search' && control.hasAttribute('data-hs-query');
+      if (fillsSearch) search.value = control.textContent.trim().replaceAll('\u00a0', ' ');
+      setPanel(!fillsSearch && header.dataset.hsOpen === name ? '' : name, control);
     }),
   );
   header.addEventListener('click', (event) => {

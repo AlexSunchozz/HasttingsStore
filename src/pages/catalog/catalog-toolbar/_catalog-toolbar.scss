@@ -1,0 +1,61 @@
+.hs-catalog-toolbar {
+  padding-block: 8px;
+  background: #fafafa;
+
+  &__controls,
+  &__group {
+    gap: 8px;
+  }
+
+  &__actions {
+    flex: none;
+    gap: 4px;
+  }
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 48px;
+    background: $white;
+  }
+
+  &__toggle {
+    @include text(small);
+    flex: 1;
+    min-width: 0;
+    min-height: 40px;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: $white;
+    background: $ink;
+    text-align: start;
+
+    img {
+      flex: none;
+      transform: rotate(90deg);
+    }
+
+    &[aria-expanded='true'] img {
+      transform: rotate(-90deg);
+    }
+
+    &:focus-visible {
+      outline-color: $ink;
+    }
+  }
+
+  &__group {
+    padding-top: 8px;
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-block: 16px;
+
+    &__group {
+      padding-top: 0;
+    }
+  }
+}

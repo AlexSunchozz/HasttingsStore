@@ -24,11 +24,11 @@
     color: $white;
   }
 
-  .hs-featured-products__card {
+  .hs-product-card {
     background: $white;
   }
 
-  .hs-featured-products__media {
+  .hs-product-card__media {
     background: $surface;
   }
 
@@ -43,9 +43,24 @@
       transform: none;
     }
 
-    .hs-featured-products__price {
+    .hs-product-card__price {
       // В Figma строка цены высотой 29,76 px перекрывает следующую на 2 px.
       line-height: 27.76px;
+    }
+  }
+
+  &--catalog {
+    &::before {
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background: url('../img/new-arrivals/background-catalog.webp') center / cover no-repeat;
+      filter: none;
+      transform: none;
+    }
+
+    .hs-title {
+      color: $artwork-charcoal;
     }
   }
 }

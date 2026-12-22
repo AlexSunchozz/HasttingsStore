@@ -1,0 +1,31 @@
+.hs-choice-tag {
+  max-width: 100%;
+
+  &__label {
+    @include text(small);
+    display: flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 6px 15px;
+    border: 1px solid $line;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  :checked + &__label {
+    color: $white;
+    background: $ink;
+    border-color: $ink;
+  }
+
+  :focus-visible + &__label {
+    outline: 2px solid $ink;
+    outline-offset: 2px;
+  }
+
+  @media (hover: hover) {
+    &__label:hover {
+      opacity: 0.7;
+    }
+  }
+}

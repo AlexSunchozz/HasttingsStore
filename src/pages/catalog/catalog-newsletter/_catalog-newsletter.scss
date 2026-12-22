@@ -1,0 +1,126 @@
+.hs-catalog-newsletter {
+  padding-block: 40px;
+  background-color: $newsletter;
+  color: $white;
+
+  &__inner {
+    display: grid;
+    gap: 32px;
+  }
+
+  &__intro {
+    min-width: 0;
+    gap: 8px;
+
+    p {
+      @include text(body);
+      margin: 0;
+    }
+  }
+
+  &__form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .form-control {
+    @include text(body);
+    min-width: 0;
+    min-height: 40px;
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 8px;
+
+    &::placeholder {
+      color: rgba($text-primary, 0.5);
+      opacity: 1;
+    }
+  }
+
+  &__consent.form-check {
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+
+    .form-check-input {
+      flex: 0 0 16px;
+      height: 16px;
+      margin: 0;
+      border: 0;
+      border-radius: 4px;
+
+      &:checked {
+        background-color: $brand;
+      }
+    }
+
+    .form-check-label {
+      @include text(caption);
+      min-width: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+  }
+
+  &__submit {
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 24px;
+  }
+
+  :is(.form-control, .form-check-input, &__submit, a[href]):focus-visible {
+    outline: 2px solid $white;
+    outline-offset: 2px;
+  }
+
+  @include media-breakpoint-up(md) {
+    background: $newsletter url('../img/equipment-selection/brand.svg') calc(50% + 0.5px) calc(50% + 1px) / 829px 889px no-repeat;
+
+    &__inner {
+      gap: 16px;
+    }
+
+    &__form {
+      grid-template-columns: minmax(0, 1fr) fit-content(50%);
+      gap: 20px 12px;
+    }
+
+    &__consent.form-check {
+      grid-column: 1 / -1;
+      grid-row: 2;
+
+      .form-check-label {
+        max-width: 527px;
+        line-height: 1;
+      }
+    }
+
+    &__submit {
+      grid-column: 2;
+      grid-row: 1;
+      line-height: 1.3;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding-block: 64px;
+
+    &__intro {
+      gap: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 56px;
+    background-position: max(306px, calc(50% + 0.5px)) -232px;
+
+    &__inner {
+      grid-template-columns: minmax(0, 746px) 555px;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+}

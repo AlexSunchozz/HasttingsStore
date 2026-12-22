@@ -1,0 +1,290 @@
+[
+  {
+    "catalogDemo": true, "slider": false, "product": "onyx-u15",
+    "name": "Велотренажёр Hasttings Onyx U15", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "24&nbsp;990&#8201;₽", "marketPrice": "27&nbsp;990&#8201;₽", "type": "exercise-bikes", "amount": 24990,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":100,\"exercise-bikes-max-weight\":\"до 100 кг\",\"exercise-bikes-position\":\"Вертикальный\",\"exercise-bikes-adjustments\":\"Сиденье по высоте\",\"exercise-bikes-pulse\":\"Датчики на рукоятках\",\"exercise-bikes-resistance\":\"Магнитная\",\"exercise-bikes-flywheel-weight\":\"до 5 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-1",
+    "name": "Беговая дорожка Hasttings Run T10", "photo": "movement/cardio.webp",
+    "price": "42&nbsp;990&#8201;₽", "marketPrice": "48&nbsp;150&#8201;₽", "type": "treadmills", "amount": 42990,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":100,\"treadmills-max-weight\":\"до 100 кг\",\"treadmills-incline\":\"Без регулировки\",\"treadmills-folding\":\"Складная\",\"treadmills-display\":[],\"treadmills-pulse\":\"Датчики пульса\",\"treadmills-speed-band\":\"до 12 км/ч\",\"treadmills-speed\":10,\"treadmills-belt-length\":115,\"treadmills-belt-width\":40}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "ellipticals-1",
+    "name": "Эллиптический тренажёр Hasttings Orbit E10", "photo": "movement/cardio.webp",
+    "price": "47&nbsp;990&#8201;₽", "marketPrice": "53&nbsp;750&#8201;₽", "type": "ellipticals", "amount": 47990,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":100,\"ellipticals-max-weight\":\"до 100 кг\",\"ellipticals-flywheel-position\":\"Переднее\",\"ellipticals-resistance\":\"Магнитная\",\"ellipticals-pulse\":\"Датчики на рукоятках\",\"ellipticals-stride-band\":\"до 40 см\",\"ellipticals-stride\":34}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "rowing-machines-1",
+    "name": "Гребной тренажёр Hasttings Row R10", "photo": "movement/cardio.webp",
+    "price": "34&nbsp;990&#8201;₽", "marketPrice": "39&nbsp;190&#8201;₽", "type": "rowing-machines", "amount": 34990,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":100,\"rowing-machines-max-weight\":\"до 100 кг\",\"rowing-machines-resistance\":\"Магнитная\",\"rowing-machines-folding\":\"Да\",\"rowing-machines-pulse\":\"Датчики на рукоятках\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "home-strength-1",
+    "name": "Мультистанция Home M1", "photo": "movement/strength.webp",
+    "price": "19&nbsp;990&#8201;₽", "marketPrice": "22&nbsp;390&#8201;₽", "type": "home-strength", "amount": 19990,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"home-strength-resistance\":\"Весовой стек\",\"strength-type\":\"Мультистанции\",\"home-strength-stack-weight\":70}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "professional-strength-1",
+    "name": "Мультистанция Club M1", "photo": "movement/professional.webp",
+    "price": "119&nbsp;990&#8201;₽", "marketPrice": "134&nbsp;390&#8201;₽", "type": "professional-strength", "amount": 119990,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Spirit\",\"purpose\":\"Для фитнес-клуба\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"strength-type\":\"Мультистанции\",\"home-strength-resistance\":\"Весовой стек\",\"home-strength-stack-weight\":110}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "trampolines-1",
+    "name": "Батут Spirit Jump J8", "photo": "movement/trampoline.webp",
+    "price": "18&nbsp;990&#8201;₽", "marketPrice": "21&nbsp;270&#8201;₽", "type": "trampolines", "amount": 18990,
+    "facets": "{\"category\":\"Батуты\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"trampolines-purpose\":\"Для дома\",\"trampolines-net\":\"В комплекте\",\"trampolines-kit\":[\"Лестница\"],\"trampolines-bundle\":\"Батут + аксессуары\",\"trampolines-diameter\":244,\"trampolines-load\":80}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "accessories-1",
+    "name": "Резиновый эспандер Flex", "photo": "movement/strength.webp",
+    "price": "1&nbsp;490&#8201;₽", "marketPrice": "1&nbsp;670&#8201;₽", "type": "accessories", "amount": 1490,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "cardio-1",
+    "name": "Степпер Step C1", "photo": "movement/cardio.webp",
+    "price": "22&nbsp;990&#8201;₽", "marketPrice": "25&nbsp;750&#8201;₽", "type": "cardio", "amount": 22990,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "functional-training-1",
+    "name": "Функциональная рама Fit F1", "photo": "movement/professional.webp",
+    "price": "74&nbsp;990&#8201;₽", "marketPrice": "83&nbsp;990&#8201;₽", "type": "functional-training", "amount": 74990,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Spirit\",\"purpose\":\"Для фитнес-клуба\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "rehab-cardio-1",
+    "name": "Педальный тренажёр Rehab C1", "photo": "movement/rehab.webp",
+    "price": "29&nbsp;990&#8201;₽", "marketPrice": "33&nbsp;590&#8201;₽", "type": "rehab-cardio", "amount": 29990,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Xterra\",\"purpose\":\"Для реабилитации\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "rehab-strength-1",
+    "name": "Силовой тренажёр Rehab S1", "photo": "movement/rehab.webp",
+    "price": "139&nbsp;990&#8201;₽", "marketPrice": "156&nbsp;790&#8201;₽", "type": "rehab-strength", "amount": 139990,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Xterra\",\"purpose\":\"Для реабилитации\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "additional-1",
+    "name": "Стойка для&nbsp;хранения Rack A1", "photo": "movement/strength.webp",
+    "price": "8&nbsp;490&#8201;₽", "marketPrice": "9&nbsp;510&#8201;₽", "type": "additional", "amount": 8490,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[],\"offers\":[\"Со скидкой\",\"Спецпредложение\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-2",
+    "name": "Велотренажёр Hasttings Onyx U20", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "29&nbsp;340&#8201;₽", "marketPrice": "32&nbsp;860&#8201;₽", "type": "exercise-bikes", "amount": 29340,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":120,\"exercise-bikes-max-weight\":\"101–120 кг\",\"exercise-bikes-position\":\"Горизонтальный\",\"exercise-bikes-adjustments\":[\"Сиденье по высоте\",\"Сиденье по горизонтали\"],\"exercise-bikes-pulse\":\"Нагрудный датчик\",\"exercise-bikes-resistance\":\"Электромагнитная\",\"exercise-bikes-flywheel-weight\":\"6–10 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-2",
+    "name": "Беговая дорожка Hasttings Run T20", "photo": "movement/cardio.webp",
+    "price": "47&nbsp;340&#8201;₽", "marketPrice": "53&nbsp;020&#8201;₽", "type": "treadmills", "amount": 47340,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":120,\"treadmills-max-weight\":\"101–120 кг\",\"treadmills-incline\":\"С регулировкой\",\"treadmills-folding\":\"Нескладная\",\"treadmills-display\":[],\"treadmills-pulse\":\"Совместимость с нагрудным датчиком\",\"treadmills-speed-band\":\"до 12 км/ч\",\"treadmills-speed\":12,\"treadmills-belt-length\":120,\"treadmills-belt-width\":42}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "ellipticals-2",
+    "name": "Эллиптический тренажёр Spirit Orbit E20", "photo": "movement/cardio.webp",
+    "price": "52&nbsp;340&#8201;₽", "marketPrice": "58&nbsp;620&#8201;₽", "type": "ellipticals", "amount": 52340,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":120,\"ellipticals-max-weight\":\"101–120 кг\",\"ellipticals-flywheel-position\":\"Заднее\",\"ellipticals-resistance\":\"Электромагнитная\",\"ellipticals-pulse\":\"Нагрудный датчик\",\"ellipticals-stride-band\":\"до 40 см\",\"ellipticals-stride\":39}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "rowing-machines-2",
+    "name": "Гребной тренажёр Spirit Row R20", "photo": "movement/cardio.webp",
+    "price": "39&nbsp;340&#8201;₽", "marketPrice": "44&nbsp;060&#8201;₽", "type": "rowing-machines", "amount": 39340,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":120,\"rowing-machines-max-weight\":\"101–120 кг\",\"rowing-machines-resistance\":\"Водная\",\"rowing-machines-folding\":\"Нет\",\"rowing-machines-pulse\":\"Нагрудный датчик\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "home-strength-2",
+    "name": "Скамья Home B2", "photo": "movement/strength.webp",
+    "price": "24&nbsp;340&#8201;₽", "marketPrice": "27&nbsp;260&#8201;₽", "type": "home-strength", "amount": 24340,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"home-strength-resistance\":\"Собственный вес\",\"strength-type\":\"Скамьи\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "professional-strength-2",
+    "name": "Скамья Club B2", "photo": "movement/professional.webp",
+    "price": "124&nbsp;340&#8201;₽", "marketPrice": "139&nbsp;260&#8201;₽", "type": "professional-strength", "amount": 124340,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Spirit\",\"purpose\":\"Для фитнес-клуба\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"strength-type\":\"Скамьи\",\"home-strength-resistance\":\"Собственный вес\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "trampolines-2",
+    "name": "Батут Spirit Jump J10", "photo": "movement/trampoline.webp",
+    "price": "23&nbsp;340&#8201;₽", "marketPrice": "26&nbsp;140&#8201;₽", "type": "trampolines", "amount": 23340,
+    "facets": "{\"category\":\"Батуты\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"trampolines-purpose\":\"Для дачи\",\"trampolines-net\":\"Без сетки\",\"trampolines-kit\":[\"Лестница\",\"Защитный мат\"],\"trampolines-bundle\":\"Со скидкой\",\"trampolines-diameter\":305,\"trampolines-load\":105}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "accessories-2",
+    "name": "Фитнес-коврик Mat", "photo": "movement/strength.webp",
+    "price": "2&nbsp;040&#8201;₽", "marketPrice": "2&nbsp;280&#8201;₽", "type": "accessories", "amount": 2040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "cardio-2",
+    "name": "Кардиотренажёр Step C2", "photo": "movement/cardio.webp",
+    "price": "27&nbsp;340&#8201;₽", "marketPrice": "30&nbsp;620&#8201;₽", "type": "cardio", "amount": 27340,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "functional-training-2",
+    "name": "Тренировочные петли Fit F2", "photo": "movement/professional.webp",
+    "price": "79&nbsp;340&#8201;₽", "marketPrice": "88&nbsp;860&#8201;₽", "type": "functional-training", "amount": 79340,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Xterra\",\"purpose\":\"Для фитнес-клуба\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "additional-2",
+    "name": "Подставка под&nbsp;тренажёр Base A2", "photo": "movement/strength.webp",
+    "price": "9&nbsp;040&#8201;₽", "marketPrice": "10&nbsp;120&#8201;₽", "type": "additional", "amount": 9040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[\"Со скидкой\"]}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-3",
+    "name": "Велотренажёр Hasttings Velo R30", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "33&nbsp;690&#8201;₽", "marketPrice": "37&nbsp;730&#8201;₽", "type": "exercise-bikes", "amount": 33690,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"weight\":140,\"exercise-bikes-max-weight\":\"121–150 кг\",\"exercise-bikes-position\":\"Спин-байк\",\"exercise-bikes-adjustments\":\"Руль\",\"exercise-bikes-pulse\":\"Датчики на рукоятках\",\"exercise-bikes-resistance\":\"Механическая\",\"exercise-bikes-flywheel-weight\":\"11–15 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-3",
+    "name": "Беговая дорожка Spirit Run T30", "photo": "movement/cardio.webp",
+    "price": "51&nbsp;690&#8201;₽", "marketPrice": "57&nbsp;890&#8201;₽", "type": "treadmills", "amount": 51690,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"weight\":140,\"treadmills-max-weight\":\"121–150 кг\",\"treadmills-incline\":\"Электрическая регулировка\",\"treadmills-folding\":\"Компактное хранение\",\"treadmills-display\":[],\"treadmills-pulse\":\"Датчики пульса\",\"treadmills-speed-band\":\"13–20 км/ч\",\"treadmills-speed\":15,\"treadmills-belt-length\":125,\"treadmills-belt-width\":44}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "ellipticals-3",
+    "name": "Эллиптический тренажёр Spirit Orbit E30", "photo": "movement/cardio.webp",
+    "price": "56&nbsp;690&#8201;₽", "marketPrice": "63&nbsp;490&#8201;₽", "type": "ellipticals", "amount": 56690,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"weight\":140,\"ellipticals-max-weight\":\"121–150 кг\",\"ellipticals-flywheel-position\":\"Центральное\",\"ellipticals-resistance\":\"Магнитная\",\"ellipticals-pulse\":\"Датчики на рукоятках\",\"ellipticals-stride-band\":\"40–50 см\",\"ellipticals-stride\":44}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "rowing-machines-3",
+    "name": "Гребной тренажёр Spirit Row R30", "photo": "movement/cardio.webp",
+    "price": "43&nbsp;690&#8201;₽", "marketPrice": "48&nbsp;930&#8201;₽", "type": "rowing-machines", "amount": 43690,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"weight\":140,\"rowing-machines-max-weight\":\"121–150 кг\",\"rowing-machines-resistance\":\"Магнитная\",\"rowing-machines-folding\":\"Да\",\"rowing-machines-pulse\":\"Датчики на рукоятках\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "home-strength-3",
+    "name": "Стойка Home S3", "photo": "movement/strength.webp",
+    "price": "28&nbsp;690&#8201;₽", "marketPrice": "32&nbsp;130&#8201;₽", "type": "home-strength", "amount": 28690,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"home-strength-resistance\":\"Собственный вес\",\"strength-type\":\"Стойки\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "professional-strength-3",
+    "name": "Стойка Club S3", "photo": "movement/professional.webp",
+    "price": "128&nbsp;690&#8201;₽", "marketPrice": "144&nbsp;130&#8201;₽", "type": "professional-strength", "amount": 128690,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Spirit\",\"purpose\":\"Для фитнес-клуба\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"strength-type\":\"Стойки\",\"home-strength-resistance\":\"Собственный вес\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "trampolines-3",
+    "name": "Батут Xterra Jump J12", "photo": "movement/trampoline.webp",
+    "price": "27&nbsp;690&#8201;₽", "marketPrice": "31&nbsp;010&#8201;₽", "type": "trampolines", "amount": 27690,
+    "facets": "{\"category\":\"Батуты\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"Только с отзывами\"],\"offers\":[],\"trampolines-purpose\":\"Для дома\",\"trampolines-net\":\"В комплекте\",\"trampolines-kit\":[\"Лестница\",\"Защитный мат\",\"Чехол\"],\"trampolines-bundle\":\"Батут + аксессуары\",\"trampolines-diameter\":366,\"trampolines-load\":130}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-4",
+    "name": "Велотренажёр Hasttings Spin S40", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "38&nbsp;040&#8201;₽", "marketPrice": "42&nbsp;600&#8201;₽", "type": "exercise-bikes", "amount": 38040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":160,\"exercise-bikes-max-weight\":\"от 150 кг\",\"exercise-bikes-position\":\"Вертикальный\",\"exercise-bikes-adjustments\":[\"Сиденье по высоте\",\"Сиденье по горизонтали\"],\"exercise-bikes-pulse\":\"Нагрудный датчик\",\"exercise-bikes-resistance\":\"Магнитная\",\"exercise-bikes-flywheel-weight\":\"от 15 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-4",
+    "name": "Беговая дорожка Hasttings Run T40", "photo": "movement/cardio.webp",
+    "price": "56&nbsp;040&#8201;₽", "marketPrice": "62&nbsp;760&#8201;₽", "type": "treadmills", "amount": 56040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":160,\"treadmills-max-weight\":\"от 150 кг\",\"treadmills-incline\":\"Без регулировки\",\"treadmills-folding\":\"Складная\",\"treadmills-display\":\"Сенсорный\",\"treadmills-pulse\":\"Совместимость с нагрудным датчиком\",\"treadmills-speed-band\":\"13–20 км/ч\",\"treadmills-speed\":18,\"treadmills-belt-length\":130,\"treadmills-belt-width\":46}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "ellipticals-4",
+    "name": "Эллиптический тренажёр Hasttings Orbit E40", "photo": "movement/cardio.webp",
+    "price": "61&nbsp;040&#8201;₽", "marketPrice": "68&nbsp;360&#8201;₽", "type": "ellipticals", "amount": 61040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":160,\"ellipticals-max-weight\":\"от 150 кг\",\"ellipticals-flywheel-position\":\"Переднее\",\"ellipticals-resistance\":\"Электромагнитная\",\"ellipticals-pulse\":\"Нагрудный датчик\",\"ellipticals-stride-band\":\"40–50 см\",\"ellipticals-stride\":49}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "rowing-machines-4",
+    "name": "Гребной тренажёр Hasttings Row R40", "photo": "movement/cardio.webp",
+    "price": "48&nbsp;040&#8201;₽", "marketPrice": "53&nbsp;800&#8201;₽", "type": "rowing-machines", "amount": 48040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":160,\"rowing-machines-max-weight\":\"от 150 кг\",\"rowing-machines-resistance\":\"Водная\",\"rowing-machines-folding\":\"Нет\",\"rowing-machines-pulse\":\"Нагрудный датчик\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "home-strength-4",
+    "name": "Гантели Home D4", "photo": "movement/strength.webp",
+    "price": "33&nbsp;040&#8201;₽", "marketPrice": "37&nbsp;000&#8201;₽", "type": "home-strength", "amount": 33040,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"home-strength-resistance\":\"Свободные веса\",\"strength-type\":\"Гантели\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "professional-strength-4",
+    "name": "Комплект свободных весов Club W4", "photo": "movement/professional.webp",
+    "price": "133&nbsp;040&#8201;₽", "marketPrice": "149&nbsp;000&#8201;₽", "type": "professional-strength", "amount": 133040,
+    "facets": "{\"category\":\"Профессиональное\",\"brand\":\"Spirit\",\"purpose\":\"Для фитнес-клуба\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"strength-type\":\"Свободные веса\",\"home-strength-resistance\":\"Свободные веса\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "trampolines-4",
+    "name": "Батут Spirit Jump J14", "photo": "movement/trampoline.webp",
+    "price": "32&nbsp;040&#8201;₽", "marketPrice": "35&nbsp;880&#8201;₽", "type": "trampolines", "amount": 32040,
+    "facets": "{\"category\":\"Батуты\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"trampolines-purpose\":\"Для дачи\",\"trampolines-net\":\"Без сетки\",\"trampolines-kit\":[\"Лестница\",\"Защитный мат\",\"Чехол\",\"Аксессуары\"],\"trampolines-bundle\":\"Со скидкой\",\"trampolines-diameter\":427,\"trampolines-load\":155}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-5",
+    "name": "Велотренажёр Xterra Velo U50", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "42&nbsp;390&#8201;₽", "marketPrice": "47&nbsp;480&#8201;₽", "type": "exercise-bikes", "amount": 42390,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[],\"offers\":[\"Со скидкой\"],\"weight\":100,\"exercise-bikes-max-weight\":\"до 100 кг\",\"exercise-bikes-position\":\"Горизонтальный\",\"exercise-bikes-adjustments\":\"Сиденье по горизонтали\",\"exercise-bikes-pulse\":\"Датчики на рукоятках\",\"exercise-bikes-resistance\":\"Электромагнитная\",\"exercise-bikes-flywheel-weight\":\"до 5 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-5",
+    "name": "Беговая дорожка Xterra Run T50", "photo": "movement/cardio.webp",
+    "price": "60&nbsp;390&#8201;₽", "marketPrice": "67&nbsp;640&#8201;₽", "type": "treadmills", "amount": 60390,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[],\"offers\":[\"Со скидкой\"],\"weight\":100,\"treadmills-max-weight\":\"до 100 кг\",\"treadmills-incline\":\"С регулировкой\",\"treadmills-folding\":\"Нескладная\",\"treadmills-display\":\"Сенсорный\",\"treadmills-pulse\":\"Датчики пульса\",\"treadmills-speed-band\":[\"13–20 км/ч\",\"от 20 км/ч\"],\"treadmills-speed\":20,\"treadmills-belt-length\":135,\"treadmills-belt-width\":48}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "ellipticals-5",
+    "name": "Эллиптический тренажёр Hasttings Orbit E50", "photo": "movement/cardio.webp",
+    "price": "65&nbsp;390&#8201;₽", "marketPrice": "73&nbsp;240&#8201;₽", "type": "ellipticals", "amount": 65390,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[],\"offers\":[\"Со скидкой\"],\"weight\":100,\"ellipticals-max-weight\":\"до 100 кг\",\"ellipticals-flywheel-position\":\"Заднее\",\"ellipticals-resistance\":\"Магнитная\",\"ellipticals-pulse\":\"Датчики на рукоятках\",\"ellipticals-stride-band\":\"от 50 см\",\"ellipticals-stride\":54}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-6",
+    "name": "Велотренажёр Spirit Velo R60", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "46&nbsp;740&#8201;₽", "marketPrice": "52&nbsp;350&#8201;₽", "type": "exercise-bikes", "amount": 46740,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[],\"weight\":120,\"exercise-bikes-max-weight\":\"101–120 кг\",\"exercise-bikes-position\":\"Спин-байк\",\"exercise-bikes-adjustments\":[\"Сиденье по высоте\",\"Сиденье по горизонтали\"],\"exercise-bikes-pulse\":\"Нагрудный датчик\",\"exercise-bikes-resistance\":\"Механическая\",\"exercise-bikes-flywheel-weight\":\"6–10 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-6",
+    "name": "Беговая дорожка Spirit Run T60", "photo": "movement/cardio.webp",
+    "price": "64&nbsp;740&#8201;₽", "marketPrice": "72&nbsp;510&#8201;₽", "type": "treadmills", "amount": 64740,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[],\"weight\":120,\"treadmills-max-weight\":\"101–120 кг\",\"treadmills-incline\":\"Электрическая регулировка\",\"treadmills-folding\":\"Компактное хранение\",\"treadmills-display\":\"Сенсорный\",\"treadmills-pulse\":\"Совместимость с нагрудным датчиком\",\"treadmills-speed-band\":\"от 20 км/ч\",\"treadmills-speed\":22,\"treadmills-belt-length\":140,\"treadmills-belt-width\":50}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "ellipticals-6",
+    "name": "Эллиптический тренажёр Spirit Orbit E60", "photo": "movement/cardio.webp",
+    "price": "69&nbsp;740&#8201;₽", "marketPrice": "78&nbsp;110&#8201;₽", "type": "ellipticals", "amount": 69740,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"Под заказ\",\"rating\":[\"4,5 и выше\",\"Только с отзывами\"],\"offers\":[],\"weight\":120,\"ellipticals-max-weight\":\"101–120 кг\",\"ellipticals-flywheel-position\":\"Центральное\",\"ellipticals-resistance\":\"Электромагнитная\",\"ellipticals-pulse\":\"Нагрудный датчик\",\"ellipticals-stride-band\":\"от 50 см\",\"ellipticals-stride\":59}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-7",
+    "name": "Велотренажёр Xterra Spin S70", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "51&nbsp;090&#8201;₽", "marketPrice": "57&nbsp;220&#8201;₽", "type": "exercise-bikes", "amount": 51090,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Xterra\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":140,\"exercise-bikes-max-weight\":\"121–150 кг\",\"exercise-bikes-position\":\"Вертикальный\",\"exercise-bikes-adjustments\":\"Сиденье по высоте\",\"exercise-bikes-pulse\":\"Датчики на рукоятках\",\"exercise-bikes-resistance\":\"Магнитная\",\"exercise-bikes-flywheel-weight\":\"11–15 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-7",
+    "name": "Беговая дорожка Hasttings Run T70", "photo": "movement/cardio.webp",
+    "price": "69&nbsp;090&#8201;₽", "marketPrice": "77&nbsp;380&#8201;₽", "type": "treadmills", "amount": 69090,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\",\"Есть в шоуруме\"],\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\",\"Спецпредложение\"],\"weight\":140,\"treadmills-max-weight\":\"121–150 кг\",\"treadmills-incline\":\"Без регулировки\",\"treadmills-folding\":\"Складная\",\"treadmills-display\":\"Сенсорный\",\"treadmills-pulse\":\"Датчики пульса\",\"treadmills-speed-band\":\"от 20 км/ч\",\"treadmills-speed\":24,\"treadmills-belt-length\":145,\"treadmills-belt-width\":52}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "exercise-bikes-8",
+    "name": "Велотренажёр Spirit Velo U80", "photo": "featured-products/onyx-u15-subtle.webp",
+    "price": "55&nbsp;440&#8201;₽", "marketPrice": "62&nbsp;090&#8201;₽", "type": "exercise-bikes", "amount": 55440,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":160,\"exercise-bikes-max-weight\":\"от 150 кг\",\"exercise-bikes-position\":\"Горизонтальный\",\"exercise-bikes-adjustments\":[\"Сиденье по высоте\",\"Сиденье по горизонтали\"],\"exercise-bikes-pulse\":\"Нагрудный датчик\",\"exercise-bikes-resistance\":\"Электромагнитная\",\"exercise-bikes-flywheel-weight\":\"от 15 кг\"}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "treadmills-8",
+    "name": "Беговая дорожка Spirit Run T80", "photo": "movement/cardio.webp",
+    "price": "73&nbsp;440&#8201;₽", "marketPrice": "82&nbsp;250&#8201;₽", "type": "treadmills", "amount": 73440,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":160,\"treadmills-max-weight\":\"от 150 кг\",\"treadmills-incline\":\"С регулировкой\",\"treadmills-folding\":\"Нескладная\",\"treadmills-display\":\"Сенсорный\",\"treadmills-pulse\":\"Совместимость с нагрудным датчиком\",\"treadmills-speed-band\":\"от 20 км/ч\",\"treadmills-speed\":25,\"treadmills-belt-length\":150,\"treadmills-belt-width\":54}"
+  }
+]
