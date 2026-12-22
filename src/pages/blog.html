@@ -1,0 +1,14 @@
+<!-- Figma: 186:9172 (390), 186:8964 (576), 186:8285 (768), 186:7788 (992), 186:7345 (1200), 186:6498 (1440). -->
+@@include('layout/head.html',{"title":"Гид по тренажёрам и тренировкам — блог Hasttings","description":"Статьи Hasttings о тренажёрах, тренировках и выборе оборудования для дома, фитнес-клубов и реабилитации."})
+@@include('layout/header.html',{"inner":true,"homeHref":"/","aboutHref":"/#hs-about"})
+<main aria-labelledby="hs-blog-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Блог',href:''}]"})
+  <div class="hs-blog-heading hs-wrap">
+    <h1 class="hs-catalog-categories__title" id="hs-blog-title">Гид по&nbsp;тренажёрам и&nbsp;тренировкам</h1>
+  </div>
+  @@include('pages/blog/blog-feed/blog-feed.html')
+  @@include('pages/index/journal/journal.html',{"popular":true,"title":"Популярные статьи","modifier":"hs-journal--popular"})
+  @@include('pages/catalog/catalog-newsletter/catalog-newsletter.html',{"blog":true})
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

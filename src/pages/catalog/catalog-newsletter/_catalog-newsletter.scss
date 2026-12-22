@@ -124,3 +124,25 @@
     }
   }
 }
+
+.hs-catalog-newsletter--blog {
+  @include media-breakpoint-down(sm) {
+    .hs-catalog-newsletter__consent .form-check-label {
+      max-width: 302px;
+    }
+  }
+}
+
+// Figma 186:7919: версия блога переходит к двум колонкам уже при 992 px.
+@include media-breakpoint-only(lg) {
+  .hs-catalog-newsletter--blog {
+    padding-block: 56px;
+    background-position: 306px -232px;
+
+    .hs-catalog-newsletter__inner {
+      grid-template-columns: minmax(0, 1fr) 555px;
+      align-items: center;
+      padding-inline: 40px;
+    }
+  }
+}

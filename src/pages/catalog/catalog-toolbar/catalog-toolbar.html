@@ -1,6 +1,7 @@
 <!-- Figma: 158:8013 (390), 158:6796 (576), 157:4918 (768), 157:3631 (992), 157:2645 (1200), 158:8667 (1440). -->
-<div class="hs-catalog-toolbar" data-hs-catalog-toolbar>
+<div class="hs-catalog-toolbar @@if (context.blog) {hs-catalog-toolbar--blog}" @@if (!context.blog) {data-hs-catalog-toolbar}>
   <div class="hs-wrap">
+    @@if (!context.blog) {
     <div class="hs-catalog-toolbar__controls d-flex align-items-center d-md-none">
       <div class="hs-catalog-toolbar__actions d-flex">
         <button class="hs-plain hs-catalog-toolbar__icon" type="button" aria-label="Сортировка" data-bs-toggle="offcanvas" data-bs-target="#hs-catalog-sort" aria-controls="hs-catalog-sort">
@@ -18,10 +19,17 @@
         <img src="@@root/img/catalog-toolbar/chevron.svg" alt="" />
       </button>
     </div>
-    <form class="collapse d-md-block" id="hs-catalog-product-types" method="get">
-      <fieldset class="hs-catalog-toolbar__group d-flex flex-wrap">
-        <legend class="visually-hidden" id="hs-catalog-product-types-label">Тип оборудования</legend>
-        @@loop('ui/choice-tag/choice-tag.html', 'data/catalog-product-types.json')
+    }
+    <form method="get" @@if (context.blog) {data-hs-blog-filters}@@if (!context.blog) {class="collapse d-md-block" id="hs-catalog-product-types"}>
+      <fieldset class="hs-catalog-toolbar__group d-flex @@if (!context.blog) {flex-wrap}">
+        @@if (!context.blog) {
+          <legend class="visually-hidden" id="hs-catalog-product-types-label">Тип оборудования</legend>
+          @@loop('ui/choice-tag/choice-tag.html', 'data/catalog-product-types.json')
+        }
+        @@if (context.blog) {
+          <legend class="visually-hidden">Категория статей</legend>
+          @@loop('ui/choice-tag/choice-tag.html', 'data/blog-categories.json')
+        }
       </fieldset>
     </form>
   </div>

@@ -1,0 +1,95 @@
+.hs-blog-heading {
+  padding-block: 16px;
+
+  h1 {
+    max-width: 358px;
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-block: 24px;
+
+    h1 {
+      max-width: none;
+    }
+  }
+}
+
+// Figma: grid 186:9184 / 186:8976 / 186:8302 / 186:7805 / 186:7362 / 186:6515.
+.hs-blog-feed {
+  &__results {
+    display: grid;
+    gap: 32px;
+    padding-block: 8px 40px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  &__entry {
+    display: flex;
+    min-width: 0;
+  }
+
+  &__grid[hidden],
+  &__entry[hidden],
+  &__more[hidden] {
+    display: none;
+  }
+
+  &__empty {
+    margin: 0;
+  }
+
+  &__more {
+    min-height: 40px;
+    padding-block: 8px;
+    background: $surface;
+    line-height: 24px;
+  }
+
+  @include media-breakpoint-down(md) {
+    &[data-hs-blog-demo]:not([data-hs-blog-ready]) &__entry--desktop {
+      display: none;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__results {
+      padding-top: 0;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    &__more {
+      justify-self: center;
+      min-width: 183px;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__results {
+      gap: 40px;
+      padding-block: 40px 64px;
+    }
+
+    &__grid {
+      gap: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__results {
+      padding-bottom: 100px;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}

@@ -1,11 +1,3 @@
 <div class="swiper-slide hs-journal__slide hs-journal__slide--@@photo">
-  <article class="hs-journal__card d-flex flex-column">
-    <div class="hs-journal__media">
-      <img src="@@root/img/journal/@@photo.png" width="@@width" height="@@height" alt="" loading="lazy" decoding="async" />
-    </div>
-    <div class="hs-journal__copy d-flex flex-column">
-      <h3><a class="hs-plain" data-hs-link>@@title</a></h3>
-      <time datetime="@@datetime">@@date</time>
-    </div>
-  </article>
+  @@include('ui/article-card/article-card.html',{"photo":"@@photo","imageDesktop":"@@imageDesktop","imageMobile":"@@imageMobile","imageDesktopWidth":@@imageDesktopWidth,"imageDesktopHeight":@@imageDesktopHeight,"imageMobileWidth":@@imageMobileWidth,"imageMobileHeight":@@imageMobileHeight,"title":"@@title","datetime":"@@datetime","date":"@@date","alt":"","loading":"lazy"})
 </div>

@@ -1,0 +1,3 @@
+<div class="hs-blog-feed__entry @@if (initial === 'desktop') {hs-blog-feed__entry--desktop}" data-hs-blog-categories="@@categories" @@if (initial === 'extra') {hidden}>
+  @@include('ui/article-card/article-card.html',{"photo":"@@photo","imageDesktop":"@@imageDesktop","imageMobile":"@@imageMobile","imageDesktopWidth":@@imageDesktopWidth,"imageDesktopHeight":@@imageDesktopHeight,"imageMobileWidth":@@imageMobileWidth,"imageMobileHeight":@@imageMobileHeight,"title":"@@title","tabletTitle":"@@if (photo === 'exercise-bike' || photo === 'home-kit') {Сколько места нужно для&nbsp;домашнего спортзала}","datetime":"@@datetime","date":"@@date","alt":"@@alt","variant":"feed","loading":"@@loading"})
+</div>

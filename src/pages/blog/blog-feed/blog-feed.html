@@ -1,0 +1,12 @@
+<!-- Figma: tabs 186:9178 / 186:8970 / 186:8293 / 186:7796 / 186:7353 / 186:6506. -->
+<section class="hs-blog-feed" aria-label="Статьи блога" data-hs-blog-demo>
+  @@include('pages/catalog/catalog-toolbar/catalog-toolbar.html',{"blog":true})
+  <div class="hs-wrap hs-blog-feed__results">
+    <div class="hs-blog-feed__grid" id="hs-blog-articles" data-hs-blog-grid>
+      @@loop('pages/blog/blog-feed/blog-entry.html', 'data/blog-articles.json')
+    </div>
+    <p class="hs-blog-feed__empty" data-hs-blog-empty hidden>В&nbsp;этой категории пока нет статей.</p>
+    <p class="visually-hidden" role="status" data-hs-blog-status></p>
+    <button class="hs-button hs-button--secondary hs-blog-feed__more" type="button" aria-controls="hs-blog-articles" data-hs-blog-more hidden>Показать больше</button>
+  </div>
+</section>

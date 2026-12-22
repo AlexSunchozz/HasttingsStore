@@ -1,0 +1,82 @@
+.hs-article-card {
+  width: 100%;
+  min-width: 0;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--hs-article-card-background, #{$surface});
+
+  &__media {
+    position: relative;
+    height: 216px;
+    overflow: clip;
+    border-radius: 8px;
+    background: $white;
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+  }
+
+  &--home-space &__media {
+    border-radius: 4px;
+  }
+
+  &__copy {
+    flex: 1;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px;
+
+    h3 {
+      @include metrics(map-get($type, subtitle));
+      margin: 0;
+    }
+
+    time {
+      @include text(small);
+      color: $secondary-text;
+      line-height: 20px;
+    }
+  }
+
+  &--feed &__media {
+    height: auto;
+    aspect-ratio: 342 / 216;
+  }
+
+  @include media-breakpoint-up(md) {
+    gap: 30px;
+    padding-bottom: 24px;
+    border-radius: 16px;
+
+    &__media,
+    &--home-space &__media {
+      height: 225px;
+      border-radius: 12px;
+    }
+
+    &__copy {
+      gap: 16px;
+      padding: 0 16px;
+
+      h3 {
+        @include text(h4);
+      }
+
+      time {
+        line-height: 1.3;
+      }
+    }
+
+    &--feed &__media {
+      height: auto;
+      aspect-ratio: 309 / 225;
+    }
+  }
+}

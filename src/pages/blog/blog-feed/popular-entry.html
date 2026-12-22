@@ -1,0 +1,5 @@
+@@if (context.popular) {
+  <div class="swiper-slide hs-journal__slide hs-journal__slide--@@photo">
+    @@include('ui/article-card/article-card.html',{"photo":"@@photo","imageDesktop":"@@imageDesktop","imageMobile":"@@imageMobile","imageDesktopWidth":@@imageDesktopWidth,"imageDesktopHeight":@@imageDesktopHeight,"imageMobileWidth":@@imageMobileWidth,"imageMobileHeight":@@imageMobileHeight,"title":"@@title","datetime":"@@datetime","date":"@@date","alt":"@@alt","variant":"popular","loading":"lazy"})
+  </div>
+}

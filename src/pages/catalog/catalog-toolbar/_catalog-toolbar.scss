@@ -59,3 +59,55 @@
     }
   }
 }
+
+.hs-catalog-toolbar--blog {
+  background: transparent;
+
+  .hs-catalog-toolbar__group {
+    flex-wrap: wrap;
+  }
+
+  @include media-breakpoint-down(md) {
+    .hs-wrap {
+      padding-inline: 0;
+    }
+
+    .hs-catalog-toolbar__group {
+      flex-wrap: nowrap;
+      align-items: center;
+      padding: 0 var(--hs-gutter);
+      overflow-x: auto;
+      scroll-padding-inline: var(--hs-gutter);
+      scrollbar-width: none;
+    }
+
+    .hs-choice-tag {
+      position: relative;
+      flex: 0 0 auto;
+    }
+
+    .hs-choice-tag__label {
+      min-height: 40px;
+      background: $white;
+    }
+
+    .hs-choice-tag :checked + .hs-choice-tag__label {
+      background: $ink;
+    }
+
+    .hs-choice-tag :focus-visible + .hs-choice-tag__label {
+      outline-offset: -3px;
+      outline-color: currentColor;
+    }
+
+    .hs-choice-tag--blog-desktop {
+      display: none;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    .hs-choice-tag--blog-mobile {
+      display: none;
+    }
+  }
+}

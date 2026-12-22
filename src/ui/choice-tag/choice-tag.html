@@ -1,4 +1,4 @@
-<label class="hs-choice-tag">
+<label class="hs-choice-tag @@if (context.modifier) {@@modifier}">
   <input class="visually-hidden" type="radio" name="@@group" value="@@value" @@if (value === 'all') {checked} />
   <span class="hs-choice-tag__label">@@label</span>
 </label>

@@ -1,0 +1,52 @@
+[
+  {
+    "group": "hs-blog-category",
+    "value": "all",
+    "label": "Все&nbsp;статьи"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "home",
+    "label": "Для&nbsp;дома"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "fitness",
+    "label": "Для&nbsp;фитнес-клубов"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "rehab",
+    "label": "Реабилитация"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "reviews",
+    "label": "Обзоры и&nbsp;советы"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "news",
+    "label": "Новости"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "guides",
+    "label": "Инструкции"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "training",
+    "label": "Тренировки"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "area-medium",
+    "label": "30–45&nbsp;м²"
+  },
+  {
+    "group": "hs-blog-category",
+    "value": "area-large",
+    "label": "От&nbsp;45&nbsp;м²"
+  }
+]

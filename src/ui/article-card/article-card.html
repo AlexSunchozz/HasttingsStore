@@ -1,0 +1,19 @@
+<article class="hs-article-card hs-article-card--@@photo @@if (context.variant) {hs-article-card--@@variant} d-flex flex-column">
+  <div class="hs-article-card__media">
+    <picture>
+      <source media="(min-width: 768px)" srcset="@@root/img/journal/@@imageDesktop" width="@@imageDesktopWidth" height="@@imageDesktopHeight" />
+      <img src="@@root/img/journal/@@imageMobile" width="@@imageMobileWidth" height="@@imageMobileHeight" alt="@@alt" loading="@@loading" decoding="async" />
+    </picture>
+  </div>
+  <div class="hs-article-card__copy d-flex flex-column">
+    <h3>
+      <a class="hs-plain" data-hs-link>
+        @@if (!context.tabletTitle) {@@title}
+        @@if (context.tabletTitle) {
+          <span class="d-md-none d-xl-inline">@@title</span><span class="d-none d-md-inline d-xl-none">@@tabletTitle</span>
+        }
+      </a>
+    </h3>
+    <time datetime="@@datetime">@@date</time>
+  </div>
+</article>
