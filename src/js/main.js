@@ -7,6 +7,7 @@ import initCatalogToolbar from '../pages/catalog/catalog-toolbar/catalog-toolbar
 import initCatalogProducts from '../pages/catalog/catalog-products/catalog-products.js';
 import initCatalogDemo from '../pages/catalog/catalog-products/catalog-demo.js';
 import initBlogDemo from '../pages/blog/blog-feed/blog-demo.js';
+import initContactsRequest from '../pages/contacts/contacts-request/contacts-request.js';
 initCore();
 initHero();
 initFeaturedProducts();
@@ -16,3 +17,4 @@ initCatalogToolbar();
 initCatalogProducts();
 initCatalogDemo();
 initBlogDemo();
+initContactsRequest();

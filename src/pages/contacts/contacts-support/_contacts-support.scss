@@ -1,0 +1,71 @@
+.hs-contacts-support {
+  position: relative;
+  background: $surface;
+  padding-block: var(--hs-contacts-section-padding);
+
+  &__inner {
+    display: grid;
+    gap: 32px;
+  }
+
+  &__cards {
+    @include list-unstyled();
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin: 0;
+  }
+
+  .hs-benefit-card {
+    gap: 8px;
+
+    h3 {
+      flex: none;
+    }
+
+    &__action {
+      align-self: start;
+      margin-top: auto;
+      padding-top: 8px;
+      line-height: 1.24;
+      text-decoration: underline;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__cards {
+      gap: 20px;
+    }
+
+    .hs-benefit-card {
+      gap: 16px;
+
+      h3 {
+        @include text(h4);
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &::after {
+      @include hs-section-edge(left bottom, max(100%, 1440px) 100%, $color: white);
+      inset: auto 0 0;
+      height: 40PX;
+    }
+
+    &__inner {
+      gap: 64px;
+    }
+
+    &__cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @include media-breakpoint-only(lg) {
+    // В 2:21264 заголовок второй карточки шире её текстовой колонки.
+    .hs-benefit-card h3 {
+      margin-inline-end: -16px;
+    }
+  }
+}

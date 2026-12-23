@@ -1,0 +1,39 @@
+<section class="hs-contacts-showroom" aria-labelledby="hs-contacts-showroom-title">
+  <div class="hs-wrap hs-contacts-showroom__inner">
+    <div class="hs-contacts-showroom__layout">
+      <div class="hs-contacts-showroom__content">
+        <div class="hs-contacts-showroom__intro">
+          <p class="hs-contacts-showroom__eyebrow">Шоурум Hasttings</p>
+          <h2 class="hs-title" id="hs-contacts-showroom-title">Попробуйте тренажёры <span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span></h2>
+          <p class="hs-contacts-showroom__description">Протестируйте несколько моделей: оцените ход&nbsp;полотна, длину шага, посадку и&nbsp;удобство управления. Специалист объяснит различия и&nbsp;поможет выбрать оборудование под&nbsp;тренировки.</p>
+        </div>
+        <address class="hs-contacts-showroom__address d-flex align-items-center">
+          <img src="@@root/img/header/pin.svg" width="20" height="20" alt="" />
+          <div>Москва, Кировоградская, 11&nbsp;к1 <small>м. Пражская</small></div>
+        </address>
+        <div class="hs-contacts-showroom__hours">
+          <h3>График работы</h3>
+          <p>Пн–пт: 9:00–19:00, сб–вс: выходные.</p>
+        </div>
+        <div class="hs-contacts-showroom__actions">
+          <a class="hs-button" href="https://yandex.ru/maps/org/hasttings/30441471588/?indoorLevel=2&amp;ll=37.606631%2C55.614562&amp;z=16.99" target="_blank" rel="noopener">Построить маршрут</a>
+          @@include('pages/contacts/contacts-messengers.html',{"light":false,"size":20})
+        </div>
+      </div>
+      <div class="hs-contacts-showroom__media">
+        @@include('sections/showroom-map/showroom-map.html',{"modifier":"hs-contacts-showroom__map"})
+        <picture class="hs-contacts-showroom__photo">
+          <source media="(min-width: 768px)" srcset="@@root/img/contacts/showroom-desktop.webp" width="390" height="567" />
+          <img src="@@root/img/contacts/showroom-mobile.webp" width="358" height="260" alt="Тренажёры в шоуруме Hasttings" loading="lazy" />
+        </picture>
+      </div>
+    </div>
+    <div class="hs-contacts-showroom__pickup">
+      <div>
+        <h3>Планируете самовывоз?</h3>
+        <p>Заранее согласуйте самовывоз с&nbsp;менеджером. Уточним готовность заказа, время выдачи и&nbsp;размеры упаковки.</p>
+      </div>
+      <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Уточнить самовывоз</button>
+    </div>
+  </div>
+</section>

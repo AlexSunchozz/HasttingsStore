@@ -9,15 +9,7 @@
       <img src="@@root/img/header/pin.svg" width="24" height="24" alt="" />
       <span>Москва, Кировоградская, 11&nbsp;к1</span>
     </p>
-    <div class="hs-showroom__map" role="region" aria-label="Карта проезда к шоуруму">
-      <iframe
-        class="hs-showroom__map-frame"
-        src="https://yandex.ru/map-widget/v1/?lang=ru_RU&amp;scroll=false&amp;source=constructor-api&amp;um=constructor%3Ab76037d25247c6f7aa0b9d730ecec4c9a903d23ed4e8eb001985d05e282dff3c"
-        title="Яндекс Карта проезда к шоуруму Hasttings"
-        loading="lazy"
-        allow="geolocation"
-      ></iframe>
-    </div>
+    @@include('sections/showroom-map/showroom-map.html')
     <a class="hs-button hs-showroom__directions" target="_blank" href="https://yandex.ru/maps/org/hasttings/30441471588/?indoorLevel=2&ll=37.606631%2C55.614562&z=16.99">Как&nbsp;добраться</a>
     <ul class="hs-showroom__benefits list-unstyled">
       @@include('ui/benefit-card/benefit-card.html',{"title":"Протестировать оборудование","copy":"Оценить тренажёр в&nbsp;работе до&nbsp;покупки"})

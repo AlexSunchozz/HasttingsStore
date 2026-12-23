@@ -1,0 +1,12 @@
+<!-- Figma: 2:21747 (390), 2:20556 (576), 2:21469 (768), 2:21195 (992), 2:20921 (1200), 2:20395 (1440). -->
+@@include('layout/head.html',{"title":"Контакты Hasttings","description":"Контакты магазина Hasttings, адрес и график работы шоурума в Москве. Запишитесь на тест-драйв или задайте вопрос."})
+@@include('layout/header.html',{"inner":true,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-contacts" aria-labelledby="hs-contacts-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Контакты',href:''}]"})
+  @@include('pages/contacts/contacts-overview/contacts-overview.html')
+  @@include('pages/contacts/contacts-showroom/contacts-showroom.html')
+  @@include('pages/contacts/contacts-support/contacts-support.html')
+  @@include('pages/contacts/contacts-request/contacts-request.html')
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

@@ -119,14 +119,11 @@
       padding-block: 64px;
       min-height: 676px;
       &::after {
-        content: '';
-        position: absolute;
+        @include hs-section-edge(center, contain);
         bottom: 0;
         left: 0;
         width: 1440px;
         height: 40px;
-        background: url('../img/about/edge.svg') center/contain no-repeat;
-        pointer-events: none;
       }
     }
     &__content {

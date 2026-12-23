@@ -271,12 +271,9 @@
     padding-block: 128px;
 
     &::before {
-      position: absolute;
+      @include hs-section-edge(right top, 1450px 40px, right);
       inset: -40px 0 auto;
       height: 40px;
-      background: url('../img/special-offers/edge.svg') right top / 1450px 40px no-repeat;
-      pointer-events: none;
-      content: '';
     }
 
     &__artwork {

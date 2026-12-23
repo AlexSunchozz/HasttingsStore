@@ -1,0 +1,275 @@
+.hs-contacts-request {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding-block: var(--hs-contacts-section-padding);
+  scroll-margin-top: 80px;
+  @include text(body);
+
+  &__intro,
+  &__form {
+    display: grid;
+    align-content: start;
+    gap: 16px;
+    min-width: 0;
+    padding: 16px;
+    border-radius: var(--hs-contacts-radius);
+  }
+
+  &__intro {
+    position: relative;
+    isolation: isolate;
+    gap: 24px;
+    overflow: hidden;
+    background: $artwork-charcoal;
+    color: white;
+
+    &::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: url('../img/contacts/brand-mobile.svg') left top / 358px 299px no-repeat;
+      content: '';
+    }
+  }
+
+  &__photo {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+  }
+
+  &__intro-copy {
+    display: grid;
+    gap: 8px;
+    max-width: 590px;
+
+    h2 {
+      @include text(title);
+      margin: 0;
+    }
+
+    a {
+      justify-self: start;
+      font-weight: 500;
+    }
+  }
+
+  &__eyebrow {
+    @include text(small);
+    padding-bottom: 8px;
+  }
+
+  &__form {
+    background: linear-gradient(134.2deg, $surface 18.0702%, $light-line 100%);
+
+    > .hs-button {
+      min-height: 40px;
+    }
+
+    .form-control {
+      @include text(body);
+      min-height: 40px;
+      padding: 8px 16px;
+      border: 0;
+      border-radius: 8px;
+
+      &::placeholder {
+        color: rgba($text-primary, 0.5);
+        opacity: 1;
+      }
+    }
+
+    textarea.form-control {
+      min-height: 74px;
+      padding-block: 16px;
+      resize: vertical;
+    }
+  }
+
+  &__fields,
+  &__pair,
+  &__field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  &__field {
+    gap: 8px;
+
+    label {
+      @include text(small);
+    }
+  }
+
+  &__upload {
+    position: relative;
+
+    input:focus-visible + label {
+      outline: 2px solid $ink;
+      outline-offset: 2px;
+    }
+
+    input[aria-invalid='true'] + label {
+      border-color: var(--bs-danger);
+    }
+  }
+
+  &__upload-label {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    min-height: 100px;
+    border: 1px dashed $secondary-text;
+    border-radius: 8px;
+    padding: 12px 16px;
+    background: rgba(white, 0.3);
+    cursor: pointer;
+    @include text(small);
+    line-height: 20px;
+
+    > span > span {
+      display: block;
+
+      &:first-child {
+        color: rgba($text-primary, 0.5);
+      }
+
+      &:last-child {
+        color: $secondary-text;
+      }
+    }
+  }
+
+  &__upload-status {
+    @include text(small);
+
+    &:not(:empty) {
+      padding-top: 8px;
+    }
+  }
+
+  &__consent.form-check {
+    gap: 12px;
+    min-height: 64px;
+    margin: 0;
+    padding: 0;
+
+    .form-check-input {
+      flex: 0 0 16px;
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      border: 0;
+      border-radius: 4px;
+
+      &:checked {
+        background-color: $brand;
+      }
+    }
+
+    .form-check-label {
+      @include text(caption);
+    }
+
+    a {
+      color: inherit;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    gap: 20px;
+    scroll-margin-top: 116px;
+
+    &__intro,
+    &__form {
+      padding: 40px;
+    }
+
+    &__intro {
+      min-height: 560px;
+
+      &::before {
+        background-image: url('../img/contacts/brand-desktop.svg');
+        background-size: 670px 560px;
+      }
+    }
+
+    &__intro-copy {
+      gap: 16px;
+
+      h2 {
+        font-size: 56px;
+        line-height: 0.9;
+      }
+    }
+
+    &__eyebrow {
+      padding-bottom: 16px;
+    }
+
+    &__form {
+      gap: 24px;
+    }
+
+    &__fields,
+    &__pair {
+      gap: 20px;
+    }
+
+    &__pair {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__form textarea.form-control {
+      min-height: 86px;
+    }
+
+    &__upload-label {
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 64px;
+      gap: 10px;
+      @include text(button);
+
+      > span {
+        display: grid;
+        gap: 6px;
+      }
+    }
+
+    &__consent.form-check {
+      min-height: 0;
+      align-items: center;
+
+      .form-check-label {
+        line-height: 1;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+
+    &__intro-copy > p:not(.hs-contacts-request__eyebrow) {
+      max-width: 487px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    gap: 20px;
+  }
+}

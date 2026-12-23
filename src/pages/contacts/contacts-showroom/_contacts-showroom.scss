@@ -1,0 +1,225 @@
+.hs-contacts-showroom {
+  position: relative;
+  padding-block: 20px 40px;
+  color: $secondary-text;
+  @include text(body);
+
+  &__inner,
+  &__layout,
+  &__media {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  &__content {
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  &__intro {
+    max-width: 100%;
+    margin-bottom: 8px;
+  }
+
+  &__eyebrow {
+    @include text(small);
+  }
+
+  .hs-title {
+    margin-block: 16px 8px;
+    color: $ink;
+  }
+
+  &__address {
+    gap: 8px;
+    margin: 0;
+    @include text(medium);
+    line-height: normal;
+    letter-spacing: -0.02em;
+
+    img {
+      flex: none;
+    }
+
+    small {
+      display: block;
+      @include text(caption);
+    }
+  }
+
+  &__hours {
+    h3 {
+      @include text(medium);
+      margin: 0 0 4px;
+      color: $ink;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 16px;
+
+    > .hs-button {
+      flex: 1 1 auto;
+    }
+  }
+
+  .hs-button {
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 1.3;
+  }
+
+  &__media {
+    gap: 16px;
+  }
+
+  &__media :is(&__map, &__photo) {
+    grid-area: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 358 / 260;
+    border-radius: var(--hs-contacts-radius);
+    overflow: hidden;
+  }
+
+  &__photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  &__pickup {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: var(--hs-contacts-radius);
+    background: $ink;
+    color: white;
+    padding: var(--hs-contacts-card-padding);
+
+    h3 {
+      @include text(subtitle);
+      margin: 0 0 8px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-block: var(--hs-contacts-section-padding);
+
+    &__content {
+      gap: 24px;
+    }
+
+    &__intro {
+      max-width: none;
+      margin-bottom: 0;
+    }
+
+    .hs-title {
+      margin-top: 32px;
+    }
+
+    &__description,
+    &__address {
+      font-size: 18px;
+    }
+
+    &__address {
+      img {
+        width: 40px;
+        height: 40px;
+      }
+
+      small {
+        margin-top: 4px;
+      }
+    }
+
+    &__hours {
+      @include text(small);
+
+      h3 {
+        margin-bottom: 8px;
+        font-size: 24px;
+      }
+    }
+
+    &__actions {
+      justify-self: start;
+      margin-top: 0;
+    }
+
+    &__media {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__media :is(&__map, &__photo) {
+      height: 400px;
+      aspect-ratio: auto;
+    }
+
+    &__pickup {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+
+      h3 {
+        @include text(h4);
+        margin-bottom: 16px;
+      }
+
+      .hs-button {
+        flex: none;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &::after {
+      @include hs-section-edge(left bottom, max(100%, 1440px) 100%, $color: $surface);
+      inset: auto 0 0;
+      height: 40PX;
+    }
+
+    .hs-title {
+      margin-bottom: 16px;
+    }
+
+    &__actions {
+      margin-top: 16px;
+    }
+
+    &__media :is(&__map, &__photo) {
+      height: 567px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block-start: 60px;
+
+    &__inner,
+    &__layout {
+      gap: 48px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__layout {
+      grid-template-columns: minmax(0, 502fr) minmax(0, 796fr);
+      gap: 62px;
+      align-items: center;
+    }
+
+    &__description {
+      max-width: 466px;
+    }
+  }
+}

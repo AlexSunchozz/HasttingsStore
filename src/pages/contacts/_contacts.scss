@@ -1,0 +1,30 @@
+.hs-contacts {
+  --hs-contacts-radius: 8px;
+  --hs-contacts-card-padding: 16px;
+  --hs-contacts-section-padding: 40px;
+
+  p {
+    margin: 0;
+  }
+
+  &__messengers {
+    flex: none;
+
+    img {
+      display: block;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-contacts-radius: 16px;
+    --hs-contacts-card-padding: 24px;
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-contacts-section-padding: 64px;
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-contacts-section-padding: 100px;
+  }
+}

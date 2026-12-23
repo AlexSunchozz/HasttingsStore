@@ -18,3 +18,18 @@
     }
   }
 }
+
+@mixin hs-section-edge($position, $size, $side: left, $color: null, $fragment: '') {
+  $image: url('../img/shared/section-edge-#{$side}.svg#{$fragment}');
+
+  position: absolute;
+  content: '';
+  pointer-events: none;
+
+  @if $color == null {
+    background: $image $position / $size no-repeat;
+  } @else {
+    background-color: $color;
+    mask: $image $position / $size no-repeat;
+  }
+}

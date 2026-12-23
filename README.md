@@ -43,6 +43,7 @@ src/
 - Кнопка подбора открывает hs-call, подпись модели — hs-buy. HTML-валидация предшествует всплывающему событию hs:submit на форме. detail.type равен call, buy или search. detail.data — FormData с name, phone и consent либо query. Серверный обработчик, ответы и навигация по результатам отсутствуют.
 - Встроенная форма секции «Подбор оборудования» использует то же событие `hs:submit`. Для неё `detail.type` равен `equipment-selection`, а `detail.data` содержит `name`, `phone`, `comment` и `consent`.
 - Форма подписки каталога отправляет `hs:submit` с `detail.type` равным `newsletter` и полями `email` и `consent` в `detail.data`. Обработчик подписки и адрес политики конфиденциальности задаются при интеграции.
+- В `/contacts` виджет карты общий с главной. Встроенная форма отправляет `hs:submit` с `detail.type` равным `contacts-request` и полями `name`, `phone`, `topic`, `comment`, `attachment` и `consent` в `detail.data`. Для 1С-Битрикс подключите обработчик `FormData`, проверку файла на сервере и адреса политики конфиденциальности и мессенджеров. Допустимые расширения файла — PDF, DOC, DOCX, XLS, XLSX, TXT. Максимальный размер — 10 МБ.
 - Места для будущих адресов отмечены data-hs-link. Указать href после получения маршрутов. Включение закреплённого меню определяется в src/layout/header.js.
 - Визуальные правила и источники собраны в PROJECT_RULES.md, ограничения — в TODO.md.
 

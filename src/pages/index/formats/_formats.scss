@@ -195,14 +195,11 @@
     padding-block: 64px;
 
     &::before {
-      position: absolute;
+      @include hs-section-edge(left bottom, 1440px 41px, $fragment: '#full');
       inset: auto 0 100%;
       height: 41px;
       max-width: 1440px;
       margin-inline: 0;
-      background: url('../img/formats/edge.svg') left bottom / 1440px 41px no-repeat;
-      pointer-events: none;
-      content: '';
     }
   }
 

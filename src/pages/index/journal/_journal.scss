@@ -104,12 +104,9 @@
 
     // Белая кромка из макета лежит поверх предыдущей секции.
     &:not(&--popular)::before {
-      content: '';
-      position: absolute;
+      @include hs-section-edge(right -5px bottom, 1450px 40px, right);
       inset: auto 0 100%;
       height: 40px;
-      background: url('../img/journal/edge.svg') right -5px bottom / 1450px 40px no-repeat;
-      pointer-events: none;
     }
   }
 }

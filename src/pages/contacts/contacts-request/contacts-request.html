@@ -1,0 +1,54 @@
+<section class="hs-contacts-request hs-wrap" id="hs-contacts-request" tabindex="-1" aria-labelledby="hs-contacts-request-title">
+  <div class="hs-contacts-request__intro">
+    <picture class="hs-contacts-request__photo" aria-hidden="true">
+      <source media="(min-width: 1200px)" srcset="@@root/img/contacts/application-desktop.webp" />
+      <source media="(min-width: 768px)" srcset="@@root/img/contacts/application-tablet.webp" />
+      <img src="@@root/img/contacts/application-mobile.webp" width="358" height="299" alt="" loading="lazy" />
+    </picture>
+    <div class="hs-contacts-request__intro-copy">
+      <p class="hs-contacts-request__eyebrow">Связаться с&nbsp;Hasttings</p>
+      <h2 id="hs-contacts-request-title">Записаться в&nbsp;шоурум<br /><span class="hs-accent">или&nbsp;задать вопрос</span></h2>
+      <p>Оставьте телефон и&nbsp;расскажите, что&nbsp;вас интересует. Для&nbsp;тест-драйва укажите модели, которые хотите попробовать, и&nbsp;удобный день посещения.</p>
+      <a class="hs-plain" href="tel:+74993021590">+7&nbsp;499&nbsp;302-15-90</a>
+    </div>
+    @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+  </div>
+  <form class="hs-contacts-request__form" data-hs-form="contacts-request" method="post" enctype="multipart/form-data" aria-labelledby="hs-contacts-request-title">
+    <div class="hs-contacts-request__fields">
+      <div class="hs-contacts-request__pair">
+        <div class="hs-contacts-request__field">
+          <label for="hs-contacts-name">Имя *</label>
+          <input class="form-control" id="hs-contacts-name" type="text" name="name" autocomplete="name" placeholder="Имя" required />
+        </div>
+        <div class="hs-contacts-request__field">
+          <label for="hs-contacts-phone">Телефон *</label>
+          <input class="form-control" id="hs-contacts-phone" type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" pattern="(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+" required />
+        </div>
+      </div>
+      <div class="hs-contacts-request__field">
+        <label for="hs-contacts-topic">Тема обращения</label>
+        <input class="form-control" id="hs-contacts-topic" type="text" name="topic" />
+      </div>
+      <div class="hs-contacts-request__field">
+        <label for="hs-contacts-comment">Комментарий</label>
+        <textarea class="form-control" id="hs-contacts-comment" name="comment" rows="2" placeholder="Модели для тест-драйва, желаемая дата посещения или вопрос"></textarea>
+      </div>
+      <div class="hs-contacts-request__upload">
+        <input class="visually-hidden" id="hs-contacts-attachment" type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.txt" aria-describedby="hs-contacts-attachment-hint hs-contacts-attachment-status" />
+        <label for="hs-contacts-attachment" class="hs-contacts-request__upload-label">
+          <img src="@@root/img/contacts/attachment.svg" width="24" height="24" alt="" />
+          <span>
+            <span>План помещения или&nbsp;спецификация</span>
+            <span id="hs-contacts-attachment-hint">PDF, DOC, DOCX, XLS, XLSX, TXT · до&nbsp;10&nbsp;МБ</span>
+          </span>
+        </label>
+        <p id="hs-contacts-attachment-status" class="hs-contacts-request__upload-status" role="status"></p>
+      </div>
+    </div>
+    <div class="form-check hs-contacts-request__consent d-flex">
+      <input class="form-check-input" id="hs-contacts-consent" type="checkbox" name="consent" required />
+      <label class="form-check-label" for="hs-contacts-consent">Нажимая кнопку «Отправить заявку», вы&nbsp;подтверждаете, что&nbsp;ознакомлены <br class="d-none d-md-inline" />с&nbsp;<a class="text-decoration-underline" data-hs-link>политикой конфиденциальности</a> и&nbsp;соглашаетесь на&nbsp;получение маркетинговых рассылок</label>
+    </div>
+    <button class="hs-button" type="submit">Отправить заявку</button>
+  </form>
+</section>
