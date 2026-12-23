@@ -524,6 +524,10 @@ body:has(.hs-dock) {
       border: none;
       padding-inline: 0;
       color: $ink;
+
+      &:focus {
+        box-shadow: none;
+      }
     }
     button {
       order: -1;

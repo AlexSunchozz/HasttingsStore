@@ -93,7 +93,7 @@
     height: 24px;
   }
 
-  :is(.form-control, .form-check-input, &__submit, a[href]):focus-visible {
+  & :is(.form-control, .form-check-input, &__submit, a[href]):focus-visible {
     outline: 2px solid $white;
     outline-offset: 2px;
   }
@@ -135,7 +135,7 @@
     }
 
     &__submit {
-      width: auto;
+      width: 100%;
       line-height: 1.3;
     }
   }

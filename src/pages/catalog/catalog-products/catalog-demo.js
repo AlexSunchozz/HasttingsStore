@@ -39,6 +39,29 @@ export default function initCatalogDemo() {
     const filters = new Map();
     const requestedPage = Number(new URLSearchParams(location.search).get('page'));
     let page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
+    let visibleCards = [];
+    let columns;
+
+    const placePromos = (nextColumns) => {
+      columns = nextColumns;
+      let previousSlot = 0;
+      promos.forEach((promo, index) => {
+        promo.hidden = visibleCards.length === 0;
+        if (promo.hidden) return;
+
+        // Round the slot up to the end of a row, or stop at the last available card.
+        const preferredSlot = Number(promo.dataset.hsCatalogPromoAfter);
+        const slot = Math.min(Math.ceil(preferredSlot / columns) * columns, visibleCards.length);
+        const anchor = slot === previousSlot ? promos[index - 1] : visibleCards[slot - 1];
+        if (anchor.nextElementSibling !== promo) {
+          const focused = document.activeElement;
+          anchor.after(promo);
+          if (promo.contains(focused)) focused.focus({ preventScroll: true });
+        }
+        previousSlot = slot;
+      });
+    };
+    const readColumns = () => Number(getComputedStyle(grid).getPropertyValue('--hs-catalog-columns'));
 
     const render = () => {
       const type = main.querySelector('[name="hs-catalog-product-type"]:checked')?.value ?? 'all';
@@ -52,18 +75,13 @@ export default function initCatalogDemo() {
       const pageCount = Math.ceil(matches.length / pageSize);
       page = Math.min(page, pageCount || 1);
       const start = (page - 1) * pageSize;
-      const visibleCards = matches.slice(start, start + pageSize).map(({ card }) => card);
+      visibleCards = matches.slice(start, start + pageSize).map(({ card }) => card);
       const visible = new Set(visibleCards);
       products.forEach(({ card }) => { card.hidden = !visible.has(card); });
 
-      // Keep banners at their slots. Short pages display both after the last card.
-      const pageNodes = [...visibleCards];
-      promos.forEach((promo, index) => {
-        promo.hidden = visibleCards.length === 0;
-        pageNodes.splice(Math.min(Number(promo.dataset.hsCatalogPromoAfter), visibleCards.length) + index, 0, promo);
-      });
-      grid.prepend(...pageNodes);
       grid.hidden = matches.length === 0;
+      grid.prepend(...visibleCards);
+      placePromos(readColumns());
       status.classList.toggle('visually-hidden', matches.length > 0);
       status.textContent = matches.length
         ? `Найдено товаров: ${matches.length}. Страница ${page} из ${pageCount}.`
@@ -120,5 +138,9 @@ export default function initCatalogDemo() {
 
     initialized.add(section);
     render();
+    window.addEventListener('resize', () => {
+      const nextColumns = readColumns();
+      if (nextColumns !== columns) placePromos(nextColumns);
+    });
   });
 }
