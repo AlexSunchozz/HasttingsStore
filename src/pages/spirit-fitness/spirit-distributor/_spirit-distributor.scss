@@ -1,0 +1,122 @@
+.hs-spirit-distributor {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: $white;
+  background: linear-gradient(rgba($artwork-black, 0.75), rgba($artwork-black, 0.75)),
+    $ink url('../img/spirit-fitness/distributor.webp') center / cover no-repeat;
+
+  &__inner,
+  &__content,
+  &__intro {
+    display: grid;
+    gap: 24px;
+  }
+
+  &__inner {
+    gap: 32px;
+    padding-block: var(--hs-spirit-space);
+  }
+
+  &__logo {
+    width: 297px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  &__intro {
+    gap: 8px;
+
+    h2 {
+      @include metrics(map-get($type, subtitle));
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding-top: 4px;
+      color: rgba($white, 0.8);
+
+      span {
+        font-size: 80px;
+        line-height: 1;
+      }
+    }
+
+    p {
+      @include text(body);
+    }
+  }
+
+  &__date {
+    display: none;
+  }
+
+  @include media-breakpoint-up(md) {
+    &__inner {
+      gap: 24px;
+    }
+
+    &__logo {
+      width: 408.94px;
+    }
+
+    &__content {
+      gap: 24px;
+      justify-items: start;
+    }
+
+    &__intro {
+      gap: 4px;
+
+      h2 {
+        padding: 0;
+        line-height: 1.1;
+
+        span {
+          font-size: 120px;
+          line-height: 1.1;
+        }
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__content {
+      gap: 40px;
+    }
+
+    &__intro p {
+      font-size: 20px;
+      line-height: 28px;
+    }
+
+    &__date {
+      display: block;
+      position: absolute;
+      bottom: -110px;
+      left: 50%;
+      z-index: -1;
+      translate: -50% 0;
+      color: rgba($white, 0.2);
+      font: 400 200px / 1.1 $display;
+      white-space: nowrap;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__inner {
+      grid-template-columns: minmax(0, 408.94px) minmax(0, 729px);
+      justify-content: space-between;
+    }
+
+    &__date {
+      bottom: -114px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__inner {
+      padding-right: calc(var(--hs-gutter) + 56.06px);
+      padding-bottom: 150px;
+    }
+  }
+}

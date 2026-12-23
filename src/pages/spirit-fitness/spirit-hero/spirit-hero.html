@@ -1,0 +1,21 @@
+<!-- Figma: 12:7672, 12:7375, 12:7040, 12:6707, 12:6374, 12:6015. -->
+<section class="hs-spirit-hero" aria-labelledby="hs-spirit-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Бренды',href:'/brands'},{label:'Spirit Fitness',href:''}]"})
+  <div class="hs-wrap hs-spirit-hero__inner">
+    <div class="hs-spirit-hero__content">
+      <p class="hs-spirit__eyebrow">Американский бренд спортивного оборудования</p>
+      <div class="hs-spirit-hero__intro">
+        <h1 class="hs-spirit-hero__title" id="hs-spirit-title"><span>Spirit</span> Fitness</h1>
+        <p>Тренажеры для&nbsp;дома и&nbsp;фитнес-клубов. Spirit Fitness выпускает спортивное оборудование с&nbsp;1983 года, уделяя особое внимание конструкции, деталям и&nbsp;качеству производства.</p>
+      </div>
+      <div class="hs-spirit-hero__actions d-flex flex-column flex-md-row">
+        <a class="hs-button" href="#hs-spirit-ranges">Смотреть оборудование</a>
+        <a class="hs-button hs-button--secondary" href="#hs-spirit-history">О&nbsp;бренде</a>
+      </div>
+    </div>
+    <picture class="hs-spirit-hero__media">
+      <source media="(min-width: 768px)" srcset="@@root/img/spirit-fitness/hero-desktop.webp" width="2880" height="1400" />
+      <img src="@@root/img/spirit-fitness/hero-mobile.webp" width="4095" height="1782" alt="Беговая дорожка Spirit Fitness во время тренировки" fetchpriority="high" />
+    </picture>
+  </div>
+</section>

@@ -1,0 +1,130 @@
+// Figma: 12:7800, 12:7511, 12:7231, 12:6898, 12:6565, 12:6200.
+.hs-equipment-selection.hs-equipment-selection--spirit {
+  padding-block: 20px var(--hs-spirit-space);
+  background: $white;
+  color: $ink;
+
+  .hs-equipment-selection {
+    &__inner {
+      gap: var(--hs-spirit-gap);
+    }
+
+    &__intro,
+    &__form {
+      min-width: 0;
+      padding: 16px;
+      border-radius: var(--hs-spirit-radius);
+    }
+
+    &__intro {
+      gap: 8px;
+
+      p {
+        max-width: 487px;
+      }
+
+      a[href^='tel'] {
+        font-weight: 500;
+      }
+
+      .hs-contacts__messengers {
+        margin-top: 16px;
+      }
+    }
+
+    &__form {
+      gap: 16px;
+
+      :is(.form-control, .form-check-input, .hs-equipment-selection__submit, a[href]):focus-visible {
+        outline-color: $ink;
+      }
+    }
+
+    &__contacts {
+      gap: 16px;
+    }
+
+    &__field {
+      @include text(small);
+      display: grid;
+      align-content: start;
+      min-width: 0;
+      gap: 8px;
+    }
+
+    &__consent.form-check,
+    &__actions {
+      margin-top: 8px;
+    }
+  }
+
+  .form-control.hs-equipment-selection__comment {
+    @include text(body);
+    min-height: 86px;
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-top: 0;
+
+    .hs-equipment-selection {
+      // В макетах 768–1200 px колонки выходят за фрейм. Две равные доли сохраняют видимыми все поля.
+      &__inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      &__intro,
+      &__form {
+        padding: 24px;
+      }
+
+      &__intro {
+        min-height: 390px;
+        gap: 16px;
+
+        .hs-title {
+          max-width: 532px;
+          font-size: 56px;
+          line-height: 0.9;
+
+          .hs-accent {
+            display: inline;
+          }
+        }
+
+        p {
+          @include text(body);
+        }
+
+        .hs-contacts__messengers {
+          margin-top: 8px;
+        }
+      }
+
+      &__form {
+        gap: 24px;
+      }
+
+      &__contacts {
+        gap: 20px;
+
+        .hs-equipment-selection__field {
+          flex: 1 1 0;
+        }
+      }
+
+      &__consent.form-check,
+      &__actions {
+        margin-top: 0;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    .hs-equipment-selection {
+      &__intro,
+      &__form {
+        padding: 40px;
+      }
+    }
+  }
+}

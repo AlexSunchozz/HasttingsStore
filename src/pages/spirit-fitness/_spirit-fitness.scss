@@ -1,0 +1,60 @@
+@import 'spirit-hero/spirit-hero', 'spirit-facts/spirit-facts', 'spirit-history/spirit-history',
+  'spirit-ranges/spirit-ranges', 'spirit-quality/spirit-quality', 'spirit-distributor/spirit-distributor',
+  'spirit-services/spirit-services', 'spirit-selection/spirit-selection';
+
+.hs-spirit {
+  @include text(body);
+  --hs-spirit-space: 40px;
+  --hs-spirit-gap: 16px;
+  --hs-spirit-radius: 8px;
+
+  p,
+  dd {
+    margin-bottom: 0;
+  }
+
+  picture {
+    display: block;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+  }
+
+  .hs-button {
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 1.3;
+  }
+
+  section[id] {
+    scroll-margin-top: 76px;
+  }
+
+  &__eyebrow {
+    @include text(small);
+    color: $secondary-text;
+    line-height: 20px;
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-spirit-radius: 16px;
+
+    &__eyebrow {
+      line-height: 1.3;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-spirit-space: 64px;
+    --hs-spirit-gap: 20px;
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-spirit-space: 100px;
+  }
+}

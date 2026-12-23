@@ -1,0 +1,15 @@
+<!-- Figma: 12:7668 (390), 12:7371 (576), 12:7038 (768), 12:6705 (992), 12:6372 (1200), 12:6013 (1440). -->
+@@include('layout/head.html',{"title":"Spirit Fitness — тренажеры для дома и фитнес-клубов | Hasttings","description":"Тренажеры Spirit Fitness для дома и фитнес-клубов. История бренда, подбор оборудования, шоурум и проектирование залов от Hasttings."})
+@@include('layout/header.html',{"inner":false,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-spirit" aria-labelledby="hs-spirit-title">
+  @@include('pages/spirit-fitness/spirit-hero/spirit-hero.html')
+  @@include('pages/spirit-fitness/spirit-facts/spirit-facts.html')
+  @@include('pages/spirit-fitness/spirit-history/spirit-history.html')
+  @@include('pages/spirit-fitness/spirit-ranges/spirit-ranges.html')
+  @@include('pages/spirit-fitness/spirit-quality/spirit-quality.html')
+  @@include('pages/spirit-fitness/spirit-distributor/spirit-distributor.html')
+  @@include('pages/spirit-fitness/spirit-services/spirit-services.html')
+  @@include('pages/index/equipment-selection/equipment-selection.html',{"spirit":true})
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

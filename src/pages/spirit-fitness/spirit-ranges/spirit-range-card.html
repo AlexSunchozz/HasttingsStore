@@ -1,0 +1,18 @@
+<article class="hs-spirit-ranges__card">
+  <picture class="hs-spirit-ranges__media">
+    @@if (typeof desktopImage !== 'undefined') {
+      <source media="(min-width: 768px)" srcset="@@root/img/spirit-fitness/@@desktopImage" width="1340" height="1080" />
+    }
+    <img src="@@root/img/spirit-fitness/@@mobileImage" width="2400" height="1792" alt="@@alt" loading="lazy" decoding="async" />
+  </picture>
+  <div class="hs-spirit-ranges__card-content">
+    <div class="hs-spirit-ranges__card-heading">
+      <p>@@label</p>
+      <h3>@@title</h3>
+    </div>
+    <div class="hs-spirit-ranges__card-details">
+      <p>@@copy</p>
+      <a class="hs-button hs-button--secondary" href="@@href">@@action</a>
+    </div>
+  </div>
+</article>

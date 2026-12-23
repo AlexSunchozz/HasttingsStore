@@ -1,0 +1,135 @@
+.hs-spirit-services {
+  &__grid,
+  &__intro,
+  &__summary,
+  &__contacts {
+    display: grid;
+  }
+
+  &__address {
+    display: grid;
+    gap: 4px;
+  }
+
+  &__grid {
+    gap: 24px;
+    padding-block: var(--hs-spirit-space) 20px;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 16px;
+    border-radius: var(--hs-spirit-radius);
+    background: $surface;
+
+    &--design {
+      color: $white;
+      background: $ink url('../img/contacts/brand-desktop.svg') right bottom / auto 100% no-repeat;
+    }
+  }
+
+  &__intro,
+  &__contacts {
+    gap: 16px;
+  }
+
+  &__label {
+    @include text(caption);
+    justify-self: start;
+    padding: 4px 12px;
+    border-radius: 4px;
+    background: $white;
+    color: $ink;
+  }
+
+  &__summary {
+    gap: 8px;
+  }
+
+  &__card:not(&__card--design) &__summary p,
+  &__contacts {
+    color: $muted;
+  }
+
+  &__contacts {
+    @include text(small);
+    line-height: 20px;
+  }
+
+  &__directions {
+    color: $white;
+    background: $ink;
+  }
+
+  @include media-breakpoint-up(md) {
+    &__grid {
+      gap: var(--hs-spirit-gap);
+      padding-bottom: var(--hs-spirit-space);
+    }
+
+    &__card {
+      align-items: flex-start;
+      gap: 32px;
+      padding: 24px;
+
+      .hs-title {
+        line-height: 0.9;
+      }
+    }
+
+    &__intro,
+    &__summary {
+      gap: 16px;
+    }
+
+    &__intro {
+      row-gap: 24px;
+    }
+
+    &__contacts {
+      margin-top: -8px;
+      color: $ink;
+      line-height: 1.3;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__card {
+      min-height: 472px;
+
+      .hs-title {
+        font-size: 56px;
+        max-width: 499px;
+      }
+    }
+
+    &__intro {
+      row-gap: 32px;
+    }
+
+    &__contacts {
+      margin-top: -16px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__card {
+      min-height: 451px;
+    }
+
+    &__summary p {
+      max-width: 549px;
+    }
+
+    &__card--design &__summary p {
+      max-width: 527px;
+    }
+  }
+}

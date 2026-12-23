@@ -1,0 +1,145 @@
+.hs-spirit-ranges {
+  background: $surface;
+
+  &__inner,
+  &__grid {
+    display: grid;
+  }
+
+  &__inner {
+    gap: 24px;
+    padding-block: var(--hs-spirit-space);
+  }
+
+  .hs-title span {
+    display: block;
+  }
+
+  &__grid {
+    gap: var(--hs-spirit-gap);
+  }
+
+  &__card {
+    position: relative;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    isolation: isolate;
+    overflow: hidden;
+    background: $ink;
+    color: $white;
+    border-radius: var(--hs-spirit-radius);
+  }
+
+  &__media {
+    aspect-ratio: 358 / 289;
+    min-width: 0;
+  }
+
+  &__card-content,
+  &__card-heading,
+  &__card-details {
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  &__card-content {
+    gap: 8px;
+    padding: 16px;
+  }
+
+  &__card-heading {
+    p {
+      @include text(caption);
+    }
+
+    h3 {
+      @include text(subtitle);
+      margin: 0;
+    }
+  }
+
+  &__card-details {
+    gap: 24px;
+
+    .hs-button {
+      color: $white;
+      background-color: rgba($surface, 0.1);
+      backdrop-filter: blur(15.5px);
+      padding-inline: 12px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__inner {
+      gap: 32px;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__card {
+      min-height: 540px;
+      grid-template-rows: 1fr;
+    }
+
+    &__media {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      aspect-ratio: auto;
+
+      .hs-spirit-ranges__card + .hs-spirit-ranges__card &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: rgba($artwork-black, 0.4);
+      }
+    }
+
+    &__card-content {
+      align-content: space-between;
+      gap: 24px;
+      padding: 24px;
+    }
+
+    &__card-heading {
+      gap: 24px;
+
+      p {
+        @include text(small);
+      }
+
+      h3 {
+        @include text(h4);
+      }
+    }
+
+    &__card-details {
+      @include text(medium);
+      justify-items: start;
+      gap: 16px;
+
+      .hs-button {
+        padding-inline: 24px;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__inner {
+      gap: 64px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__card:first-child &__card-details {
+      max-width: 478px;
+    }
+
+    &__card + &__card &__card-details {
+      max-width: 538px;
+    }
+  }
+}

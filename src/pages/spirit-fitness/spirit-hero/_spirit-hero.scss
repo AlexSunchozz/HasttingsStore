@@ -1,0 +1,144 @@
+.hs-spirit-hero {
+  &__inner {
+    display: grid;
+    gap: 24px;
+    padding-block: 40px;
+    background: $artwork-charcoal;
+    color: $white;
+  }
+
+  &__content,
+  &__intro {
+    display: grid;
+    gap: 24px;
+    justify-items: start;
+  }
+
+  &__intro {
+    @include text(body);
+    gap: 8px;
+  }
+
+  &__content .hs-spirit__eyebrow {
+    margin-bottom: -8px;
+    color: $white;
+  }
+
+  &__title {
+    @include text(title);
+    margin: 0;
+    text-transform: uppercase;
+
+    span {
+      display: block;
+      margin-bottom: -14px;
+      color: transparent;
+      font-size: 96px;
+      background: linear-gradient(140.182deg, $white 22.276%, #999 72.823%);
+      background-clip: text;
+    }
+  }
+
+  &__actions {
+    width: 100%;
+    gap: 12px;
+
+    .hs-button--secondary {
+      background-color: $surface;
+    }
+  }
+
+  &__media {
+    aspect-ratio: 358 / 224;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  @include media-breakpoint-up(md) {
+    position: relative;
+    isolation: isolate;
+    background: $artwork-charcoal;
+    color: $white;
+
+    .hs-breadcrumbs {
+      color: #9c9c9c;
+
+      [aria-current='page'] {
+        color: $white;
+      }
+    }
+
+    &__inner {
+      min-height: 657px;
+      align-content: start;
+      padding-block: 52px 58px;
+      background: transparent;
+    }
+
+    &__content {
+      max-width: 629px;
+
+      .hs-spirit__eyebrow {
+        margin-bottom: 0;
+      }
+    }
+
+    &__intro {
+      @include metrics(map-get($type, body));
+      font-size: 18px;
+      gap: 12px;
+    }
+
+    &__title {
+      font-size: 72px;
+
+      span {
+        font-size: 208px;
+        margin-bottom: -44px;
+      }
+    }
+
+    &__media {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      aspect-ratio: auto;
+      border-radius: 0;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__intro {
+      @include metrics(map-get(map-get($type-steps, lg), copy));
+    }
+  }
+
+  @include media-breakpoint-between(md, xl) {
+    // У панели главной здесь собственная высота в потоке, поэтому фон Hero продолжается под ней.
+    margin-top: -47px;
+
+    .hs-breadcrumbs {
+      padding-top: 100px;
+    }
+
+    &__inner {
+      min-height: 569px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    .hs-breadcrumbs {
+      padding-top: 108px;
+    }
+
+    &__inner {
+      min-height: 564px;
+    }
+  }
+
+  @include media-breakpoint-only(lg) {
+    &__inner {
+      min-height: 572px;
+    }
+  }
+}

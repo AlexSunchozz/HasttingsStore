@@ -1,5 +1,7 @@
-<li class="hs-benefit-card">
+@@if (typeof standalone !== 'undefined' && standalone) {<div class="hs-benefit-card">}
+@@if (typeof standalone === 'undefined' || !standalone) {<li class="hs-benefit-card">}
   <h3>@@title</h3>
   <p>@@copy</p>
   @@if (typeof action !== 'undefined') {<a class="hs-plain hs-benefit-card__action" href="@@href">@@action</a>}
-</li>
+@@if (typeof standalone !== 'undefined' && standalone) {</div>}
+@@if (typeof standalone === 'undefined' || !standalone) {</li>}

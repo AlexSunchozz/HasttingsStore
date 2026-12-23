@@ -1,0 +1,146 @@
+.hs-spirit-history {
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-block: var(--hs-spirit-space);
+  }
+
+  &__intro,
+  &__copy {
+    display: grid;
+    gap: 8px;
+  }
+
+  &__intro {
+    margin-bottom: 24px;
+
+    .hs-spirit__eyebrow {
+      margin-bottom: 8px;
+    }
+  }
+
+  &__copy {
+    @include text(body);
+    gap: 16px;
+    color: $secondary-text;
+  }
+
+  &__media {
+    aspect-ratio: 358 / 239;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  &__benefits {
+    display: grid;
+    gap: 8px;
+
+    .hs-benefit-card {
+      background: $surface;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__layout {
+      padding-bottom: 0;
+    }
+
+    &__intro,
+    &__copy {
+      gap: 16px;
+    }
+
+    &__intro {
+      margin-bottom: 32px;
+
+      .hs-spirit__eyebrow {
+        margin-bottom: 16px;
+      }
+    }
+
+    &__copy {
+      letter-spacing: -0.02em;
+    }
+
+    &__benefits {
+      grid-row: 2;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--hs-spirit-gap);
+      margin-bottom: 32px;
+
+      .hs-benefit-card h3 {
+        @include text(product);
+        line-height: 0.9;
+      }
+    }
+
+    &__media {
+      width: min(100%, 735.553px);
+      aspect-ratio: 720 / 787;
+      margin-inline: auto;
+      border-radius: 0;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__copy {
+      font-size: 18px;
+    }
+
+    &__intro {
+      margin-bottom: 40px;
+    }
+
+    &__benefits {
+      margin-bottom: 64px;
+
+      .hs-benefit-card h3 {
+        font-size: 32px;
+      }
+    }
+
+    &__media {
+      width: min(100%, 720px);
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    // В Figma на 1200 px фото продолжается за правой границей, а карточки заходят на его белое поле.
+    overflow-x: clip;
+
+    &__layout {
+      align-items: start;
+      padding-right: 0;
+      grid-template-columns: minmax(0, calc(50% - var(--hs-gutter) / 2)) minmax(0, 1fr);
+    }
+
+    &__intro {
+      width: 578px;
+      max-width: calc(100% + 18px);
+    }
+
+    &__benefits {
+      grid-column: 1;
+      position: relative;
+      z-index: 1;
+      width: 680px;
+      max-width: calc(100% + 120px);
+      margin-bottom: 100px;
+    }
+
+    &__media {
+      grid-area: 1 / 2 / span 2;
+      width: max(100%, 720px);
+      margin-top: -100px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__intro {
+      width: auto;
+      max-width: none;
+    }
+  }
+}

@@ -1,33 +1,53 @@
 <!-- Figma: 125:2632 (390), 125:2578 (576), 125:2551 (768), 125:2524 (992), 125:2497 (1200), 125:2443 (1440). -->
-<section class="hs-equipment-selection" aria-labelledby="hs-equipment-selection-title">
+<section class="hs-equipment-selection@@if (typeof spirit !== 'undefined') { hs-equipment-selection--spirit}" @@if (typeof spirit !== 'undefined') {id="hs-spirit-selection"} aria-labelledby="hs-equipment-selection-title">
   <div class="hs-wrap hs-equipment-selection__inner">
-    <div class="hs-equipment-selection__intro d-flex flex-column">
+    <div class="hs-equipment-selection__intro@@if (typeof spirit !== 'undefined') { hs-contacts-request__intro} d-flex flex-column">
+      @@if (typeof spirit !== 'undefined') {
+        @@include('pages/contacts/contacts-request/contacts-request-photo.html')
+      }
       <h2 class="hs-title" id="hs-equipment-selection-title">
-        <span>Подберём оборудование</span> <span class="hs-accent">или&nbsp;спроектируем зал</span>
+        @@if (typeof spirit === 'undefined') {
+          <span>Подберём оборудование</span> <span class="hs-accent">или&nbsp;спроектируем зал</span>
+        }
+        @@if (typeof spirit !== 'undefined') {
+          Поможем подобрать тренажер <span class="hs-accent">Spirit Fitness</span>
+        }
       </h2>
-      <p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>
+      @@if (typeof spirit === 'undefined') {
+        <p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>
+      }
+      @@if (typeof spirit !== 'undefined') {
+        <p>Расскажите, где будете заниматься и&nbsp;какое оборудование рассматриваете. Поможем выбрать модель, рассчитать доставку или собрать комплект для&nbsp;зала.</p>
+        <p><a class="hs-plain" href="tel:+74993021590">+7&nbsp;499&nbsp;302-15-90</a></p>
+        @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":"24"})
+      }
     </div>
-    <form class="hs-equipment-selection__form d-flex flex-column" data-hs-form="equipment-selection" method="post">
+    <form class="hs-equipment-selection__form@@if (typeof spirit !== 'undefined') { hs-contacts-request__form} d-flex flex-column" data-hs-form="equipment-selection" method="post">
       <div class="hs-equipment-selection__contacts d-flex flex-column flex-md-row">
+        @@if (typeof spirit !== 'undefined') {<label class="hs-equipment-selection__field">Имя *}
         <input class="form-control" type="text" name="name" autocomplete="name" placeholder="Имя" aria-label="Имя" required />
+        @@if (typeof spirit !== 'undefined') {</label><label class="hs-equipment-selection__field">Телефон *}
         <input
           class="form-control"
           type="tel"
           name="phone"
           autocomplete="tel"
-          placeholder="Телефон"
+          placeholder="@@if (typeof spirit === 'undefined') {Телефон}@@if (typeof spirit !== 'undefined') {+7 (___) ___-__-__}"
           aria-label="Телефон"
           pattern="(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+"
           required
         />
+        @@if (typeof spirit !== 'undefined') {</label>}
       </div>
+      @@if (typeof spirit !== 'undefined') {<label class="hs-equipment-selection__field">Сообщение}
       <textarea
         class="form-control hs-equipment-selection__comment"
         name="comment"
         rows="3"
         aria-label="Что нужно подобрать?"
-        placeholder="Что&nbsp;нужно подобрать?&#10;Например: беговая дорожка для&nbsp;квартиры или&nbsp;комплект оборудования для&nbsp;зала"
+        placeholder="@@if (typeof spirit === 'undefined') {Что&nbsp;нужно подобрать?&#10;Например: беговая дорожка для&nbsp;квартиры или&nbsp;комплект оборудования для&nbsp;зала}@@if (typeof spirit !== 'undefined') {Что нужно подобрать? Например: дорожка Spirit для дома или оборудование для фитнес-клуба}"
       ></textarea>
+      @@if (typeof spirit !== 'undefined') {</label>}
       <div class="form-check hs-equipment-selection__consent d-flex">
         <input class="form-check-input" id="hs-equipment-selection-consent" type="checkbox" name="consent" required />
         <label class="form-check-label" for="hs-equipment-selection-consent">
@@ -38,10 +58,12 @@
       </div>
       <div class="hs-equipment-selection__actions d-flex align-items-center">
         <button type="submit" class="hs-button hs-equipment-selection__submit">Подобрать оборудование</button>
+        @@if (typeof spirit === 'undefined') {
         <div class="hs-equipment-selection__messengers d-none d-md-flex gap-2">
           <a class="hs-plain" data-hs-link><img src="@@root/img/header/max.svg" width="24" height="24" alt="MAX" loading="lazy" /></a>
           <a class="hs-plain" data-hs-link><img src="@@root/img/header/telegram.svg" width="24" height="24" alt="Telegram" loading="lazy" /></a>
         </div>
+        }
       </div>
     </form>
   </div>

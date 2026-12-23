@@ -1,0 +1,57 @@
+.hs-spirit-facts {
+  background: $ink;
+  color: $white;
+
+  &__list {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 0;
+    padding-block: 40px;
+
+    > div {
+      display: grid;
+      grid-template-columns: minmax(0, 92px) minmax(0, 1fr);
+      align-items: center;
+      gap: 16px;
+    }
+
+    dt {
+      @include metrics(map-get($type, hero));
+      line-height: 0.8;
+    }
+
+    dd {
+      @include text(small);
+      line-height: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-block: 24px;
+
+      > div {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: start;
+        gap: 8px;
+      }
+
+      dt {
+        font-size: 64px;
+        line-height: 1.1;
+      }
+
+      dd {
+        @include text(body);
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__list {
+      padding-block: 32px;
+    }
+  }
+}

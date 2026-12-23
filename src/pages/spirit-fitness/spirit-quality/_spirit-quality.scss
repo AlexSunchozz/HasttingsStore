@@ -1,0 +1,128 @@
+.hs-spirit-quality {
+  &__inner,
+  &__intro,
+  &__summary,
+  &__grid,
+  &__cards {
+    display: grid;
+  }
+
+  &__inner {
+    gap: 24px;
+    padding-block: var(--hs-spirit-space);
+  }
+
+  &__intro {
+    gap: 16px;
+  }
+
+  &__summary {
+    @include text(body);
+    gap: 8px;
+
+    p {
+      color: $secondary-text;
+    }
+  }
+
+  &__grid,
+  &__cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .hs-benefit-card {
+    background: $surface;
+  }
+
+  &__media {
+    aspect-ratio: 358 / 337;
+    overflow: hidden;
+    border-radius: var(--hs-spirit-radius);
+  }
+
+  @include media-breakpoint-up(md) {
+    &__inner,
+    &__intro {
+      gap: 32px;
+    }
+
+    &__summary {
+      gap: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    &__grid,
+    &__cards {
+      gap: var(--hs-spirit-gap);
+    }
+
+    .hs-benefit-card {
+      gap: 16px;
+
+      h3 {
+        font-size: 32px;
+      }
+    }
+
+    &__media {
+      aspect-ratio: auto;
+      height: 516px;
+      border-radius: 24px;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__summary {
+      font-size: 18px;
+    }
+
+    &__grid {
+      grid-template-columns: minmax(0, 2fr) minmax(0, calc((100% - 40px) / 3));
+    }
+
+    &__cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(2, minmax(248px, auto));
+
+      > :first-child {
+        grid-row: span 2;
+      }
+    }
+
+    &__media {
+      position: relative;
+      height: auto;
+
+      img {
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__inner {
+      gap: 64px;
+    }
+
+    &__summary {
+      grid-template-columns: minmax(0, 785px) minmax(0, 1fr);
+      gap: 20px;
+    }
+
+    &__grid {
+      grid-template-columns: minmax(0, 785px) minmax(0, 1fr);
+    }
+
+    &__cards {
+      grid-template-columns: minmax(0, 325fr) minmax(0, 440fr);
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__media {
+      min-height: 522px;
+    }
+  }
+}
