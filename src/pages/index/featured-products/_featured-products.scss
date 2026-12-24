@@ -69,3 +69,45 @@
     }
   }
 }
+
+.hs-featured-products--recommended {
+  background: $surface;
+
+  .hs-product-card {
+    background: $white;
+  }
+
+  .hs-product-card__media {
+    background: $surface;
+  }
+
+  @include media-breakpoint-down(md) {
+    .hs-product-card__media {
+      aspect-ratio: 219 / 152;
+    }
+
+    .hs-product-card__buy {
+      width: auto;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    .hs-featured-products__slider {
+      column-gap: 20px;
+    }
+
+    .hs-product-card__price {
+      line-height: 27.76px;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    .hs-featured-products__header {
+      margin-bottom: 64px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 100px;
+  }
+}

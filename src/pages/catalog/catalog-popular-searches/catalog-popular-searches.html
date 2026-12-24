@@ -1,13 +1,14 @@
 <!-- Figma xBR6TwlZt0kYG7aFQPYsDA: 158:8146 / 158:6848 / 157:6178 / 157:3842 / 157:2856 / 158:8878 -->
-<section class="hs-catalog-popular-searches" aria-labelledby="hs-catalog-popular-searches-title">
-  <div class="hs-wrap hs-catalog-popular-searches__layout d-flex flex-column flex-lg-row">
-    <h2 class="hs-title" id="hs-catalog-popular-searches-title">Часто ищут</h2>
+<section class="hs-catalog-popular-searches@@if (context.articleTopics) { hs-catalog-popular-searches--article}" aria-labelledby="hs-catalog-popular-searches-title">
+  <div class="hs-wrap hs-catalog-popular-searches__layout d-flex flex-column @@if (context.articleTopics) {flex-md-row}@@if (!context.articleTopics) {flex-lg-row}">
+    <h2 class="hs-title" id="hs-catalog-popular-searches-title">@@if (context.articleTopics) {По&nbsp;теме}@@if (!context.articleTopics) {Часто ищут}</h2>
     <ul class="hs-catalog-popular-searches__list d-flex flex-wrap align-items-start" role="list">
-      <li><button class="hs-button hs-button--secondary hs-catalog-popular-searches__button" type="button" data-hs-panel="search" data-hs-query>Компактные беговые дорожки</button></li>
-      <li><button class="hs-button hs-button--secondary hs-catalog-popular-searches__button" type="button" data-hs-panel="search" data-hs-query>Тренажёры для&nbsp;квартиры</button></li>
-      <li><button class="hs-button hs-button--secondary hs-catalog-popular-searches__button" type="button" data-hs-panel="search" data-hs-query>Беговые дорожки для&nbsp;ходьбы</button></li>
-      <li><button class="hs-button hs-button--secondary hs-catalog-popular-searches__button" type="button" data-hs-panel="search" data-hs-query>Складные дорожки</button></li>
-      <li><button class="hs-button hs-button--secondary hs-catalog-popular-searches__button" type="button" data-hs-panel="search" data-hs-query>Недорогие</button></li>
+      @@if (context.articleTopics) {
+        @@loop('pages/catalog/catalog-popular-searches/search-tag.html',[{"text":"Складные беговые дорожки"},{"text":"Компактные дорожки"},{"text":"Дорожки для&nbsp;ходьбы"},{"text":"Все беговые дорожки"}])
+      }
+      @@if (!context.articleTopics) {
+        @@loop('pages/catalog/catalog-popular-searches/search-tag.html',[{"text":"Компактные беговые дорожки"},{"text":"Тренажёры для&nbsp;квартиры"},{"text":"Беговые дорожки для&nbsp;ходьбы"},{"text":"Складные дорожки"},{"text":"Недорогие"}])
+      }
     </ul>
   </div>
 </section>

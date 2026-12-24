@@ -1,0 +1,51 @@
+<article class="hs-article" aria-labelledby="hs-article-title">
+  <header class="hs-wrap hs-article__header">
+    <div class="hs-article__heading">
+      <h1 class="hs-article__title" id="hs-article-title">@@title</h1>
+      <p class="hs-article__lead">@@lead</p>
+    </div>
+    <dl class="hs-article__meta">
+      <div class="hs-article__meta-card hs-article__meta-card--author">
+        <dt>Автор статьи:</dt>
+        <dd class="hs-article__author">
+          <img src="@@root/img/@@authorPhoto" width="56" height="56" alt="" />
+          <div>
+            <p>@@author</p>
+            <p>@@authorRole</p>
+          </div>
+        </dd>
+      </div>
+      <div class="hs-article__meta-card">
+        <dt>Последняя редакция:</dt>
+        <dd><time datetime="@@datetime">@@date</time></dd>
+      </div>
+      <div class="hs-article__meta-card">
+        <dt>Время на&nbsp;прочтение:</dt>
+        <dd>@@duration</dd>
+      </div>
+      <div class="hs-article__meta-card">
+        <dt>Просмотров</dt>
+        <dd>@@views</dd>
+      </div>
+    </dl>
+  </header>
+  <div class="hs-wrap hs-article__layout">
+    <nav class="hs-article__contents" aria-labelledby="hs-article-contents-title">
+      <h2 id="hs-article-contents-title">В&nbsp;статье</h2>
+      @@include('pages/blog/article-content/article-contents.html')
+    </nav>
+    <div class="hs-article__reading">
+      <!-- CMS: замените содержимое hs-article__prose и пункты оглавления HTML и якорями статьи. -->
+      <div class="hs-article__prose">
+        @@include('pages/blog/article-content/article-example.html')
+      </div>
+      <!-- Figma: Article / Share, 17:5931 (390), 17:5707 (1440). -->
+      <div class="hs-article__share" data-hs-article-share aria-label="Поделиться статьёй" role="group" hidden>
+        <span>Поделиться:</span>
+        <a class="hs-plain" data-hs-share-service="telegram" aria-label="Поделиться в Telegram" target="_blank" rel="noopener noreferrer"><img class="hs-article__share-icon hs-article__share-icon--telegram" src="@@root/img/article/share-telegram.svg" width="13" height="11" alt="" loading="lazy" /></a>
+        <a class="hs-plain" data-hs-share-service="max" aria-label="Поделиться в MAX" target="_blank" rel="noopener noreferrer"><img class="hs-article__share-icon hs-article__share-icon--max" src="@@root/img/article/share-max.png" width="11" height="11" alt="" loading="lazy" /></a>
+        <a class="hs-plain" data-hs-share-service="vk" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer"><img class="hs-article__share-icon hs-article__share-icon--vk" src="@@root/img/article/vk.svg" width="16" height="10" alt="" loading="lazy" /></a>
+      </div>
+    </div>
+  </div>
+</article>

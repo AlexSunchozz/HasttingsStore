@@ -1,4 +1,5 @@
 import { Swiper, SwiperModules, SwiperNavigation } from '../../../js/vendors.js';
+import { emitProductCart } from '../../../ui/product-card/product-card.js';
 
 export default function initFeaturedProducts() {
   document.querySelectorAll('[data-hs-featured-products]').forEach((section) => {
@@ -32,12 +33,7 @@ export default function initFeaturedProducts() {
     section.addEventListener('click', (event) => {
       const button = event.target.closest('[data-hs-product-cart]');
       if (!button || !swiper.allowClick) return;
-      button.dispatchEvent(
-        new CustomEvent('hs:add-to-cart', {
-          bubbles: true,
-          detail: { product: button.dataset.hsProductCart },
-        }),
-      );
+      emitProductCart(button);
     }, { signal: listeners.signal });
     swiper.on('destroy', () => listeners.abort());
   });

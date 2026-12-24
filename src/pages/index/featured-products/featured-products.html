@@ -10,7 +10,12 @@
   <div class="hs-wrap hs-featured-products__rail">
     <div class="swiper hs-featured-products__slider" data-hs-featured-slider>
       <div class="swiper-wrapper">
-        @@loop('ui/product-card/product-card.html','data/featured-products.json')
+        @@if (context.recommended) {
+          @@loop('ui/product-card/product-card.html','data/new-arrivals.json')
+        }
+        @@if (!context.recommended) {
+          @@loop('ui/product-card/product-card.html','data/featured-products.json')
+        }
       </div>
     </div>
   </div>

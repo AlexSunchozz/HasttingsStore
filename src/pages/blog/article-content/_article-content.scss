@@ -1,0 +1,475 @@
+// Match the width and vertical metrics of Bebas in the headline while its font loads.
+@font-face {
+  font-family: 'Hasttings Article Display Fallback';
+  src: local('Arial'), local('Liberation Sans');
+  size-adjust: 76%;
+  ascent-override: 119%;
+  descent-override: 39%;
+  line-gap-override: 0%;
+}
+
+.hs-article {
+  overflow-wrap: anywhere;
+
+  &__header,
+  &__heading {
+    display: grid;
+  }
+
+  &__header {
+    gap: 24px;
+    padding-block: 16px;
+  }
+
+  &__heading {
+    gap: 8px;
+  }
+
+  &__title {
+    @include text(hero);
+    font-family: nth($display, 1), 'Hasttings Article Display Fallback', sans-serif;
+    width: min(100%, 358px);
+    margin: 0;
+  }
+
+  &__lead {
+    @include text(body);
+    margin: 0;
+    color: $secondary-text;
+  }
+
+  &__meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0;
+  }
+
+  &__meta-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 8px;
+    background: $surface;
+
+    dt,
+    dd {
+      @include text(caption);
+      margin: 0;
+    }
+
+    dd {
+      color: $secondary-text;
+    }
+
+    &--author {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__author {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    img {
+      flex: none;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    > div {
+      display: grid;
+      gap: 2px;
+    }
+
+    p {
+      @include text(small);
+      margin: 0;
+    }
+
+    p:first-child {
+      color: $ink;
+    }
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+    padding-block: 16px 80px;
+  }
+
+  &__reading {
+    min-width: 0;
+  }
+
+  &__contents {
+    display: grid;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 8px;
+    background: #fafafa;
+
+    h2 {
+      @include text(product);
+      margin: 0;
+    }
+
+    ul {
+      @include list-unstyled();
+      @include text(small);
+      display: grid;
+      gap: 12px;
+      margin: 0;
+    }
+
+    a {
+      color: $secondary-text;
+      text-underline-position: from-font;
+
+      &:hover,
+      &[aria-current='location'] {
+        color: $ink;
+        text-decoration: none;
+        opacity: 1;
+      }
+    }
+  }
+
+  &__prose {
+    --hs-article-group-gap: 40px;
+    --hs-article-heading-gap: 8px;
+    @include text(body);
+    color: $secondary-text;
+
+    > * {
+      margin-block: 0;
+    }
+
+    > * + * {
+      margin-block-start: var(--hs-article-group-gap);
+    }
+
+    :where(h2, h3, h4, h5, h6, p, ul, ol, figure, blockquote, dl) {
+      margin-block-end: 0;
+    }
+
+    :where(section, div):not(.hs-product-card *, .hs-article__gallery) > :where(p, ul, ol, figure, blockquote, dl) + :where(p, ul, ol, figure, blockquote, dl) {
+      margin-block-start: 16px;
+    }
+
+    :where(h2, h3, h4, h5, h6) {
+      margin-block-end: var(--hs-article-heading-gap);
+      color: $ink;
+    }
+
+    :where(h2) {
+      @include metrics(map-get($type, subtitle));
+    }
+
+    :where(h3, h4) {
+      @include text(product);
+    }
+
+    :where(h5, h6) {
+      @include text(medium);
+    }
+
+    :where(h2, h3, h4, h5, h6):not(:first-child) {
+      margin-block-start: 24px;
+    }
+
+    :where([id]) {
+      scroll-margin-block-start: 80px;
+    }
+
+    :where(ul, ol) {
+      padding-inline-start: 27px;
+    }
+
+    :where(li + li, li > ul, li > ol) {
+      margin-block-start: 8px;
+    }
+
+    :where(figure, picture, img) {
+      max-inline-size: 100%;
+    }
+
+    :where(img) {
+      height: auto;
+    }
+
+    :where(figcaption) {
+      @include text(small);
+      margin-block-start: 8px;
+    }
+
+    :where(a, strong) {
+      color: $ink;
+    }
+
+    :where(blockquote) {
+      padding: 16px;
+      border-inline-start: 4px solid $brand;
+      background: $surface;
+    }
+  }
+
+  &__gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  &__photo {
+    display: grid;
+    place-items: center;
+    padding-block: 24px;
+    border: 1px solid $line;
+    border-radius: 8px;
+    background: $white;
+
+    picture {
+      display: block;
+      width: min(100%, 320px);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 320 / 252;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    &--subtle {
+      border: 0;
+      background: $surface;
+
+      picture {
+        width: min(100%, 202px);
+      }
+
+      img {
+        aspect-ratio: 202 / 194;
+      }
+    }
+  }
+
+  &__note {
+    padding: 24px;
+    border-radius: 8px;
+    background: $surface;
+    color: $ink;
+    font-size: 18px;
+    letter-spacing: -0.02em;
+  }
+
+  &__share:not([hidden]) {
+    @include text(small);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: end;
+    gap: 16px;
+    margin-top: var(--hs-article-share-gap, 40px);
+    color: $muted;
+
+    > span {
+      inline-size: 100px;
+    }
+
+    a {
+      position: relative;
+      display: grid;
+      flex: none;
+      place-items: center;
+
+      &::before {
+        position: absolute;
+        place-self: center;
+        inline-size: 24px;
+        block-size: 24px;
+        content: '';
+      }
+
+      &:last-child::before {
+        inset-inline-end: 0;
+      }
+    }
+  }
+
+  &__share-icon {
+    display: block;
+    block-size: auto;
+
+    &--telegram {
+      inline-size: 13.3481px;
+    }
+
+    &--max {
+      inline-size: 11px;
+    }
+
+    &--vk {
+      inline-size: 16.4014px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-article-share-gap: 48px;
+
+    &__header {
+      gap: 32px;
+      padding-block: 40px;
+    }
+
+    &__title {
+      width: auto;
+    }
+
+    &__meta {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__meta-card {
+      gap: 4px;
+
+      dt {
+        @include text(body);
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+
+      dd {
+        @include text(small);
+      }
+    }
+
+    &__layout {
+      gap: 16px;
+      padding-block: 0 40px;
+    }
+
+    &__contents {
+      gap: 24px;
+      padding: 24px;
+
+      h2 {
+        @include metrics(map-get($type, subtitle));
+      }
+
+      ul {
+        gap: 16px;
+      }
+    }
+
+    &__prose {
+      --hs-article-group-gap: 48px;
+      --hs-article-heading-gap: 16px;
+      letter-spacing: -0.02em;
+
+      :where(h2) {
+        @include text(h4);
+      }
+
+      :where([id]) {
+        scroll-margin-block-start: 116px;
+      }
+    }
+
+    &__gallery {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__photo {
+      picture {
+        width: 100%;
+      }
+
+      img {
+        aspect-ratio: 437 / 252;
+      }
+
+      &--subtle img {
+        height: 252px;
+        aspect-ratio: auto;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__header {
+      gap: 40px;
+      padding-inline-end: 40px;
+    }
+
+    &__title {
+      font-size: 64px;
+    }
+
+    &__meta {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    &__meta-card--author {
+      grid-column: auto;
+    }
+
+    &__author {
+      flex-direction: column;
+    }
+
+    &__layout {
+      grid-template-columns: 325px minmax(0, 1fr);
+      padding-block: 16px 64px;
+
+      &:not(:has(.hs-article__contents)) {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    &__contents {
+      --hs-article-contents-top: 16px;
+      position: sticky;
+      inset-block-start: var(--hs-article-contents-top);
+      max-block-size: calc(100dvh - var(--hs-article-contents-top) - 16px);
+      overflow-y: auto;
+    }
+
+    &__prose {
+      font-size: 18px;
+    }
+
+    &__gallery {
+      gap: 24px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__contents {
+      // Как у фильтров каталога: 76 px под закреплённую шапку и 16 px зазора.
+      --hs-article-contents-top: calc(76px + 16px);
+    }
+
+    &__author {
+      flex-direction: row;
+    }
+
+    &__layout {
+      grid-template-columns: 325px minmax(0, 900px);
+      justify-content: space-between;
+      padding-bottom: 80px;
+    }
+
+    &__photo img {
+      height: 252px;
+    }
+  }
+}

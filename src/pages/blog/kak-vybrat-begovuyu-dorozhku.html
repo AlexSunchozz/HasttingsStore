@@ -1,0 +1,15 @@
+<!-- Figma bANLTiRBVGmprSswDij02N: 17:5859 (390), 17:8155 (576), 17:7572 (768), 17:7066 (992), 17:6560 (1200), 17:5635 (1440). -->
+@@include('layout/head.html',{"title":"Как выбрать беговую дорожку для дома — Hasttings","description":"Разбираем характеристики беговой дорожки для дома: размер полотна, скорость, габариты, хранение и запас по нагрузке.","preloadDisplayFont":true})
+@@include('layout/header.html',{"inner":true,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-article-page" aria-labelledby="hs-article-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Блог',href:'/blog'},{label:'Как выбрать беговую дорожку для дома',href:''}]"})
+  @@include('pages/blog/article-content/article-content.html',{"title":"Как выбрать беговую дорожку для дома","lead":"Разбираем характеристики, которые действительно влияют на&nbsp;удобство: размер полотна, скорость, габариты, хранение и&nbsp;запас по&nbsp;нагрузке.","author":"Андрей Соколов","authorRole":"Эксперт Hasttings по&nbsp;домашним тренажёрам","authorPhoto":"article/author.jpg","date":"12 июня 2026","datetime":"2026-06-12","duration":"2 минуты","views":"789"})
+  @@include('pages/index/featured-products/featured-products.html',{"title":"Рекомендуемые модели","modifier":"hs-featured-products--recommended","recommended":true})
+  @@include('pages/catalog/catalog-popular-searches/catalog-popular-searches.html',{"articleTopics":true})
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"question","requestId":"article-question","requestType":"article-question","fieldId":"article-question","title":"Задайте вопрос","submitLabel":"Отправить вопрос","commentLabel":"Вопрос","commentPlaceholder":"Вопрос","uploadLabel":"Приложите файл, если нужно","author":"Андрей Соколов","authorPhoto":"article/author.jpg","singleConsent":"yes"})
+  @@include('pages/blog/article-faq/article-faq.html')
+  @@include('pages/index/journal/journal.html',{"related":true,"title":"Статьи по теме"})
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"selection","requestId":"article-selection","requestType":"article-selection","fieldId":"article-selection","title":"Какой тренажёр ищете?","submitLabel":"Отправить заявку","commentLabel":"Организация и задача","commentPlaceholder":"Тип учреждения, город, площадь или что нужно подобрать","uploadLabel":"План помещения или&nbsp;спецификация","singleConsent":"yes"})
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

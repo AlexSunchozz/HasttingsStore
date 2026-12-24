@@ -8,6 +8,7 @@ import initCatalogProducts from '../pages/catalog/catalog-products/catalog-produ
 import initCatalogDemo from '../pages/catalog/catalog-products/catalog-demo.js';
 import initBlogDemo from '../pages/blog/blog-feed/blog-demo.js';
 import initContactsRequest from '../pages/contacts/contacts-request/contacts-request.js';
+import initArticleContent from '../pages/blog/article-content/article-content.js';
 initCore();
 initHero();
 initFeaturedProducts();
@@ -18,3 +19,4 @@ initCatalogProducts();
 initCatalogDemo();
 initBlogDemo();
 initContactsRequest();
+initArticleContent();

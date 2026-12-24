@@ -1,0 +1,10 @@
+<div class="hs-article-faq__question">
+  <h3 class="hs-article-faq__question-title">
+    <button class="hs-plain hs-article-faq__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#hs-article-faq-@@key" aria-controls="hs-article-faq-@@key" aria-expanded="@@if (context.open) {true}@@if (!context.open) {false}">
+      @@question
+    </button>
+  </h3>
+  <div class="collapse@@if (context.open) { show}" id="hs-article-faq-@@key">
+    <div class="hs-article-faq__answer">@@answer</div>
+  </div>
+</div>

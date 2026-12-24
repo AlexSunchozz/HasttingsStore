@@ -1,0 +1,23 @@
+<section class="hs-article-faq" aria-labelledby="hs-article-faq-title">
+  <div class="hs-wrap hs-article-faq__inner">
+    <h2 class="hs-title" id="hs-article-faq-title">Частые вопросы</h2>
+    <div class="hs-article-faq__layout">
+      <div class="hs-article-faq__list">
+        <!-- Тексты FAQ в Figma bANLTiRBVGmprSswDij02N, узел 17:5857. -->
+        @@loop('pages/blog/article-faq/question.html','data/article-faq.json')
+      </div>
+      <aside class="hs-article-faq__contact" aria-labelledby="hs-article-faq-contact-title">
+        <img src="@@root/img/article/faq-chat.svg" width="36" height="36" alt="" loading="lazy" />
+        <div>
+          <h3 id="hs-article-faq-contact-title">Уточним детали до&nbsp;заказа</h3>
+          <p>Поможем оценить размеры, выбрать модель под&nbsp;задачи и&nbsp;рассчитать доставку.</p>
+        </div>
+        <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Заказать звонок</button>
+        <div class="hs-article-faq__channels">
+          <a class="hs-plain" href="tel:+74993021590">+7&nbsp;499&nbsp;302-15-90</a>
+          @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

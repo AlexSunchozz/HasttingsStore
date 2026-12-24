@@ -1,3 +1,5 @@
+import { emitProductCart } from '../../../ui/product-card/product-card.js';
+
 const initialized = new WeakSet();
 
 export default function initCatalogProducts() {
@@ -6,10 +8,7 @@ export default function initCatalogProducts() {
     section.addEventListener('click', (event) => {
       const button = event.target.closest('[data-hs-product-cart]');
       if (!button) return;
-      button.dispatchEvent(new CustomEvent('hs:add-to-cart', {
-        bubbles: true,
-        detail: { product: button.dataset.hsProductCart },
-      }));
+      emitProductCart(button);
     });
     initialized.add(section);
     initCatalogSortControls(section);

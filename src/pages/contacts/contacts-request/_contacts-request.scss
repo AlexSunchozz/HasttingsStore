@@ -273,3 +273,140 @@
     gap: 20px;
   }
 }
+
+.hs-contacts-request--question,
+.hs-contacts-request--selection {
+  .hs-contacts-request__form {
+    gap: 24px;
+    background: linear-gradient(var(--hs-article-request-gradient-angle), $surface 37.742%, $light-line 86.906%);
+  }
+
+  .hs-contacts-request__consent.form-check {
+    min-height: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+// Формы статьи: 17:5940, 17:8236, 17:7695, 17:7189, 17:6683, 17:5755.
+.hs-contacts-request--question {
+  --hs-article-request-gradient-angle: 116.52542738117734deg;
+
+  .hs-contacts-request__form h2 {
+    @include text(title);
+    margin: 0;
+  }
+
+  .hs-contacts-request__pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hs-contacts-request__intro-copy strong {
+    font-weight: 500;
+  }
+
+  .hs-contacts-request__author {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+
+    img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    > div {
+      display: grid;
+      gap: 4px;
+    }
+
+    p:first-child {
+      @include text(small);
+    }
+  }
+
+  .hs-contacts-request__actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    .hs-button {
+      flex: 1;
+      min-width: 0;
+      min-height: 40px;
+    }
+  }
+
+  @include media-breakpoint-up(sm) {
+    --hs-article-request-gradient-angle: 127.17898599051908deg;
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-article-request-gradient-angle: 132.22737672363465deg;
+    padding-block: 64px;
+
+    .hs-contacts-request__form h2 {
+      font-size: 56px;
+      line-height: 0.9;
+    }
+
+    .hs-contacts-request__author img {
+      width: 90px;
+      height: 90px;
+    }
+
+    .hs-contacts-request__intro-copy > p:first-child {
+      @include text(large);
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 60px var(--hs-contacts-section-padding);
+
+    .hs-contacts-request__intro {
+      min-height: 634px;
+    }
+
+    .hs-contacts-request__intro-copy > p:not(.hs-contacts-request__eyebrow) {
+      max-width: none;
+    }
+  }
+}
+
+// Форма подбора: 17:5992, 17:8288, 17:7751, 17:7245, 17:6739, 17:5810.
+.hs-contacts-request--selection {
+  --hs-article-request-gradient-angle: 118.76896206853866deg;
+
+  @include media-breakpoint-up(sm) {
+    --hs-article-request-gradient-angle: 129.8385714243497deg;
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-article-request-gradient-angle: 140.52054917175278deg;
+    padding-block: 0 64px;
+
+    .hs-contacts-request__intro {
+      min-height: 474px;
+
+      // Прозрачный слой с кадрированием из Figma (17:5854), поверх фона и знака из «Контактов».
+      &::after {
+        position: absolute;
+        z-index: -1;
+        inset: 0;
+        background: url('../img/article/selection-treadmill-layer.png') right bottom / 670px auto no-repeat;
+        pointer-events: none;
+        content: '';
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    align-items: start;
+    padding-block-end: var(--hs-contacts-section-padding);
+  }
+}

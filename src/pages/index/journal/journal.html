@@ -1,11 +1,11 @@
 <!-- Figma: 125:2415 (390), 125:2387 (576), 125:2347 (768), 125:2227 (992), 125:2147 (1200), 125:2106 (1440). -->
-<section class="hs-journal @@if (context.popular) {@@modifier}" aria-labelledby="hs-journal-title">
+<section class="hs-journal @@if (context.popular) {@@modifier}@@if (context.related) {hs-journal--related}" aria-labelledby="hs-journal-title">
   <div class="hs-wrap hs-journal__inner">
     <div class="hs-journal__intro d-flex flex-column">
-      <h2 class="hs-title" id="hs-journal-title">@@if (context.popular) {@@title}@@if (!context.popular) {Журнал <span class="hs-accent">Hasttings</span>}</h2>
-      @@if (!context.popular) {<p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>}
+      <h2 class="hs-title" id="hs-journal-title">@@if (context.popular || context.related) {@@title}@@if (!context.popular && !context.related) {Журнал <span class="hs-accent">Hasttings</span>}</h2>
+      @@if (!context.popular && !context.related) {<p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>}
     </div>
-    <div class="swiper hs-journal__rail" data-hs-journal-slider role="region" aria-label="@@if (context.popular) {@@title}@@if (!context.popular) {Статьи журнала}">
+    <div class="swiper hs-journal__rail" data-hs-journal-slider role="region" aria-label="@@if (context.popular || context.related) {@@title}@@if (!context.popular && !context.related) {Статьи журнала}">
       <div class="swiper-wrapper">
         @@if (context.popular) {
           @@loop('pages/blog/blog-feed/popular-entry.html','data/blog-articles.json')
@@ -15,6 +15,6 @@
         }
       </div>
     </div>
-    @@if (!context.popular) {<a class="hs-button hs-button--secondary hs-journal__all" data-hs-link>Все статьи</a>}
+    @@if (!context.popular) {<a class="hs-button hs-button--secondary hs-journal__all" @@if (context.related) {href="/blog"}@@if (!context.related) {data-hs-link}>Все статьи</a>}
   </div>
 </section>

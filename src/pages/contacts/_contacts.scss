@@ -1,7 +1,23 @@
-.hs-contacts {
+.hs-contacts,
+.hs-contacts-request {
   --hs-contacts-radius: 8px;
-  --hs-contacts-card-padding: 16px;
   --hs-contacts-section-padding: 40px;
+
+  @include media-breakpoint-up(md) {
+    --hs-contacts-radius: 16px;
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-contacts-section-padding: 64px;
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-contacts-section-padding: 100px;
+  }
+}
+
+.hs-contacts {
+  --hs-contacts-card-padding: 16px;
 
   p {
     margin: 0;
@@ -16,15 +32,6 @@
   }
 
   @include media-breakpoint-up(md) {
-    --hs-contacts-radius: 16px;
     --hs-contacts-card-padding: 24px;
-  }
-
-  @include media-breakpoint-up(lg) {
-    --hs-contacts-section-padding: 64px;
-  }
-
-  @include media-breakpoint-up(xl) {
-    --hs-contacts-section-padding: 100px;
   }
 }

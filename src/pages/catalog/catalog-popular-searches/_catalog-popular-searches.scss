@@ -56,3 +56,32 @@
     }
   }
 }
+
+// «По теме»: 17:5939, 17:8235, 17:7694, 17:7188, 17:6682, 17:5754.
+.hs-catalog-popular-searches--article {
+  &,
+  .hs-catalog-popular-searches__button {
+    background: $white;
+  }
+
+  @include media-breakpoint-up(md) {
+    .hs-catalog-popular-searches__layout {
+      gap: 24px;
+
+      > * {
+        flex: 1;
+        min-width: 0;
+      }
+    }
+
+    .hs-catalog-popular-searches__button {
+      padding: 13px 17px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    .hs-catalog-popular-searches__list {
+      flex: 0 0 785px;
+    }
+  }
+}

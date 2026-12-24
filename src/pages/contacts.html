@@ -6,7 +6,7 @@
   @@include('pages/contacts/contacts-overview/contacts-overview.html')
   @@include('pages/contacts/contacts-showroom/contacts-showroom.html')
   @@include('pages/contacts/contacts-support/contacts-support.html')
-  @@include('pages/contacts/contacts-request/contacts-request.html')
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"contacts","requestId":"contacts-request","requestType":"contacts-request","fieldId":"contacts","submitLabel":"Отправить заявку","commentLabel":"Комментарий","commentPlaceholder":"Модели для тест-драйва, желаемая дата посещения или вопрос","uploadLabel":"План помещения или&nbsp;спецификация","singleConsent":""})
 </main>
 @@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
 @@include('layout/scripts.html')

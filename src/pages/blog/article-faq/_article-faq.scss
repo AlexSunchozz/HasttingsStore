@@ -1,0 +1,170 @@
+.hs-article-faq {
+  padding-block: 40px;
+  background: $surface;
+
+  &__inner,
+  &__layout,
+  &__list,
+  &__contact {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__inner {
+    gap: 32px;
+  }
+
+  &__layout,
+  &__contact {
+    gap: 16px;
+  }
+
+  &__list {
+    align-content: start;
+    gap: 8px;
+  }
+
+  &__question {
+    padding: 16px;
+    border-radius: 8px;
+    background: $white;
+  }
+
+  &__question-title {
+    margin: 0;
+  }
+
+  &__toggle {
+    @include text(medium);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    text-align: start;
+    line-height: 20px;
+
+    &::after {
+      flex: 0 0 16px;
+      height: 16px;
+      background:
+        linear-gradient(currentColor, currentColor) center / 12px 1px no-repeat,
+        linear-gradient(currentColor, currentColor) center / 1px 12px no-repeat;
+      content: '';
+    }
+
+    &[aria-expanded='true']::after {
+      background-size: 12px 1px, 0 0;
+    }
+  }
+
+  &__answer {
+    @include text(body);
+    padding-block-start: 16px;
+    color: $secondary-text;
+
+    a {
+      color: rgb(250, 182, 1) !important;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__contact {
+    align-content: start;
+    padding: 20px 16px;
+    border-radius: 8px;
+    background: $artwork-charcoal;
+    color: $white;
+
+    h3 {
+      @include text(title);
+      margin: 0 0 8px;
+    }
+
+    p {
+      @include text(body);
+      margin: 0;
+    }
+
+    .hs-button {
+      min-height: 40px;
+    }
+  }
+
+  &__channels {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+
+    > a {
+      @include text(medium);
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    .hs-title {
+      font-size: 64px;
+    }
+
+    &__question,
+    &__contact {
+      padding: 24px;
+      border-radius: 16px;
+    }
+
+    &__toggle {
+      gap: 20px;
+      line-height: 1.3;
+    }
+
+    &__answer {
+      padding-block-start: 14px;
+    }
+
+    &__contact {
+      gap: 24px;
+      background: $ink;
+
+      h3 {
+        margin-bottom: 16px;
+        line-height: 0.9;
+      }
+    }
+
+    &__channels > a {
+      font-size: 24px;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding-block: 64px;
+
+    &__inner {
+      gap: 64px;
+    }
+
+    &__layout {
+      grid-template-columns: minmax(0, 1fr) 440px;
+      align-items: start;
+      gap: 20px;
+    }
+
+    &__contact h3 {
+      font-size: 56px;
+    }
+  }
+
+  @include media-breakpoint-only(lg) {
+    &__contact {
+      align-self: stretch;
+      grid-template-rows: auto 1fr auto auto;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-block: 100px;
+  }
+}
