@@ -27,17 +27,7 @@
           required
           pattern="(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+"
         />
-        <div class="form-check d-flex align-items-center">
-          <input class="form-check-input" id="hs-@@id-consent" type="checkbox" name="consent" required />
-          <label class="form-check-label" for="hs-@@id-consent">
-            Нажимая кнопку «Жду звонка», вы подтверждаете,<br />что ознакомлены с <a
-              data-hs-link
-              class="text-decoration-underline"
-              >политикой конфиденциальности</a
-            >
-            и соглашаетесь на получение маркетинговых рассылок
-          </label>
-        </div>
+        @@include('layout/form-consents.html',{"id":"@@id","checkClass":"","groupClass":""})
         <div class="hs-modal__actions d-flex align-items-center">
           <button type="submit" class="btn hs-button flex-grow-1">Жду звонка</button>
           <div class="d-flex gap-2">

@@ -41,10 +41,7 @@
         <p id="hs-contacts-attachment-status" class="hs-contacts-request__upload-status" role="status"></p>
       </div>
     </div>
-    <div class="form-check hs-contacts-request__consent d-flex">
-      <input class="form-check-input" id="hs-contacts-consent" type="checkbox" name="consent" required />
-      <label class="form-check-label" for="hs-contacts-consent">Нажимая кнопку «Отправить заявку», вы&nbsp;подтверждаете, что&nbsp;ознакомлены <br class="d-none d-md-inline" />с&nbsp;<a class="text-decoration-underline" data-hs-link>политикой конфиденциальности</a> и&nbsp;соглашаетесь на&nbsp;получение маркетинговых рассылок</label>
-    </div>
+    @@include('layout/form-consents.html',{"id":"contacts","checkClass":"hs-contacts-request__consent","groupClass":""})
     <button class="hs-button" type="submit">Отправить заявку</button>
   </form>
 </section>

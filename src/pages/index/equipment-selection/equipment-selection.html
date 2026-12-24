@@ -18,7 +18,7 @@
       }
       @@if (typeof spirit !== 'undefined') {
         <p>Расскажите, где будете заниматься и&nbsp;какое оборудование рассматриваете. Поможем выбрать модель, рассчитать доставку или собрать комплект для&nbsp;зала.</p>
-        <p><a class="hs-plain" href="tel:+74993021590">+7&nbsp;499&nbsp;302-15-90</a></p>
+        <p><a class="hs-plain" href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a></p>
         @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":"24"})
       }
     </div>
@@ -45,17 +45,10 @@
         name="comment"
         rows="3"
         aria-label="Что нужно подобрать?"
-        placeholder="@@if (typeof spirit === 'undefined') {Что&nbsp;нужно подобрать?&#10;Например: беговая дорожка для&nbsp;квартиры или&nbsp;комплект оборудования для&nbsp;зала}@@if (typeof spirit !== 'undefined') {Что нужно подобрать? Например: дорожка Spirit для дома или оборудование для фитнес-клуба}"
+        placeholder="@@if (typeof spirit === 'undefined') {Что&nbsp;нужно подобрать?&#10;Например: беговая дорожка для&nbsp;квартиры или&nbsp;комплект оборудования для&nbsp;зала}@@if (typeof spirit !== 'undefined') {Что нужно подобрать? Например: дорожка Spirit для&nbsp;дома или&nbsp;оборудование для&nbsp;фитнес-клуба}"
       ></textarea>
       @@if (typeof spirit !== 'undefined') {</label>}
-      <div class="form-check hs-equipment-selection__consent d-flex">
-        <input class="form-check-input" id="hs-equipment-selection-consent" type="checkbox" name="consent" required />
-        <label class="form-check-label" for="hs-equipment-selection-consent">
-          Нажимая кнопку «Подобрать оборудование», вы подтверждаете, что ознакомлены с
-          <a class="text-decoration-underline" data-hs-link>политикой конфиденциальности</a>
-          и&nbsp;соглашаетесь на&nbsp;получение маркетинговых рассылок
-        </label>
-      </div>
+      @@include('layout/form-consents.html',{"id":"equipment-selection","checkClass":"hs-equipment-selection__consent","groupClass":""})
       <div class="hs-equipment-selection__actions d-flex align-items-center">
         <button type="submit" class="hs-button hs-equipment-selection__submit">Подобрать оборудование</button>
         @@if (typeof spirit === 'undefined') {

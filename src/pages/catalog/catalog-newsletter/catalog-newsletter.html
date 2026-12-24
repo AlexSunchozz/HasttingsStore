@@ -21,14 +21,7 @@
     </div>
     <form class="hs-catalog-newsletter__form" method="post" data-hs-form="newsletter" aria-labelledby="hs-catalog-newsletter-title">
       <input class="form-control" type="email" name="email" autocomplete="email" placeholder="Почта" aria-label="Почта" required />
-      <div class="form-check hs-catalog-newsletter__consent d-flex align-items-md-center">
-        <input class="form-check-input" id="hs-catalog-newsletter-consent" type="checkbox" name="consent" required />
-        <label class="form-check-label" for="hs-catalog-newsletter-consent">
-          Нажимая кнопку «Подписаться», вы подтверждаете, что ознакомлены с
-          <a class="text-decoration-underline" data-hs-link>политикой конфиденциальности</a>
-          и&nbsp;соглашаетесь на&nbsp;получение маркетинговых рассылок
-        </label>
-      </div>
+      @@include('layout/form-consents.html',{"id":"catalog-newsletter","checkClass":"hs-catalog-newsletter__consent align-items-md-center","groupClass":"hs-catalog-newsletter__consents"})
       <button class="hs-button hs-catalog-newsletter__submit" type="submit">Подписаться</button>
     </form>
   </div>

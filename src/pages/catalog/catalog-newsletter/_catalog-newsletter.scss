@@ -88,10 +88,12 @@
       gap: 20px 12px;
     }
 
-    &__consent.form-check {
+    &__consents {
       grid-column: 1 / -1;
       grid-row: 2;
+    }
 
+    &__consent.form-check {
       .form-check-label {
         max-width: 527px;
         line-height: 1;

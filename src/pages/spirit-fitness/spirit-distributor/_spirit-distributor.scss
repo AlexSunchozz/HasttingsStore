@@ -93,12 +93,30 @@
       display: block;
       position: absolute;
       bottom: -110px;
-      left: 50%;
+      inset-inline: 0;
       z-index: -1;
-      translate: -50% 0;
       color: rgba($white, 0.2);
       font: 400 200px / 1.1 $display;
       white-space: nowrap;
+    }
+
+    &__date-track {
+      display: flex;
+      width: max-content;
+    }
+
+    &__date-group {
+      flex: none;
+      min-width: 100vw;
+      padding-inline-end: 0.25em;
+      text-align: center;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      &__date-track {
+        // The two groups are identical. Moving by one group makes the loop seamless.
+        animation: hs-spirit-distributor-date 20s linear infinite;
+      }
     }
   }
 
@@ -118,5 +136,11 @@
       padding-right: calc(var(--hs-gutter) + 56.06px);
       padding-bottom: 150px;
     }
+  }
+}
+
+@keyframes hs-spirit-distributor-date {
+  to {
+    transform: translateX(-50%);
   }
 }
