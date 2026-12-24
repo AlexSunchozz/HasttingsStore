@@ -1,0 +1,9 @@
+<aside class="hs-buyer-page__support" aria-labelledby="hs-buyer-support-title">
+  <div>
+    <h2 id="hs-buyer-support-title">@@title</h2>
+    <p>@@copy</p>
+  </div>
+  <a class="hs-plain" href="tel:@@phoneHref">@@phone</a>
+  @@if (context.href) {<a class="hs-button" href="@@href">@@label</a>}
+  @@if (!context.href) {<button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">@@label</button>}
+</aside>

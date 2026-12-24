@@ -1,0 +1,16 @@
+<div class="hs-contacts-request__pair">
+  @@include('pages/buyers/buyer-page/buyer-select.html',{"id":"return-buyer","name":"buyer","label":"Покупатель","options":"[{value:'individual',label:'Физическое лицо'},{value:'company',label:'Организация / ИП'}]"})
+  @@include('pages/buyers/buyer-page/buyer-select.html',{"id":"return-reason","name":"reason","label":"Причина обращения","options":"[{value:'fit',label:'Товар без недостатков не подошел'},{value:'defect',label:'Неисправность / недостаток'},{value:'damage',label:'Повреждение при доставке'},{value:'cancel',label:'Отмена до получения'}]"})
+</div>
+<div class="hs-contacts-request__pair">
+  @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"return-order","type":"text","name":"order","label":"Номер заказа","placeholder":"Если известен"})
+  @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"return-date","type":"date","name":"receivedDate","label":"Дата получения"})
+</div>
+@@include('pages/buyers/buyer-page/buyer-field.html',{"id":"return-product","type":"text","name":"product","label":"Оборудование","placeholder":"Модель и&nbsp;количество","required":true})
+@@include('pages/buyers/buyer-page/buyer-select.html',{"id":"return-resolution","name":"resolution","label":"Требование","options":"[{value:'refund',label:'Возврат денег'},{value:'exchange',label:'Замена / обмен'},{value:'repair',label:'Ремонт'},{value:'price-reduction',label:'Уменьшение цены'},{value:'consultation',label:'Консультация по ситуации'}]"})
+@@include('pages/buyers/buyer-page/buyer-field.html',{"id":"return-description","type":"textarea","name":"comment","label":"Описание","placeholder":"Что&nbsp;произошло, состояние товара, сведения о&nbsp;покупке","required":true})
+@@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"return","label":"Фото, видео или&nbsp;документы","media":true})
+<div class="hs-contacts-request__pair">
+  @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"return-name","type":"text","name":"name","label":"Имя","placeholder":"Имя","autocomplete":"name","required":true})
+  @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"return-contact","type":"text","name":"contact","label":"Телефон или&nbsp;почта","placeholder":"Для&nbsp;ответа","required":true})
+</div>

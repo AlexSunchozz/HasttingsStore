@@ -1,0 +1,10 @@
+<div class="hs-contacts-request__field">
+  <label for="hs-@@id">@@label@@if (context.required) { *}</label>
+  @@if (context.type === 'textarea') {
+    <textarea class="form-control" id="hs-@@id" name="@@name" rows="2" placeholder="@@placeholder"@@if (context.required) { required}></textarea>
+  }
+  @@if (context.type !== 'textarea') {
+    <input class="form-control" id="hs-@@id" type="@@type" name="@@name"@@if (context.placeholder) { placeholder="@@placeholder"}@@if (context.autocomplete) { autocomplete="@@autocomplete"}@@if (context.help) { aria-describedby="hs-@@id-help"}@@if (context.type === 'tel') { pattern="(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+"}@@if (context.name === 'contact') { pattern="(?:[^@\s]+@[^@\s]+\.[^@\s]+|(?=(?:\D*\d){7,})[\d\s\+\(\)\-]+)" title="Введите телефон или адрес электронной почты"}@@if (context.required) { required} />
+  }
+  @@if (context.help) {<p class="hs-buyer-page__field-help" id="hs-@@id-help">@@help</p>}
+</div>

@@ -1,0 +1,115 @@
+<!-- Figma bANLTiRBVGmprSswDij02N: 2:11233 (390), 2:9910 (1440). -->
+@@include('layout/head.html',{"title":"Доставка — Hasttings","description":"Условия доставки Hasttings по Москве и России, подъем оборудования на этаж и самовывоз.","preloadDisplayFont":true})
+@@include('pages/buyers/buyer-page/buyer-page.html',{"title":"Доставка","active":"delivery","supportTitle":"Нужна помощь?","supportCopy":"Уточним условия по&nbsp;заказу.","supportPhone":"+7&nbsp;(499)&nbsp;302-15-90","supportLabel":"Задать вопрос","supportHref":"#hs-delivery-request"})
+
+<div class="hs-buyer-page__section">
+  @@include('pages/buyers/buyer-page/buyer-hero.html',{"title":"Доставка","lead":"Доставляем тренажёры по&nbsp;Москве, Московской области и&nbsp;России. Сразу покажем стоимость, срок и&nbsp;варианты получения."})
+  <nav class="hs-buyer-page__jumps" aria-label="На этой странице">
+    <ul>
+      <li><a class="hs-plain" href="#hs-delivery-moscow">Москва и&nbsp;МО</a></li>
+      <li><a class="hs-plain" href="#hs-delivery-russia">По&nbsp;России</a></li>
+      <li><a class="hs-plain" href="#hs-delivery-lift">Подъем на&nbsp;этаж</a></li>
+      <li><a class="hs-plain" href="#hs-delivery-pickup">Самовывоз</a></li>
+      <li><a class="hs-plain" href="#hs-delivery-receipt">При&nbsp;получении</a></li>
+    </ul>
+  </nav>
+</div>
+
+<section class="hs-buyer-page__section" id="hs-delivery-moscow" aria-labelledby="hs-delivery-moscow-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-delivery-moscow-title">Москва и&nbsp;Московская область</h2>
+    <p>По&nbsp;Москве и&nbsp;области доставляем собственным транспортом. Обычно заказ привозим в&nbsp;течение 1–2 рабочих дней после подтверждения. Дату и&nbsp;время заранее согласуем.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Заказ от&nbsp;30&nbsp;000&nbsp;₽","copy":"Доставка спортивного оборудования.","eyebrow":"Москва, в&nbsp;пределах МКАД","detail":"Бесплатно"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Заказ от&nbsp;30&nbsp;000&nbsp;₽","copy":"Доставка спортивного оборудования.","eyebrow":"Москва, в&nbsp;пределах МКАД","detail":"1&nbsp;000&nbsp;₽"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Доставка по&nbsp;области","copy":"Базовая доставка + расстояние от&nbsp;МКАД.","eyebrow":"За&nbsp;МКАД","detail":"1&nbsp;000&nbsp;₽ + 50&nbsp;₽/км"})
+  </div>
+  <p class="hs-buyer-page__note">При&nbsp;заказе спортивного оборудования от&nbsp;100&nbsp;000&nbsp;₽ доставка по&nbsp;Московской области может быть бесплатной. Условия зависят от&nbsp;адреса и&nbsp;состава заказа. Акционные и&nbsp;уценённые товары могут доставляться по&nbsp;отдельному тарифу.</p>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-delivery-russia" aria-labelledby="hs-delivery-russia-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-delivery-russia-title">Доставка по&nbsp;России</h2>
+    <p>Отправляем заказы транспортными компаниями. Перед отправкой сравним варианты и&nbsp;подскажем, что&nbsp;получится выгоднее по&nbsp;цене и&nbsp;срокам.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"До&nbsp;терминала","copy":"Заказ приходит на&nbsp;терминал транспортной компании в&nbsp;вашем городе. Забрать его&nbsp;можно самостоятельно.","detail":"Стоимость — по&nbsp;тарифу перевозчика"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"До&nbsp;вашего адреса","copy":"Перевозчик доставит заказ домой, в&nbsp;клуб, клинику или&nbsp;другой объект. Подъем и&nbsp;занос согласуются отдельно.","detail":"Стоимость — по&nbsp;тарифу перевозчика"})
+  </div>
+  <ul class="hs-buyer-page__carriers" aria-label="Транспортные компании">
+    <li><img src="@@root/img/buyers/delovye-linii.png" width="600" height="350" alt="Деловые линии" loading="lazy" /></li>
+    <li><img src="@@root/img/buyers/cdek.png" width="2500" height="2500" alt="СДЭК" loading="lazy" /></li>
+    <li><img src="@@root/img/buyers/pek.png" width="800" height="199" alt="ПЭК" loading="lazy" /></li>
+    <li><img src="@@root/img/buyers/vozovoz.png" width="1944" height="756" alt="Возовоз" loading="lazy" /></li>
+  </ul>
+  <p class="hs-buyer-page__note">Обычно передаём заказ перевозчику в&nbsp;течение 1–2 рабочих дней после подтверждения. Дальнейший срок зависит от&nbsp;города и&nbsp;транспортной компании.</p>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-delivery-lift" aria-labelledby="hs-delivery-lift-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-delivery-lift-title">Подъем на&nbsp;этаж</h2>
+    <p>Если коробка помещается в&nbsp;лифт, занесём оборудование на&nbsp;нужный этаж. Если лифта нет или&nbsp;упаковка в&nbsp;него не&nbsp;проходит, можно заказать ручной подъем.</p>
+  </div>
+  <div class="hs-buyer-page__rates" role="region" aria-label="Стоимость ручного подъема" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Вес</th><th scope="col">Ручной подъем</th><th scope="col">Цена за&nbsp;этаж</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">До&nbsp;10&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>0&nbsp;₽</td></tr>
+        <tr><th scope="row">11–30&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>100&nbsp;₽</td></tr>
+        <tr><th scope="row">31–50&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>150&nbsp;₽</td></tr>
+        <tr><th scope="row">51–75&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>200&nbsp;₽</td></tr>
+        <tr><th scope="row">76–100&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>300&nbsp;₽</td></tr>
+        <tr><th scope="row">101–150&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>500&nbsp;₽</td></tr>
+        <tr><th scope="row">151–200&nbsp;кг</th><td>За&nbsp;каждый этаж</td><td>1&nbsp;000&nbsp;₽</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--four">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Этаж и&nbsp;лифт","copy":"Напишите этаж и&nbsp;сообщите, есть ли&nbsp;лифт."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Размеры лифта","copy":"Если тренажёр крупный, сравните размеры упаковки с&nbsp;дверями и&nbsp;кабиной."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Проезд к&nbsp;дому","copy":"Укажите шлагбаум, пропуск или&nbsp;другие ограничения для&nbsp;машины."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Длинный перенос","copy":"Если от&nbsp;машины до&nbsp;входа далеко, предупредите об&nbsp;этом заранее."})
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-delivery-pickup" aria-labelledby="hs-delivery-pickup-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-delivery-pickup-title">Самовывоз в&nbsp;Москве</h2>
+  </div>
+  <div class="hs-buyer-page__pickup">
+    <div>
+      <p>Шоурум Hasttings</p>
+      <address><strong>Москва, Кировоградская, 11,&nbsp;корпус&nbsp;1</strong><span>м. Пражская</span></address>
+      <p class="hs-buyer-page__pickup-hours">Пн–пт: 09:00–19:00, сб–вс: выходные</p>
+      <p><strong>Самовывоз — бесплатно</strong></p>
+      <div class="hs-buyer-page__actions">
+        <a class="hs-button" href="https://yandex.ru/maps/org/hasttings/30441471588/?indoorLevel=2&amp;ll=37.606631%2C55.614562&amp;z=16.99" target="_blank" rel="noopener">Построить маршрут</a>
+        <a class="hs-button hs-button--secondary" href="tel:+74993021590">Позвонить</a>
+      </div>
+    </div>
+    <img src="@@root/img/buyers/showroom-map.png" width="2008" height="1222" alt="Расположение шоурума Hasttings у метро Пражская" loading="lazy" />
+  </div>
+  <p class="hs-buyer-page__note">Перед поездкой подтвердите готовность заказа и&nbsp;место выдачи. Если забираете крупный тренажёр, уточните размеры и&nbsp;количество коробок — так проще понять, какой транспорт понадобится.</p>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-delivery-receipt" aria-labelledby="hs-delivery-receipt-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-delivery-receipt-title">Что&nbsp;проверить при&nbsp;получении</h2>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--four">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Заказ","copy":"Сверьте модель и&nbsp;количество коробок."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Упаковку","copy":"Осмотрите коробки до&nbsp;подписания документов."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Повреждения","copy":"Если есть вмятины или&nbsp;разрывы, сфотографируйте их&nbsp;и&nbsp;отметьте в&nbsp;документах перевозчика."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Связь с&nbsp;нами","copy":"Если что‑то не&nbsp;так, сообщите номер заказа и&nbsp;приложите фотографии."})
+  </div>
+  <p class="hs-buyer-page__note">Если планы изменились, предупредите менеджера до&nbsp;выезда машины. Повторная доставка по&nbsp;Москве — 1&nbsp;000&nbsp;₽. Бесплатное ожидание экспедитора на&nbsp;адресе — до&nbsp;20 минут.</p>
+</section>
+
+@@include('pages/buyers/buyer-page/buyer-faq.html',{"page":"delivery"})
+
+@@include('pages/buyers/buyer-page/buyer-page-end.html',{})
+
+@@include('pages/buyers/buyer-page/buyer-request.html',{"type":"delivery","copy":"Рассчитаем доставку","accent":"и&nbsp;подъем на&nbsp;этаж","intro":"Укажите, что&nbsp;хотите заказать и&nbsp;куда доставить. Сравним варианты по&nbsp;цене и&nbsp;срокам и&nbsp;сразу учтём подъем, если он&nbsp;нужен.","placeholder":"Адрес доставки, способ получения, этаж, лифт и&nbsp;другие важные детали.","submit":"Рассчитать доставку","attachment":false})
+
+@@include('pages/buyers/buyer-page/buyer-footer.html',{})

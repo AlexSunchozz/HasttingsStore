@@ -1,0 +1,63 @@
+<!-- Figma bANLTiRBVGmprSswDij02N: 2:10931 (390), 2:9583 (1440). -->
+@@include('layout/head.html',{"title":"Регистрация товара — Hasttings","description":"Регистрация купленного оборудования Hasttings и оформление дополнительного гарантийного талона.","preloadDisplayFont":true})
+@@include('pages/buyers/buyer-page/buyer-page.html',{"title":"Регистрация товара","active":"registration","supportTitle":"Вопрос по&nbsp;регистрации?","supportCopy":"Позвоните, если нужна помощь с&nbsp;заполнением формы.","supportPhone":"+7&nbsp;(499)&nbsp;302-15-90","supportLabel":"Перейти к&nbsp;регистрации","supportHref":"#hs-registration-form"})
+
+<div class="hs-buyer-page__registration-intro">
+  @@include('pages/buyers/buyer-page/buyer-hero.html',{"title":"Регистрация товара","lead":"Зарегистрируйте купленное оборудование, чтобы активировать дополнительное гарантийное обслуживание. Талон отправим на&nbsp;электронную почту, указанную в&nbsp;форме.","action":"Зарегистрировать товар","href":"#hs-registration-form"})
+  <aside class="hs-buyer-page__card hs-buyer-page__registration-benefit" aria-label="Дополнительная гарантия">
+    <p>ПОСЛЕ РЕГИСТРАЦИИ</p>
+    <div>
+      <strong>+1 год</strong>
+      <p>Дополнительной гарантии</p>
+      <p>Срок и&nbsp;условия обслуживания указаны в&nbsp;дополнительном гарантийном талоне.</p>
+    </div>
+  </aside>
+  @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Что&nbsp;даёт регистрация","copy":"Активирует дополнительный период гарантийного обслуживания. Ремонт, замена деталей и&nbsp;техническая поддержка предоставляются по&nbsp;условиям дополнительного талона.","headingLevel":2})
+  @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Как&nbsp;получить талон","copy":"Заполните форму ниже и&nbsp;проверьте электронную почту перед отправкой. Дополнительный гарантийный талон будет выслан на&nbsp;этот адрес.","headingLevel":2})
+</div>
+
+<section class="hs-buyer-page__section hs-buyer-page__registration" id="hs-registration-form" aria-labelledby="hs-registration-form-title">
+  <div class="hs-buyer-page__heading">
+    <p>От&nbsp;идеи до&nbsp;тренировок</p>
+    <h2 class="hs-buyer-page__section-title" id="hs-registration-form-title">Заполните форму, чтобы получить дополнительный год гарантии</h2>
+  </div>
+  <form class="hs-contacts-request__form" data-hs-form="buyer-registration" method="post" aria-labelledby="hs-registration-form-title">
+    <fieldset class="hs-buyer-page__fieldset">
+      <legend>Оборудование и&nbsp;покупка</legend>
+      <div class="hs-contacts-request__fields">
+        <div class="hs-contacts-request__pair">
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-brand","name":"brand","type":"text","label":"Бренд","placeholder":"Укажите бренд","required":true,"help":"Как&nbsp;указано в&nbsp;документах на&nbsp;товар."})
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-category","name":"category","type":"text","label":"Категория товара","placeholder":"Например, беговая дорожка","required":true})
+        </div>
+        @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-model","name":"model","type":"text","label":"Модель","placeholder":"Полное название модели","required":true,"help":"Перепишите из&nbsp;основного гарантийного талона или&nbsp;документов на&nbsp;товар."})
+        <div class="hs-contacts-request__pair">
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-purchaseDate","name":"purchaseDate","type":"date","label":"Дата покупки","placeholder":"","required":true})
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-warrantyNumber","name":"warrantyNumber","type":"text","label":"Номер основного гарантийного талона","placeholder":"","required":true,"help":"Указан в&nbsp;документации оборудования."})
+        </div>
+      </div>
+    </fieldset>
+    <fieldset class="hs-buyer-page__fieldset">
+      <legend>Контактные данные</legend>
+      <div class="hs-contacts-request__fields">
+        @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-name","name":"name","type":"text","label":"ФИО","placeholder":"Фамилия, имя и&nbsp;отчество","required":true,"autocomplete":"name"})
+        <div class="hs-contacts-request__pair">
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-phone","name":"phone","type":"tel","label":"Телефон","placeholder":"+7 (___) ___-__-__","required":true,"autocomplete":"tel"})
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-email","name":"email","type":"email","label":"Электронная почта","placeholder":"mail@example.ru","required":true,"autocomplete":"email","help":"На&nbsp;этот адрес придёт дополнительный талон."})
+        </div>
+      </div>
+    </fieldset>
+    <fieldset class="hs-buyer-page__fieldset">
+      <legend>Комментарий</legend>
+      <div class="hs-contacts-request__fields">
+        @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"registration-comment","name":"comment","type":"textarea","label":"Пожелания к&nbsp;оборудованию Hasttings","placeholder":"Расскажите, что&nbsp;хотелось бы&nbsp;улучшить или&nbsp;добавить"})
+      </div>
+    </fieldset>
+    @@include('layout/form-consents.html',{"id":"registration","checkClass":"hs-contacts-request__consent","groupClass":"","marketingLabel":"Хочу получать информацию об&nbsp;акциях. От&nbsp;рассылки можно отписаться."})
+    <button class="hs-button" type="submit">Зарегистрировать товар и&nbsp;получить талон</button>
+    <p class="hs-buyer-page__required-note">* Обязательные поля</p>
+  </form>
+</section>
+
+@@include('pages/buyers/buyer-page/buyer-page-end.html',{})
+
+@@include('pages/buyers/buyer-page/buyer-footer.html',{})

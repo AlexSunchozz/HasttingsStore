@@ -1,0 +1,10 @@
+<nav class="hs-buyer-page__nav@@if (context.active === 'warranty' || context.active === 'assembly' || context.active === 'return') { hs-buyer-page__nav--end}" aria-label="Покупателям">
+  <ul>
+    @@include('pages/buyers/buyer-page/buyer-nav-link.html',{"active":"@@active","key":"registration","label":"Регистрация товара","href":"/buyers/registration"})
+    @@include('pages/buyers/buyer-page/buyer-nav-link.html',{"active":"@@active","key":"payment","label":"Оплата","href":"/buyers/payment"})
+    @@include('pages/buyers/buyer-page/buyer-nav-link.html',{"active":"@@active","key":"delivery","label":"Доставка","href":"/buyers/delivery"})
+    @@include('pages/buyers/buyer-page/buyer-nav-link.html',{"active":"@@active","key":"warranty","label":"Гарантия","href":"/buyers/warranty"})
+    @@include('pages/buyers/buyer-page/buyer-nav-link.html',{"active":"@@active","key":"assembly","label":"Сборка","href":"/buyers/assembly"})
+    @@include('pages/buyers/buyer-page/buyer-nav-link.html',{"active":"@@active","key":"return","label":"Возврат","href":"/buyers/return"})
+  </ul>
+</nav>

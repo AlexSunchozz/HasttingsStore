@@ -1,0 +1,792 @@
+// Figma 2:9441. Desktop columns follow the article layout (325 px / up to 900 px).
+.hs-buyer-page {
+  @include text(body);
+
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'nav' 'content' 'support';
+    reading-flow: grid-rows;
+  }
+
+  &__sidebar {
+    display: contents;
+  }
+
+  &__content,
+  &__section,
+  &__hero,
+  &__heading {
+    display: grid;
+    min-width: 0;
+  }
+
+  &__content {
+    grid-area: content;
+    gap: 40px;
+    padding-block: 40px;
+  }
+
+  &__section {
+    gap: 24px;
+  }
+
+  &__heading,
+  &__hero {
+    gap: 8px;
+  }
+
+  &__nav,
+  &__jumps {
+    ul {
+      @include list-unstyled();
+      display: flex;
+      gap: 8px;
+      margin: 0;
+    }
+
+    a {
+      @include text(small);
+      display: block;
+      padding: 7px 15px;
+      border: 1px solid $line;
+      border-radius: 8px;
+
+      &[aria-current='page'] {
+        border-color: $ink;
+        background: $ink;
+        color: $white;
+      }
+    }
+  }
+
+  &__nav {
+    grid-area: nav;
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    margin-inline: calc(-1 * var(--hs-gutter));
+    overflow-x: auto;
+    background: $white;
+    scrollbar-width: none;
+
+    ul {
+      direction: ltr;
+      width: max-content;
+      min-width: 100%;
+      padding: 8px var(--hs-gutter);
+    }
+
+    a {
+      min-height: 40px;
+      padding-block: 10px;
+      white-space: nowrap;
+    }
+
+    &--end {
+      // The last three links are already in view on the corresponding mobile frames.
+      direction: rtl;
+    }
+  }
+
+  &__jumps {
+    ul {
+      flex-wrap: wrap;
+    }
+
+    li:first-child a {
+      border-color: $ink;
+      background: $ink;
+      color: $white;
+    }
+  }
+
+  &__hero {
+    h1 {
+      @include text(hero);
+      margin: 0;
+    }
+
+    .hs-button {
+      margin-block-start: 24px;
+    }
+  }
+
+  &__section-title {
+    @include text(title);
+    margin: 0;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  &__card {
+    padding: 16px;
+    border-radius: 8px;
+    background: $surface;
+
+    h2,
+    h3 {
+      @include metrics(map-get($type, subtitle));
+      flex: none;
+      margin: 0;
+    }
+
+    p,
+    .hs-buyer-page__inventory {
+      color: $secondary-text;
+    }
+
+    .hs-benefit-card__eyebrow {
+      @include text(small);
+    }
+
+    .hs-benefit-card__detail {
+      margin-block-start: auto;
+      padding-block-start: 16px;
+      font-weight: 500;
+      color: $ink;
+    }
+
+    .hs-benefit-card__icon {
+      align-self: flex-start;
+      margin-block-end: 8px;
+    }
+
+    &--compact h3 {
+      @include text(medium);
+    }
+  }
+
+  &__panel,
+  &__callout {
+    display: grid;
+    align-items: start;
+    gap: 24px;
+
+    > div {
+      display: grid;
+      gap: 8px;
+      min-width: 0;
+    }
+  }
+
+  &__callout {
+    background: $ink;
+    color: $white;
+
+    p,
+    p a {
+      color: inherit;
+    }
+  }
+
+  &__checklist {
+    @include list-unstyled();
+    display: grid;
+    gap: 16px;
+    margin: 0;
+
+    li {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+
+      &::before {
+        flex: 0 0 16px;
+        align-self: start;
+        margin-block-start: 2px;
+        height: 16px;
+        background: url('../img/about/check.svg') center / contain no-repeat;
+        content: '';
+      }
+    }
+  }
+
+  &__inventory {
+    display: grid;
+    gap: 8px;
+    margin: 8px 0 0;
+    padding-inline-start: 24px;
+  }
+
+  &__rates {
+    overflow-x: auto;
+    border-radius: 8px;
+
+    table {
+      width: 100%;
+      min-width: 535px;
+      background: $surface;
+      text-align: center;
+    }
+
+    th,
+    td {
+      @include text(body);
+      padding: 16px;
+    }
+
+    thead {
+      background: $ink;
+      color: $white;
+    }
+
+    thead th {
+      font-weight: 500;
+    }
+
+    tbody tr + tr {
+      border-top: 2px solid $white;
+    }
+  }
+
+  &__carriers {
+    @include list-unstyled();
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0;
+
+    li {
+      display: grid;
+      place-items: center;
+      min-width: 0;
+      min-height: 123px;
+      overflow: hidden;
+      border: 1px solid $line;
+      border-radius: 8px;
+    }
+
+    img {
+      width: min(100%, var(--hs-buyer-logo-width));
+      height: auto;
+      object-fit: contain;
+    }
+
+    li:nth-child(1) {
+      --hs-buyer-logo-width: 180.7px;
+    }
+
+    li:nth-child(2) {
+      --hs-buyer-logo-width: 105px;
+
+      img {
+        aspect-ratio: 105 / 39.962688446;
+        object-fit: cover;
+      }
+    }
+
+    li:nth-child(3) {
+      --hs-buyer-logo-width: 111px;
+    }
+
+    li:nth-child(4) {
+      --hs-buyer-logo-width: 131px;
+    }
+  }
+
+  &__pickup {
+    display: grid;
+    align-items: center;
+    gap: 32px;
+
+    > div {
+      display: grid;
+      gap: 16px;
+    }
+
+    > div > p:first-child {
+      @include text(small);
+      color: $secondary-text;
+    }
+
+    address {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+    }
+
+    address strong {
+      @include text(medium);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    address span,
+    .hs-buyer-page__pickup-hours {
+      color: $secondary-text;
+    }
+
+    img {
+      display: block;
+      aspect-ratio: 358 / 184;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &__faq .hs-article-faq__question {
+    background: $surface;
+  }
+
+  &__registration-intro {
+    display: grid;
+    gap: 8px;
+
+    .hs-buyer-page__hero {
+      margin-block-end: 24px;
+    }
+  }
+
+  &__registration-benefit {
+    display: grid;
+    gap: 24px;
+
+    > p {
+      @include text(small);
+    }
+
+    > div {
+      display: grid;
+      gap: 8px;
+    }
+
+    strong {
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    strong + p {
+      @include text(large);
+      font-size: 18px;
+      color: $ink;
+    }
+  }
+
+  &__registration {
+    .hs-buyer-page__heading {
+      gap: 24px;
+    }
+
+    .hs-buyer-page__heading p {
+      @include text(small);
+    }
+
+    .hs-contacts-request__form {
+      gap: 16px;
+      padding: 16px;
+      border-radius: 8px;
+      background: $surface;
+
+      textarea.form-control {
+        min-height: 95px;
+      }
+    }
+
+    .hs-button {
+      padding-block: 4px;
+      min-height: 40px;
+    }
+
+    .hs-contacts-request__field {
+      align-content: start;
+    }
+  }
+
+  &__fieldset {
+    min-width: 0;
+    margin-block-end: 16px;
+
+    legend {
+      @include text(medium);
+      margin-block-end: 20px;
+    }
+
+    .hs-contacts-request__fields {
+      gap: 20px;
+    }
+  }
+
+  &__field-help {
+    @include text(small);
+    color: $secondary-text;
+  }
+
+  &__required-note {
+    @include text(caption);
+    color: $secondary-text;
+  }
+
+  &__request {
+    padding-block: 0 40px;
+
+    .hs-contacts-request__form {
+      --hs-buyer-form-angle: 124.70239882488497deg;
+      gap: 24px;
+      background: linear-gradient(var(--hs-buyer-form-angle), $surface 37.742%, $light-line 86.906%);
+
+      textarea.form-control {
+        min-height: 86px;
+      }
+    }
+
+    .hs-contacts-request__consent.form-check {
+      min-height: 0;
+    }
+
+    .form-select {
+      @include text(body);
+      min-height: 40px;
+      padding: 8px 40px 8px 16px;
+      border: 0;
+      border-radius: 8px;
+
+      &:has(option[value='']:checked) {
+        color: $secondary-text;
+      }
+    }
+  }
+
+  &__request--warranty .hs-contacts-request__form textarea.form-control {
+    min-height: 116px;
+  }
+
+  &__request--return .hs-contacts-request__form {
+    --hs-buyer-form-angle: 106.35090724275744deg;
+  }
+
+  :is(.form-control, .form-select, .form-check-input) {
+    &:focus {
+      border-color: $secondary-text;
+      box-shadow: none;
+    }
+
+    &:focus-visible {
+      outline: 1px solid $secondary-text;
+      outline-offset: 2px;
+    }
+  }
+
+  p {
+    margin: 0;
+  }
+
+  &__heading > p,
+  &__hero > p,
+  &__note {
+    color: $secondary-text;
+  }
+
+  :is(section, form)[id] {
+    scroll-margin-top: 116px;
+  }
+
+  &__support {
+    grid-area: support;
+    display: grid;
+    align-content: start;
+    gap: 16px;
+    min-width: 0;
+    margin-block-end: 40px;
+    padding: 16px;
+    border-radius: 8px;
+    background: $ink;
+    color: $white;
+
+    h2 {
+      @include metrics(map-get($type, subtitle));
+      margin: 0 0 8px;
+    }
+
+    > a:first-of-type:not(.hs-button) {
+      @include text(medium);
+      justify-self: start;
+    }
+
+    .hs-button {
+      margin-block-start: 8px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__section-title {
+      font-size: 56px;
+      line-height: 0.9;
+    }
+
+    &__hero {
+      gap: 16px;
+
+      > p {
+        font-size: 18px;
+        line-height: 1.28;
+      }
+
+      .hs-button {
+        justify-self: start;
+        min-width: 240px;
+        margin-block-start: 16px;
+      }
+    }
+
+    &__heading {
+      gap: 16px;
+    }
+
+    &__cards,
+    &__carriers {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    &__card {
+      padding: 24px;
+      border-radius: 16px;
+
+      h2,
+      h3 {
+        font-size: 32px;
+        line-height: 0.9;
+      }
+
+      &--compact h3 {
+        @include text(medium);
+      }
+    }
+
+    &__panel,
+    &__callout {
+      align-items: center;
+      gap: 40px;
+
+      > div {
+        gap: 16px;
+      }
+    }
+
+    &__panel {
+      grid-template-columns: minmax(0, 460fr) minmax(0, 352fr);
+    }
+
+    &__callout {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    &__carriers {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+
+      li {
+        border-radius: 16px;
+      }
+
+      li:nth-child(1) {
+        --hs-buyer-logo-width: 214.2794px;
+      }
+
+      li:nth-child(2) {
+        --hs-buyer-logo-width: 134px;
+
+        img {
+          aspect-ratio: 134 / 51;
+        }
+      }
+
+      li:nth-child(3) {
+        --hs-buyer-logo-width: 128px;
+      }
+
+      li:nth-child(4) {
+        --hs-buyer-logo-width: 162px;
+      }
+    }
+
+    &__pickup {
+      grid-template-columns: minmax(0, 348fr) minmax(0, 512fr);
+      gap: 40px;
+
+      > div {
+        gap: 24px;
+      }
+
+      address {
+        gap: 16px;
+      }
+
+      address strong {
+        font-size: 32px;
+      }
+
+      address span,
+      .hs-buyer-page__pickup-hours {
+        font-size: 18px;
+      }
+
+      img {
+        aspect-ratio: 512 / 322;
+        border-radius: 16px;
+      }
+    }
+
+    &__registration-intro {
+      grid-template-columns: minmax(0, 440fr) minmax(0, 95fr) minmax(0, 325fr);
+      gap: 32px 20px;
+
+      .hs-buyer-page__hero {
+        grid-column: span 2;
+        align-content: start;
+        margin-block-end: 0;
+      }
+
+      > :last-child {
+        grid-column: span 2;
+      }
+    }
+
+    &__registration-benefit strong {
+      font-size: 48px;
+    }
+
+    &__registration {
+      .hs-buyer-page__heading {
+        gap: 32px;
+      }
+
+      .hs-contacts-request__form {
+        padding: 24px;
+        border-radius: 16px;
+      }
+
+      .hs-contacts-request__pair {
+        grid-template-rows: repeat(3, auto);
+        row-gap: 8px;
+
+        .hs-contacts-request__field {
+          grid-row: span 3;
+          grid-template-rows: subgrid;
+        }
+      }
+
+      .hs-button {
+        justify-self: start;
+      }
+    }
+
+    &__request {
+      padding-block-end: 64px;
+
+      .hs-contacts-request__intro {
+        min-height: auto;
+      }
+
+      .hs-contacts-request__form {
+        --hs-buyer-form-angle: 145.87230846432848deg;
+
+        textarea.form-control {
+          min-height: 86px;
+        }
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__layout {
+      grid-template-columns: 325px minmax(0, 1fr);
+      grid-template-areas: 'sidebar content';
+      reading-flow: normal;
+      align-items: start;
+      gap: 20px;
+      padding-block: 40px 64px;
+    }
+
+    &__sidebar {
+      // Keep both blocks together below the pinned header, as in the article layout.
+      --hs-buyer-sidebar-top: 16px;
+      grid-area: sidebar;
+      position: sticky;
+      inset-block-start: var(--hs-buyer-sidebar-top);
+      display: grid;
+      gap: 16px;
+      max-block-size: calc(100dvh - var(--hs-buyer-sidebar-top) - 16px);
+      overflow-y: auto;
+      scroll-padding-block: 8px;
+
+      :focus-visible {
+        outline-offset: -2px;
+      }
+    }
+
+    &__nav {
+      grid-area: auto;
+      position: static;
+      margin: 0;
+      overflow: visible;
+
+      ul {
+        flex-direction: column;
+        width: auto;
+        gap: 4px;
+        padding: 0;
+      }
+
+      a {
+        min-height: 34px;
+        padding-block: 7px;
+        white-space: normal;
+      }
+    }
+
+    &__content {
+      gap: 48px;
+      padding: 0;
+    }
+
+    &__hero h1 {
+      font-size: 64px;
+    }
+
+    &__support {
+      grid-area: auto;
+      margin: 0;
+      padding: 24px;
+    }
+
+    &__cards--three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__layout {
+      grid-template-columns: 325px minmax(0, 900px);
+      justify-content: space-between;
+      padding-block-end: 100px;
+    }
+
+    &__sidebar {
+      --hs-buyer-sidebar-top: calc(76px + 16px);
+    }
+
+    &__cards--four {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    &__request {
+      align-items: stretch;
+      padding-block-end: 100px;
+    }
+  }
+}

@@ -1,0 +1,98 @@
+<!-- Figma bANLTiRBVGmprSswDij02N: 2:11495 (390), 2:10177 (1440). -->
+@@include('layout/head.html',{"title":"Гарантия — Hasttings","description":"Гарантийное обслуживание, диагностика и ремонт оборудования Hasttings и Spirit Fitness.","preloadDisplayFont":true})
+@@include('pages/buyers/buyer-page/buyer-page.html',{"title":"Гарантия","active":"warranty","supportTitle":"Есть вопрос по&nbsp;гарантии?","supportCopy":"Подготовьте модель, серийный номер и&nbsp;описание проблемы.","supportPhone":"+7&nbsp;(499)&nbsp;302-15-90","supportLabel":"Обратиться в&nbsp;сервис","supportHref":"#hs-warranty-request"})
+
+<div class="hs-buyer-page__section">
+  @@include('pages/buyers/buyer-page/buyer-hero.html',{"title":"Гарантия и&nbsp;сервис","lead":"На&nbsp;оборудование действует официальная гарантия. Срок зависит от&nbsp;модели и&nbsp;может составлять до&nbsp;2 лет. Точный срок указан в&nbsp;карточке товара и&nbsp;гарантийных документах."})
+  @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Регистрировали тренажёр после покупки?","copy":"Это&nbsp;может влиять на&nbsp;условия сервисного обслуживания. При&nbsp;обращении сообщите данные регистрации, если они&nbsp;у&nbsp;вас есть. Если не&nbsp;помните, проверим вместе.","headingLevel":2})
+</div>
+
+<section class="hs-buyer-page__section" id="hs-warranty-problem" aria-labelledby="hs-warranty-problem-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-warranty-problem-title">Если тренажёр работает неправильно</h2>
+    <p>Остановите тренировку и&nbsp;свяжитесь с&nbsp;сервисом. Напишите, что&nbsp;происходит: появился необычный звук, ошибка на&nbsp;экране, полотно останавливается или&nbsp;возникла другая проблема.</p>
+  </div>
+  <p class="hs-buyer-page__card hs-buyer-page__notice">До&nbsp;консультации не&nbsp;разбирайте тренажёр и&nbsp;не&nbsp;пытайтесь ремонтировать его&nbsp;самостоятельно.</p>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Расскажите о&nbsp;проблеме","copy":"Оставьте заявку, позвоните или&nbsp;напишите в&nbsp;мессенджер.","icon":"buyers/step-1.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Получите консультацию","copy":"Специалист уточнит детали и&nbsp;проверит, можно ли&nbsp;решить вопрос дистанционно.","icon":"buyers/step-2.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Если нужен ремонт","copy":"Согласуем выезд инженера или&nbsp;передачу тренажёра либо нужной детали в&nbsp;сервис.","icon":"buyers/step-3.svg"})
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-warranty-details" aria-labelledby="hs-warranty-details-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-warranty-details-title">Что&nbsp;подготовить для&nbsp;обращения</h2>
+    <p>По&nbsp;возможности укажите:</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--four">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Модель и&nbsp;серийный номер","copy":"Их&nbsp;можно посмотреть на&nbsp;маркировке тренажёра."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Данные о&nbsp;покупке","copy":"Номер заказа или&nbsp;дату покупки, если они&nbsp;есть."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Что произошло","copy":"Коротко опишите проблему."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Фото или&nbsp;видео","copy":"Приложите, если по&nbsp;ним проще показать неисправность."})
+  </div>
+  <p class="hs-buyer-page__note">Если каких‑то данных нет, все равно отправьте заявку — специалист подскажет, что&nbsp;понадобится дальше.</p>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-warranty-service" aria-labelledby="hs-warranty-service-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-warranty-service-title">Как&nbsp;можем помочь</h2>
+    <p>Сервис не&nbsp;всегда начинается с&nbsp;перевозки тренажёра. Сначала стараемся понять проблему и&nbsp;выбрать самый простой вариант.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Консультация","copy":"По&nbsp;телефону, фото или&nbsp;видео поможем понять, в&nbsp;чем проблема. Проверим настройки и&nbsp;подскажем, что&nbsp;можно сделать самостоятельно по&nbsp;инструкции специалиста.","eyebrow":"Дистанционно"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Выезд инженера","copy":"Если вопрос требует осмотра на&nbsp;месте, возможность выезда согласуется с&nbsp;сервисом.","eyebrow":"На&nbsp;месте"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Диагностика и&nbsp;ремонт","copy":"Если дистанционно решить вопрос не&nbsp;получается, согласуем передачу оборудования или&nbsp;отдельной детали в&nbsp;сервис.","eyebrow":"Сервисный центр"})
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-warranty-conditions" aria-labelledby="hs-warranty-conditions-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-warranty-conditions-title">Когда действует гарантия</h2>
+    <p>Гарантия распространяется на&nbsp;неисправности, которые возникли при&nbsp;нормальном использовании оборудования. При&nbsp;проверке сервис учитывает, как&nbsp;тренажёр был собран, установлен и&nbsp;использовался.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Использование","copy":"Соблюдайте ограничения по&nbsp;весу и&nbsp;нагрузке, указанные для&nbsp;модели."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Сборка","copy":"Собирайте тренажёр по&nbsp;инструкции производителя."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Подключение","copy":"Соблюдайте требования к&nbsp;электропитанию и&nbsp;месту установки."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Уход","copy":"Проводите обслуживание с&nbsp;периодичностью, указанной в&nbsp;инструкции."})
+  </div>
+  @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Решение по&nbsp;гарантии принимается после проверки","copy":"Если поломка связана с&nbsp;неправильной сборкой, использованием или&nbsp;внешним повреждением, случай может быть признан негарантийным."})
+</section>
+
+<section class="hs-buyer-page__section" id="hs-warranty-center" aria-labelledby="hs-warranty-center-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-warranty-center-title">Сервис Hasttings</h2>
+  </div>
+  <div class="hs-buyer-page__card hs-buyer-page__panel">
+    <div>
+      <h3>Специализируемся на&nbsp;Hasttings и&nbsp;Spirit Fitness</h3>
+      <p>Сервисный центр работает с&nbsp;оборудованием этих брендов с&nbsp;2010 года. Мастера проводят диагностику и&nbsp;ремонт, помогают с&nbsp;обслуживанием и&nbsp;заменой деталей.</p>
+    </div>
+    <ul class="hs-buyer-page__checklist">
+      <li>оригинальные запчасти;</li>
+      <li>послегарантийный ремонт;</li>
+      <li>регулярное обслуживание;</li>
+      <li>гарантия на&nbsp;выполненный ремонт по&nbsp;условиям сервисного центра.</li>
+    </ul>
+  </div>
+  @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Оборудование Spirit и&nbsp;X-Terra","copy":"Hasttings — официальный дистрибьютор Spirit и&nbsp;X-Terra в&nbsp;России. Поэтому по&nbsp;оборудованию этих брендов можно обратиться к&nbsp;нам и&nbsp;после покупки — поможем с&nbsp;диагностикой, ремонтом и&nbsp;запчастями."})
+</section>
+
+<section class="hs-buyer-page__section" id="hs-warranty-after" aria-labelledby="hs-warranty-after-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-warranty-after-title">После окончания гарантии</h2>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Ремонт и&nbsp;обслуживание","copy":"Можно обратиться в&nbsp;сервис и&nbsp;после окончания гарантии. Стоимость работ сообщат после диагностики."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Запчасти","copy":"Поможем подобрать оригинальную деталь по&nbsp;модели и&nbsp;серийному номеру. Часть запчастей есть в&nbsp;наличии, остальные можно заказать."})
+  </div>
+</section>
+
+@@include('pages/buyers/buyer-page/buyer-faq.html',{"page":"warranty"})
+
+@@include('pages/buyers/buyer-page/buyer-page-end.html',{})
+
+@@include('pages/buyers/buyer-page/buyer-request.html',{"type":"warranty","copy":"Расскажите,","accent":"что&nbsp;произошло","intro":"Укажите модель и&nbsp;коротко опишите проблему. Фото или&nbsp;видео помогут быстрее разобраться.","placeholder":"Опишите проблему: модель тренажёра, серийный номер, когда появилась неисправность и&nbsp;что&nbsp;происходит","submit":"Отправить вопрос","attachment":true})
+
+@@include('pages/buyers/buyer-page/buyer-footer.html',{})

@@ -1,0 +1,80 @@
+<!-- Figma bANLTiRBVGmprSswDij02N: 2:11047 (390), 2:9709 (1440). -->
+@@include('layout/head.html',{"title":"Оплата — Hasttings","description":"Способы оплаты Hasttings для частных покупателей, организаций и участников закупок.","preloadDisplayFont":true})
+@@include('pages/buyers/buyer-page/buyer-page.html',{"title":"Оплата","active":"payment","supportTitle":"Нужна помощь?","supportCopy":"Уточним условия по&nbsp;заказу.","supportPhone":"+7&nbsp;(499)&nbsp;302-15-90","supportLabel":"Задать вопрос","supportHref":"#hs-payment-request"})
+
+<div class="hs-buyer-page__section">
+  @@include('pages/buyers/buyer-page/buyer-hero.html',{"title":"Оплата","lead":"Как&nbsp;оплатить заказ для&nbsp;себя, запросить счёт на&nbsp;организацию или&nbsp;оформить закупку для&nbsp;компании. Оформление — без&nbsp;обязательной регистрации."})
+  <nav class="hs-buyer-page__jumps" aria-label="На этой странице">
+    <ul>
+      <li><a class="hs-plain" href="#hs-payment-methods">Для&nbsp;себя</a></li>
+      <li><a class="hs-plain" href="#hs-payment-split">Сплит</a></li>
+      <li><a class="hs-plain" href="#hs-payment-company">Для&nbsp;организации</a></li>
+      <li><a class="hs-plain" href="#hs-payment-documents">Документы</a></li>
+    </ul>
+  </nav>
+</div>
+
+<section class="hs-buyer-page__section" id="hs-payment-methods" aria-labelledby="hs-payment-methods-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-payment-methods-title">Как&nbsp;можно оплатить заказ</h2>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Банковской картой","copy":"Оплатите заказ картой доступным способом при&nbsp;оформлении."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Через ЮKassa","copy":"После подтверждения заказа менеджер подскажет, как&nbsp;перейти к&nbsp;оплате."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"При&nbsp;получении","copy":"Для&nbsp;части заказов доступна оплата наличными курьеру. Возможность зависит от&nbsp;доставки и&nbsp;состава заказа."})
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-payment-split" aria-labelledby="hs-payment-split-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-payment-split-title">Покупка в&nbsp;Сплит</h2>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Разделите стоимость на&nbsp;несколько платежей","copy":"Если Сплит доступен для&nbsp;выбранного заказа, при&nbsp;оформлении будут показаны график платежей и&nbsp;полная сумма."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Все условия видны до&nbsp;оплаты","copy":"Проверьте количество платежей и&nbsp;итоговую стоимость перед подтверждением заказа."})
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-payment-company" aria-labelledby="hs-payment-company-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-payment-company-title">Для&nbsp;организаций</h2>
+    <p>Можно купить отдельный тренажёр или&nbsp;комплект оборудования по&nbsp;счёту. Оставьте заявку — подготовим документы под&nbsp;заказ.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Счёт на&nbsp;оплату","copy":"Укажите оборудование и&nbsp;количество. Реквизиты можно приложить к&nbsp;заявке или&nbsp;передать менеджеру позже."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Коммерческое предложение","copy":"Подготовим предложение на&nbsp;отдельные позиции или&nbsp;комплексное оснащение с&nbsp;учётом состава поставки."})
+  </div>
+  <div class="hs-buyer-page__card hs-buyer-page__panel">
+    <div>
+      <h3>Работаем с&nbsp;государственными и&nbsp;коммерческими закупками</h3>
+      <p>Если закупка проходит через тендер или&nbsp;внутреннюю процедуру, передайте менеджеру требования. Подготовим предложение, счёт, договор, спецификацию и&nbsp;закрывающие документы, согласуем условия поставки.</p>
+    </div>
+    <ul class="hs-buyer-page__checklist">
+      <li>Государственные закупки</li>
+      <li>Коммерческие тендеры</li>
+      <li>Закупки по&nbsp;внутренним регламентам</li>
+      <li>Комплектация объектов</li>
+    </ul>
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-payment-documents" aria-labelledby="hs-payment-documents-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-payment-documents-title">Документы</h2>
+    <p>Можно купить отдельный тренажёр или&nbsp;комплект оборудования по&nbsp;счёту. Оставьте заявку — подготовим документы под&nbsp;заказ.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Для&nbsp;обычной покупки","copy":"Сохраните номер заказа, подтверждение оплаты и&nbsp;документы, которые передаются вместе с&nbsp;оборудованием."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Для&nbsp;организации","copy":"Если нужны договор, спецификация, закрывающие документы или&nbsp;форма вашей компании, укажите это&nbsp;в&nbsp;заявке."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Для&nbsp;тендера","copy":"Передайте требования к&nbsp;коммерческому предложению, поставке и&nbsp;документам по&nbsp;вашей процедуре."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Если нужен повторный документ","copy":"Сообщите номер заказа или&nbsp;счета и&nbsp;название организации — менеджер подскажет, как&nbsp;восстановить нужный документ."})
+  </div>
+</section>
+
+@@include('pages/buyers/buyer-page/buyer-faq.html',{"page":"payment"})
+
+@@include('pages/buyers/buyer-page/buyer-page-end.html',{})
+
+@@include('pages/buyers/buyer-page/buyer-request.html',{"type":"payment","title":"Уточнить оплату","intro":"Напишите, что&nbsp;хотите купить и&nbsp;как&nbsp;планируете оформить заказ. Для&nbsp;организации можно сразу указать, нужен ли&nbsp;счёт, коммерческое предложение или&nbsp;документы для&nbsp;закупки.","accent":"оплату","copy":"Уточнить","placeholder":"","submit":"Отправить вопрос","attachment":false})
+
+@@include('pages/buyers/buyer-page/buyer-footer.html',{})

@@ -1,0 +1,9 @@
+@@include('layout/header.html',{"inner":true,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-buyer-page" aria-labelledby="hs-buyer-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Покупателям',href:'/#hs-footer-service-title'},{label:'@@title',href:''}]"})
+  <div class="hs-wrap hs-buyer-page__layout">
+    <div class="hs-buyer-page__sidebar">
+      @@include('pages/buyers/buyer-page/buyer-nav.html',{"active":"@@active"})
+      @@include('pages/buyers/buyer-page/buyer-support.html',{"title":"@@supportTitle","copy":"@@supportCopy","phone":"@@supportPhone","phoneHref":"+74993021590","label":"@@supportLabel","href":"@@supportHref"})
+    </div>
+    <article class="hs-buyer-page__content" aria-labelledby="hs-buyer-title">

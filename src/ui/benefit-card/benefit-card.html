@@ -1,7 +1,15 @@
-@@if (typeof standalone !== 'undefined' && standalone) {<div class="hs-benefit-card">}
-@@if (typeof standalone === 'undefined' || !standalone) {<li class="hs-benefit-card">}
-  <h3>@@title</h3>
+@@if (typeof standalone !== 'undefined' && standalone) {<div class="hs-benefit-card@@if (context.modifier) { @@modifier}">}
+@@if (typeof standalone === 'undefined' || !standalone) {<li class="hs-benefit-card@@if (context.modifier) { @@modifier}">}
+  @@if (context.icon) {<img class="hs-benefit-card__icon" src="@@root/img/@@icon" width="28" height="28" loading="lazy" alt="" />}
+  @@if (context.eyebrow) {<p class="hs-benefit-card__eyebrow">@@eyebrow</p>}
+  @@if (context.headingLevel === 2) {<h2>}
+  @@if (context.headingLevel !== 2) {<h3>}
+    @@if (context.headingHref) {<a class="hs-plain" href="@@headingHref">@@title</a>}
+    @@if (!context.headingHref) {@@title}
+  @@if (context.headingLevel === 2) {</h2>}
+  @@if (context.headingLevel !== 2) {</h3>}
   <p>@@copy</p>
+  @@if (context.detail) {<p class="hs-benefit-card__detail">@@detail</p>}
   @@if (typeof action !== 'undefined') {<a class="hs-plain hs-benefit-card__action" href="@@href">@@action</a>}
 @@if (typeof standalone !== 'undefined' && standalone) {</div>}
 @@if (typeof standalone === 'undefined' || !standalone) {</li>}

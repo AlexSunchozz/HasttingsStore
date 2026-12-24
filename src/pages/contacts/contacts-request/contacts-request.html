@@ -64,17 +64,7 @@
           <input class="form-control" id="hs-@@fieldId-email" type="email" name="email" autocomplete="email" placeholder="Почта" />
         </div>
       }
-      <div class="hs-contacts-request__upload">
-        <input class="visually-hidden" id="hs-@@fieldId-attachment" type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.txt" aria-describedby="hs-@@fieldId-attachment-hint hs-@@fieldId-attachment-status" />
-        <label for="hs-@@fieldId-attachment" class="hs-contacts-request__upload-label">
-          <img src="@@root/img/contacts/attachment.svg" width="24" height="24" alt="" />
-          <span>
-            <span>@@uploadLabel</span>
-            <span id="hs-@@fieldId-attachment-hint">PDF, DOC, DOCX, XLS, XLSX, TXT · до&nbsp;10&nbsp;МБ</span>
-          </span>
-        </label>
-        <p id="hs-@@fieldId-attachment-status" class="hs-contacts-request__upload-status" role="status"></p>
-      </div>
+      @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel"})
     </div>
     @@include('layout/form-consents.html',{"id":"@@fieldId","checkClass":"hs-contacts-request__consent","groupClass":"","singleConsent":"@@singleConsent"})
     @@if (variant === 'question') {<div class="hs-contacts-request__actions">}

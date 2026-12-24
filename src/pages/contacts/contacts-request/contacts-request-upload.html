@@ -1,0 +1,11 @@
+<div class="hs-contacts-request__upload">
+  <input class="visually-hidden" id="hs-@@id-attachment" type="file" name="attachment" accept="@@if (context.media) {.png,.jpeg,.jpg,.mp4,.webm,}.pdf,.doc,.docx,.xls,.xlsx,.txt" aria-describedby="hs-@@id-attachment-hint hs-@@id-attachment-status" />
+  <label for="hs-@@id-attachment" class="hs-contacts-request__upload-label">
+    <img src="@@root/img/contacts/attachment.svg" width="24" height="24" alt="" />
+    <span>
+      <span>@@label</span>
+      <span id="hs-@@id-attachment-hint">@@if (context.media) {PNG, JPEG, JPG, MP4, WebM, }PDF, DOC, DOCX, XLS, XLSX, TXT · до&nbsp;10&nbsp;МБ</span>
+    </span>
+  </label>
+  <p id="hs-@@id-attachment-status" class="hs-contacts-request__upload-status" role="status"></p>
+</div>

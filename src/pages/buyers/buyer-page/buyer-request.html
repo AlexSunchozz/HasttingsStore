@@ -1,0 +1,31 @@
+<section class="hs-wrap hs-contacts-request hs-buyer-page__request hs-buyer-page__request--@@type@@if (context.type === 'return') { hs-contacts-request--selection}" id="hs-@@type-request" aria-labelledby="hs-@@type-request-title">
+  <div class="hs-contacts-request__intro">
+    @@include('pages/contacts/contacts-request/contacts-request-photo.html')
+    <div class="hs-contacts-request__intro-copy">
+      @@if (context.eyebrow) {<p class="hs-contacts-request__eyebrow">@@eyebrow</p>}
+      <h2 id="hs-@@type-request-title">@@copy <span class="hs-accent">@@accent</span></h2>
+      <p>@@intro</p>
+      <a class="hs-plain" href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a>
+    </div>
+    @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+  </div>
+  <form class="hs-contacts-request__form" data-hs-form="buyer-@@type" method="post" aria-labelledby="hs-@@type-request-title"@@if (context.attachment) { data-hs-attachment-form enctype="multipart/form-data"}>
+    <div class="hs-contacts-request__fields">
+      @@if (context.type === 'return') {
+        @@include('pages/buyers/buyer-page/buyer-return-fields.html')
+      }
+      @@if (context.type !== 'return') {
+        <div class="hs-contacts-request__pair">
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"@@type-name","type":"text","name":"name","label":"Имя","placeholder":"Имя","autocomplete":"name","required":true})
+          @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"@@type-phone","type":"tel","name":"phone","label":"Телефон","placeholder":"+7 (___) ___-__-__","autocomplete":"tel","required":true})
+        </div>
+        @@include('pages/buyers/buyer-page/buyer-field.html',{"id":"@@type-comment","type":"textarea","name":"comment","label":"Сообщение","placeholder":"@@placeholder"})
+        @@if (context.attachment) {
+          @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@type","label":"Приложите фото, видео или&nbsp;документы","media":true})
+        }
+      }
+    </div>
+    @@include('layout/form-consents.html',{"id":"@@type","checkClass":"hs-contacts-request__consent","groupClass":"","singleConsent":"yes"})
+    <button class="hs-button" type="submit">@@submit</button>
+  </form>
+</section>

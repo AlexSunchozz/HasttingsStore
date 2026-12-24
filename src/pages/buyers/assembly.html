@@ -1,0 +1,78 @@
+<!-- Figma bANLTiRBVGmprSswDij02N: 2:11743 (390), 2:10436 (1440). -->
+@@include('layout/head.html',{"title":"Сборка — Hasttings","description":"Сборка тренажёров Hasttings в Москве и области, установка и инструкции производителя.","preloadDisplayFont":true})
+@@include('pages/buyers/buyer-page/buyer-page.html',{"title":"Сборка","active":"assembly","supportTitle":"Нужна сборка?","supportCopy":"Рассчитаем стоимость и&nbsp;согласуем дату по&nbsp;Москве.","supportPhone":"+7&nbsp;(499)&nbsp;302-15-90","supportLabel":"Заказать сборку","supportHref":"#hs-assembly-request"})
+
+@@include('pages/buyers/buyer-page/buyer-hero.html',{"title":"Сборка оборудования","lead":"В&nbsp;Москве и&nbsp;МО можно заказать сборку тренажёра специалистом. Если хотите собрать оборудование самостоятельно, используйте инструкцию именно к&nbsp;своей модели — она&nbsp;идёт в&nbsp;комплекте или&nbsp;доступна на&nbsp;сайте."})
+
+<section class="hs-buyer-page__section" id="hs-assembly-order" aria-labelledby="hs-assembly-order-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-assembly-order-title">Заказать сборку в&nbsp;Москве и&nbsp;МО</h2>
+    <p>Сообщите менеджеру модель тренажёра и&nbsp;адрес. Он&nbsp;рассчитает стоимость и&nbsp;согласует удобную дату. Сборку можно заказать вместе с&nbsp;доставкой или&nbsp;отдельно, если оборудование уже у&nbsp;вас.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Проверим комплект","copy":"Сверим детали и&nbsp;крепёж перед началом сборки."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Соберём тренажёр","copy":"Установим детали и&nbsp;элементы по&nbsp;инструкции производителя."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Настроим перед запуском","copy":"Проверим крепления, основные регулировки и&nbsp;подключение."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Покажем, как&nbsp;пользоваться","copy":"Объясним базовые настройки и&nbsp;что&nbsp;важно учесть при&nbsp;уходе."})
+  </div>
+  <div class="hs-buyer-page__card hs-buyer-page__callout">
+    <div>
+      <h3>Нужна сборка?</h3>
+      <p>Оставьте модель и&nbsp;адрес — менеджер рассчитает стоимость и&nbsp;согласует дату выезда.</p>
+    </div>
+    <a class="hs-button" href="#hs-assembly-request">Заказать сборку в&nbsp;Москве и&nbsp;МО</a>
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-assembly-yourself" aria-labelledby="hs-assembly-yourself-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-assembly-yourself-title">Если собираете самостоятельно</h2>
+    <p>Сборка зависит от&nbsp;конструкции конкретной модели. Даже похожие тренажёры могут собираться по‑разному, поэтому лучше идти строго по&nbsp;инструкции.</p>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Подготовьте место","copy":"Выберите ровную поверхность и&nbsp;освободите достаточно места для&nbsp;коробок и&nbsp;деталей.","icon":"buyers/step-1.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Проверьте комплект","copy":"Разложите детали и&nbsp;крепёж, сверяясь со&nbsp;схемой в&nbsp;инструкции. Осмотрите их&nbsp;на&nbsp;повреждения.","icon":"buyers/step-2.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Собирайте по&nbsp;шагам","copy":"Следуйте последовательности из&nbsp;инструкции и&nbsp;после сборки ещё раз проверьте крепления.","icon":"buyers/step-3.svg"})
+  </div>
+  <p class="hs-buyer-page__note">Если какой‑то детали нет, она&nbsp;повреждена или&nbsp;элементы не&nbsp;сходятся, остановите сборку и&nbsp;свяжитесь с&nbsp;менеджером или&nbsp;сервисом. Не&nbsp;пытайтесь менять крепления или&nbsp;дорабатывать детали самостоятельно.</p>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-assembly-included" aria-labelledby="hs-assembly-included-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-assembly-included-title">Что&nbsp;уже есть в&nbsp;комплекте</h2>
+  </div>
+  <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
+    <div class="hs-buyer-page__card">
+    <h3>В&nbsp;коробке</h3>
+    <ul class="hs-buyer-page__inventory">
+      <li>детали тренажёра;</li>
+      <li>крепёж;</li>
+      <li>инструкция по&nbsp;сборке;</li>
+      <li>необходимый инструмент, предусмотренный комплектацией.</li>
+    </ul>
+  </div>
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Перед началом","copy":"Сначала разложите все детали и&nbsp;убедитесь, что&nbsp;комплект полный. Если заметили повреждение или&nbsp;чего‑то не&nbsp;хватает, лучше сразу обратиться в&nbsp;сервис."})
+  </div>
+</section>
+
+<section class="hs-buyer-page__section" id="hs-assembly-instructions" aria-labelledby="hs-assembly-instructions-title">
+  <div class="hs-buyer-page__heading">
+    <h2 class="hs-buyer-page__section-title" id="hs-assembly-instructions-title">Где найти инструкцию</h2>
+    <p>В&nbsp;карточке товара откройте раздел «Инструкция». Если файла нет, сообщите менеджеру модель оборудования — он&nbsp;пришлёт нужную инструкцию.</p>
+  </div>
+  <div class="hs-buyer-page__card hs-buyer-page__callout">
+    <div>
+      <h3>Инструкции производителя</h3>
+      <p>Собирайте тренажёр только по&nbsp;инструкции к&nbsp;своей модели.</p>
+    </div>
+    <a class="hs-button" data-hs-link>Открыть инструкции</a>
+  </div>
+</section>
+
+@@include('pages/buyers/buyer-page/buyer-faq.html',{"page":"assembly"})
+
+@@include('pages/buyers/buyer-page/buyer-page-end.html',{})
+
+@@include('pages/buyers/buyer-page/buyer-request.html',{"type":"assembly","copy":"Сборка оборудования","accent":"и&nbsp;вопросы по&nbsp;установке","intro":"Укажите модель тренажёра и&nbsp;выберите, что&nbsp;нужно: заказать сборку в&nbsp;Москве или&nbsp;МО либо получить консультацию по&nbsp;установке и&nbsp;инструкции.","placeholder":"","submit":"Отправить заявку","attachment":true})
+
+@@include('pages/buyers/buyer-page/buyer-footer.html',{})
