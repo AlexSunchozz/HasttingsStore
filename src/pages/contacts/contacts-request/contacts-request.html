@@ -60,8 +60,8 @@
       </div>
       @@if (variant === 'question') {
         <div class="hs-contacts-request__field">
-          <label for="hs-@@fieldId-email">Почта</label>
-          <input class="form-control" id="hs-@@fieldId-email" type="email" name="email" autocomplete="email" placeholder="Почта" />
+          <label for="hs-@@fieldId-email">Почта *</label>
+          <input class="form-control" id="hs-@@fieldId-email" type="email" name="email" autocomplete="email" placeholder="Почта" required />
         </div>
       }
       @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel"})

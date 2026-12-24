@@ -22,7 +22,7 @@
   </div>
   <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Заказ от&nbsp;30&nbsp;000&nbsp;₽","copy":"Доставка спортивного оборудования.","eyebrow":"Москва, в&nbsp;пределах МКАД","detail":"Бесплатно"})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Заказ от&nbsp;30&nbsp;000&nbsp;₽","copy":"Доставка спортивного оборудования.","eyebrow":"Москва, в&nbsp;пределах МКАД","detail":"1&nbsp;000&nbsp;₽"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Заказ до&nbsp;30&nbsp;000&nbsp;₽","copy":"Доставка спортивного оборудования.","eyebrow":"Москва, в&nbsp;пределах МКАД","detail":"1&nbsp;000&nbsp;₽"})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Доставка по&nbsp;области","copy":"Базовая доставка + расстояние от&nbsp;МКАД.","eyebrow":"За&nbsp;МКАД","detail":"1&nbsp;000&nbsp;₽ + 50&nbsp;₽/км"})
   </div>
   <p class="hs-buyer-page__note">При&nbsp;заказе спортивного оборудования от&nbsp;100&nbsp;000&nbsp;₽ доставка по&nbsp;Московской области может быть бесплатной. Условия зависят от&nbsp;адреса и&nbsp;состава заказа. Акционные и&nbsp;уценённые товары могут доставляться по&nbsp;отдельному тарифу.</p>
@@ -65,11 +65,12 @@
       </tbody>
     </table>
   </div>
+  <!-- Figma 2:10056: переносы заголовков карточек подъёма на десктопе. -->
   <div class="hs-buyer-page__cards hs-buyer-page__cards--four">
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Этаж и&nbsp;лифт","copy":"Напишите этаж и&nbsp;сообщите, есть ли&nbsp;лифт."})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Размеры лифта","copy":"Если тренажёр крупный, сравните размеры упаковки с&nbsp;дверями и&nbsp;кабиной."})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Проезд к&nbsp;дому","copy":"Укажите шлагбаум, пропуск или&nbsp;другие ограничения для&nbsp;машины."})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Длинный перенос","copy":"Если от&nbsp;машины до&nbsp;входа далеко, предупредите об&nbsp;этом заранее."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Этаж <br class='d-none d-lg-inline' />и&nbsp;лифт","copy":"Напишите этаж и&nbsp;сообщите, есть ли&nbsp;лифт."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Размеры <br class='d-none d-lg-inline' />лифта","copy":"Если тренажёр крупный, сравните размеры упаковки с&nbsp;дверями и&nbsp;кабиной."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Проезд <br class='d-none d-lg-inline' />к&nbsp;дому","copy":"Укажите шлагбаум, пропуск или&nbsp;другие ограничения для&nbsp;машины."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Длинный <br class='d-none d-lg-inline' />перенос","copy":"Если от&nbsp;машины до&nbsp;входа далеко, предупредите об&nbsp;этом заранее."})
   </div>
 </section>
 
@@ -85,7 +86,7 @@
       <p><strong>Самовывоз — бесплатно</strong></p>
       <div class="hs-buyer-page__actions">
         <a class="hs-button" href="https://yandex.ru/maps/org/hasttings/30441471588/?indoorLevel=2&amp;ll=37.606631%2C55.614562&amp;z=16.99" target="_blank" rel="noopener">Построить маршрут</a>
-        <a class="hs-button hs-button--secondary" href="tel:+74993021590">Позвонить</a>
+        <a class="hs-button hs-button--secondary hs-buyer-page__pickup-call" href="tel:+74993021590">Позвонить</a>
       </div>
     </div>
     <img src="@@root/img/buyers/showroom-map.png" width="2008" height="1222" alt="Расположение шоурума Hasttings у метро Пражская" loading="lazy" />
@@ -110,6 +111,6 @@
 
 @@include('pages/buyers/buyer-page/buyer-page-end.html',{})
 
-@@include('pages/buyers/buyer-page/buyer-request.html',{"type":"delivery","copy":"Рассчитаем доставку","accent":"и&nbsp;подъем на&nbsp;этаж","intro":"Укажите, что&nbsp;хотите заказать и&nbsp;куда доставить. Сравним варианты по&nbsp;цене и&nbsp;срокам и&nbsp;сразу учтём подъем, если он&nbsp;нужен.","placeholder":"Адрес доставки, способ получения, этаж, лифт и&nbsp;другие важные детали.","submit":"Рассчитать доставку","attachment":false})
+@@include('pages/buyers/buyer-page/buyer-request.html',{"type":"delivery","copy":"Рассчитаем доставку","accent":"и&nbsp;подъем на&nbsp;этаж","intro":"Укажите, что&nbsp;хотите заказать и&nbsp;куда доставить. Сравним варианты по&nbsp;цене и&nbsp;срокам и&nbsp;сразу учтём подъем, если&nbsp;он&nbsp;нужен.","placeholder":"Адрес доставки, способ получения, этаж, лифт и&nbsp;другие важные детали.","submit":"Рассчитать доставку","attachment":false})
 
 @@include('pages/buyers/buyer-page/buyer-footer.html',{})

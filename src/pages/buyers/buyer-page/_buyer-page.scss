@@ -185,21 +185,32 @@
   }
 
   &__checklist {
+    // Figma 2:9783, 2:11100.
+    --hs-buyer-check-size: 24px;
+
     @include list-unstyled();
     display: grid;
     gap: 16px;
     margin: 0;
+    color: $secondary-text;
+    font-family: $font-family-sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.02em;
 
+    // Center the icon on the first line even when the text wraps.
     li {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
+      position: relative;
+      padding-block: calc((var(--hs-buyer-check-size) - 1lh) / 2);
+      padding-inline-start: calc(var(--hs-buyer-check-size) + 4px);
 
       &::before {
-        flex: 0 0 16px;
-        align-self: start;
-        margin-block-start: 2px;
-        height: 16px;
+        position: absolute;
+        inset-block-start: 0;
+        inset-inline-start: 0;
+        width: var(--hs-buyer-check-size);
+        height: var(--hs-buyer-check-size);
         background: url('../img/about/check.svg') center / contain no-repeat;
         content: '';
       }
@@ -337,6 +348,11 @@
     gap: 12px;
   }
 
+  // Figma 2:10073: grey secondary button in the pickup section.
+  &__pickup-call.hs-button--secondary {
+    background: $surface;
+  }
+
   &__faq .hs-article-faq__question {
     background: $surface;
   }
@@ -465,8 +481,14 @@
     min-height: 116px;
   }
 
-  &__request--return .hs-contacts-request__form {
-    --hs-buyer-form-angle: 106.35090724275744deg;
+  &__request--return {
+    .hs-contacts-request__intro::before {
+      background-position: right bottom;
+    }
+
+    .hs-contacts-request__form {
+      --hs-buyer-form-angle: 106.35090724275744deg;
+    }
   }
 
   :is(.form-control, .form-select, .form-check-input) {
@@ -570,7 +592,6 @@
 
     &__panel,
     &__callout {
-      align-items: center;
       gap: 40px;
 
       > div {
@@ -583,6 +604,7 @@
     }
 
     &__callout {
+      align-items: center;
       grid-template-columns: minmax(0, 1fr) auto;
     }
 
@@ -703,6 +725,10 @@
   }
 
   @include media-breakpoint-up(lg) {
+    &__checklist {
+      font-size: 16px;
+    }
+
     &__layout {
       grid-template-columns: 325px minmax(0, 1fr);
       grid-template-areas: 'sidebar content';

@@ -5,7 +5,7 @@
 <div class="hs-buyer-page__section">
   @@include('pages/buyers/buyer-page/buyer-hero.html',{"title":"Возврат и&nbsp;обмен","lead":"Если товар не&nbsp;подошёл, обнаружилась неисправность или&nbsp;заказ повредили при&nbsp;доставке — выберите свою ситуацию. Ниже коротко объяснили, что&nbsp;делать и&nbsp;какие данные понадобятся."})
   <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Товар не&nbsp;подошёл","copy":"Возврат или&nbsp;обмен товара без&nbsp;недостатков после получения.","icon":"buyers/step-1.svg","headingLevel":2,"headingHref":"#hs-return-fit"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Товар не&nbsp;подошёл","copy":"Возврат или&nbsp;обмен товара без&nbsp;недостатков после&nbsp;получения.","icon":"buyers/step-1.svg","headingLevel":2,"headingHref":"#hs-return-fit"})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Есть неисправность","copy":"Ошибка, поломка или&nbsp;другой недостаток оборудования.","icon":"buyers/step-2.svg","headingLevel":2,"headingHref":"#hs-return-defect"})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Повреждение при&nbsp;доставке","copy":"Повреждена упаковка или&nbsp;само оборудование.","icon":"buyers/step-3.svg","headingLevel":2,"headingHref":"#hs-return-damage"})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Хотите отменить заказ","copy":"Товар ещё не&nbsp;получен.","icon":"buyers/step-4.svg","headingLevel":2,"headingHref":"#hs-return-cancel"})
@@ -23,7 +23,7 @@
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Подтвердите покупку","copy":"Подойдёт номер заказа, чек или&nbsp;другое подтверждение покупки у&nbsp;нас."})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Сообщите, был ли&nbsp;тренажёр собран","copy":"Это&nbsp;важно для&nbsp;оценки состояния оборудования перед возвратом."})
   </div>
-  <p class="hs-buyer-page__note">Если тренажёр уже собирался или&nbsp;упаковка вскрывалась, может потребоваться проверка состояния товара перед возвратом.</p>
+  <p class="hs-buyer-page__note">Если тренажёр уже собирался или&nbsp;упаковка вскрывалась, может потребоваться проверка состояния товара перед&nbsp;возвратом.</p>
 </section>
 
 <section class="hs-buyer-page__section" id="hs-return-defect" aria-labelledby="hs-return-defect-title">
@@ -42,15 +42,16 @@
   <div class="hs-buyer-page__heading">
     <h2 class="hs-buyer-page__section-title" id="hs-return-damage-title">Если товар повредили при&nbsp;доставке</h2>
   </div>
+  <!-- Figma 2:10703: переносы заголовков карточек повреждения на десктопе. -->
   <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Осмотрите упаковку","copy":"Проверьте коробки и&nbsp;видимые части оборудования до&nbsp;подписания документов.","icon":"buyers/step-1.svg"})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Сделайте фотографии","copy":"Снимите общий вид, повреждение и&nbsp;этикетку с&nbsp;номером отправления.","icon":"buyers/step-2.svg"})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Сообщите нам","copy":"Укажите номер заказа, дату получения и&nbsp;приложите фотографии.","icon":"buyers/step-3.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Осмотрите <br class='d-none d-lg-inline' />упаковку","copy":"Проверьте коробки и&nbsp;видимые части оборудования до&nbsp;подписания документов.","icon":"buyers/step-1.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Сделайте <br class='d-none d-lg-inline' />фотографии","copy":"Снимите общий вид, повреждение и&nbsp;этикетку с&nbsp;номером отправления.","icon":"buyers/step-2.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Сообщите <br class='d-none d-lg-inline' />нам","copy":"Укажите номер заказа, дату получения и&nbsp;приложите фотографии.","icon":"buyers/step-3.svg"})
   </div>
   <div class="hs-buyer-page__card hs-buyer-page__callout">
     <div>
       <h3>Заметили повреждение при&nbsp;получении?</h3>
-      <p>Сразу позвоните нам: <a href="tel:+74993021590">+7&nbsp;499&nbsp;302-15-90</a>. Подскажем, что&nbsp;зафиксировать в&nbsp;документах и&nbsp;какие фото сделать, пока перевозчик ещё на&nbsp;месте.</p>
+      <p>Сразу позвоните нам: <a href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a>. Подскажем, что&nbsp;зафиксировать в&nbsp;документах и&nbsp;какие фото сделать, пока перевозчик ещё на&nbsp;месте.</p>
     </div>
     <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Заказать звонок</button>
   </div>
@@ -59,7 +60,7 @@
 <section class="hs-buyer-page__section" id="hs-return-cancel" aria-labelledby="hs-return-cancel-title">
   <div class="hs-buyer-page__heading">
     <h2 class="hs-buyer-page__section-title" id="hs-return-cancel-title">Если хотите отменить заказ до&nbsp;получения</h2>
-    <p>Сообщите номер заказа и&nbsp;контакт получателя. Если товар ещё не&nbsp;передан, отменим заказ. Если он&nbsp;уже у&nbsp;перевозчика, остановим доставку и&nbsp;сообщим, что&nbsp;будет дальше.</p>
+    <p>Сообщите номер заказа и&nbsp;контакт получателя. Если товар ещё не&nbsp;передан, отменим заказ. Если он уже&nbsp;у&nbsp;перевозчика, остановим доставку и&nbsp;сообщим, что&nbsp;будет дальше.</p>
   </div>
 </section>
 
@@ -69,7 +70,7 @@
   </div>
   <div class="hs-buyer-page__cards hs-buyer-page__cards--three">
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Опишите ситуацию","copy":"Заполните форму или&nbsp;позвоните. Укажите номер заказа и&nbsp;что&nbsp;хотите сделать.","icon":"buyers/step-1.svg"})
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Согласуйте передачу","copy":"Менеджер подскажет, куда и&nbsp;как&nbsp;передать оборудование.","icon":"buyers/step-2.svg"})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Согласуйте передачу","copy":"Менеджер подскажет, куда&nbsp;и&nbsp;как&nbsp;передать оборудование.","icon":"buyers/step-2.svg"})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Передайте товар","copy":"После проверки сообщим решение и&nbsp;дальнейшие действия.","icon":"buyers/step-3.svg"})
   </div>
   <p class="hs-buyer-page__note">Для&nbsp;возврата денег не&nbsp;нужны ПИН-коды, CVV, пароли от&nbsp;банка или&nbsp;коды из&nbsp;СМС.</p>
@@ -80,7 +81,7 @@
     <h2 class="hs-buyer-page__section-title" id="hs-return-transfer-title">Как&nbsp;передать товар</h2>
   </div>
   <div class="hs-buyer-page__cards hs-buyer-page__cards--two">
-    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Самостоятельно","copy":"Можно привезти товар самостоятельно. Перед поездкой уточните адрес приёма — шоурум и&nbsp;место возврата могут отличаться."})
+    @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Самостоятельно","copy":"Можно привезти товар самостоятельно. Перед&nbsp;поездкой уточните адрес приёма — шоурум и&nbsp;место возврата могут отличаться."})
     @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card","title":"Через перевозчика","copy":"Если нужен забор крупного товара, сначала согласуйте способ передачи и&nbsp;стоимость."})
   </div>
   @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"modifier":"hs-buyer-page__card hs-buyer-page__card--compact","title":"Если товар без&nbsp;недостатков","copy":"Выезд за&nbsp;качественным товаром в&nbsp;пределах МКАД стоит 1&nbsp;500&nbsp;₽, за&nbsp;МКАД — 1&nbsp;500&nbsp;₽ + 30&nbsp;₽/км. Для&nbsp;возврата качественного тренажёра также может отдельно оплачиваться разборка."})
