@@ -10,7 +10,7 @@
     }
     <div class="hs-article-faq__layout">
       <div class="hs-article-faq__list">
-        <!-- Тексты FAQ в Figma bANLTiRBVGmprSswDij02N, узел 17:5857. -->
+        <!-- Тексты FAQ в Figma bANLTiRBVGmprSswDij02N: статья 17:5857, домашний зал 2:8992. -->
         @@if (!context.homeGym && !context.professional) {@@loop('pages/blog/article-faq/question.html','data/article-faq.json')}
         @@if (context.homeGym) {@@loop('pages/blog/article-faq/question.html','data/home-gym/faq.json')}
         @@if (context.professional) {@@loop('pages/blog/article-faq/question.html','data/professional-equipment/faq.json')}
