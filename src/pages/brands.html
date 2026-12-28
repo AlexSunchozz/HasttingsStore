@@ -1,0 +1,16 @@
+<!-- Figma: 31:4379 (1440), 31:4899 (1200), 31:5384 (992), 31:5869 (768), 31:6354 (576), 31:6799 (390). -->
+@@include('layout/head.html',{"title":"Бренды тренажёров Hasttings, Spirit и XTERRA","description":"Бренды тренажёров для дома, фитнес-клубов и реабилитации. История Hasttings, шоурум в Москве, подбор оборудования и проектирование залов.","preloadDisplayFont":true})
+@@include('layout/header.html',{"inner":false,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-brands hs-contacts" aria-labelledby="hs-brands-title">
+  @@include('pages/brands/brands-hero/brands-hero.html')
+  @@include('pages/brands/brands-lineup/brands-lineup.html')
+  @@include('pages/brands/brands-history/brands-history.html')
+  @@include('pages/brands/brands-production/brands-production.html')
+  @@include('pages/brands/brands-awards/brands-awards.html')
+  @@include('pages/brands/brands-video/brands-video.html')
+  @@include('pages/spirit-fitness/spirit-services/spirit-services.html',{"brands":true})
+  @@include('pages/brands/brands-support/brands-support.html')
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"brands","requestId":"brands-request","requestType":"equipment-selection","fieldId":"brands-request","submitLabel":"Подобрать оборудование","commentLabel":"Сообщение","commentPlaceholder":"Что нужно подобрать? Например: беговая дорожка для квартиры или комплект оборудования для зала","uploadLabel":"Приложите фото или&nbsp;видео","singleConsent":""})
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

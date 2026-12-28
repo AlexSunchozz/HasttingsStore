@@ -1,0 +1,12 @@
+<section class="hs-professional__audience" aria-labelledby="hs-professional-audience">
+  <div class="hs-wrap hs-professional__inner">
+    <header class="hs-professional__heading">
+      <h2 class="hs-title" id="hs-professional-audience">Для&nbsp;тех, кто&nbsp;работает <span class="hs-accent">со&nbsp;спортом</span></h2>
+      <p>Не&nbsp;выбирайте тренажёр только по&nbsp;характеристикам. Приезжайте в&nbsp;шоурум Hasttings, протестируйте разные модели и&nbsp;сравните их&nbsp;в&nbsp;работе.</p>
+    </header>
+    <ul class="hs-home-gym__goals hs-professional__audience-list list-unstyled">
+      @@loop('pages/home-gym/home-gym-goal.html','data/professional-equipment/audience.json')
+    </ul>
+  </div>
+  @@include('pages/index/equipment-selection/equipment-selection.html',{"callback":true})
+</section>

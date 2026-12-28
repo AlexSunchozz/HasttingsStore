@@ -1,5 +1,5 @@
 <section class="hs-contacts-request hs-wrap@@if (variant !== 'contacts') { hs-contacts-request--@@variant}" id="hs-@@requestId" tabindex="-1" aria-labelledby="hs-@@requestId-title">
-  <div class="hs-contacts-request__intro">
+  <div class="hs-contacts-request__intro@@if (variant === 'selection' || variant === 'professional') { hs-contacts-request__intro--treadmill}">
     @@include('pages/contacts/contacts-request/contacts-request-photo.html')
     @@if (variant === 'contacts') {
     <div class="hs-contacts-request__intro-copy">
@@ -32,9 +32,43 @@
       </div>
       @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
     }
+    @@if (variant === 'brands') {
+      <div class="hs-contacts-request__intro-copy">
+        <h2 id="hs-@@requestId-title">Подберём оборудование <span class="hs-accent">или&nbsp;спроектируем зал</span></h2>
+        <p>Поможем выбрать отдельные модели или&nbsp;собрать комплект. При&nbsp;необходимости подготовим 3D-проект с&nbsp;расстановкой оборудования под&nbsp;площадь и&nbsp;задачи.</p>
+        <a class="hs-plain" href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a>
+      </div>
+      @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+    }
+    @@if (variant === 'professional') {
+      <div class="hs-contacts-request__intro-copy">
+        <p class="hs-contacts-request__eyebrow">Можно начать с&nbsp;разговора</p>
+        <h2>Обсудим <span class="hs-accent">задачу?</span></h2>
+        <p>Оставьте контакты и&nbsp;пару слов о&nbsp;компании. <span>Менеджер перезвонит и&nbsp;разберёт запрос по&nbsp;ассортименту, проекту зала или&nbsp;поставке.</span></p>
+      </div>
+      @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+      @@include('pages/professional-equipment/professional-expert.html')
+    }
+    @@if (variant === 'home-gym') {
+      <div class="hs-contacts-request__intro-copy">
+        <h2 id="hs-@@requestId-title">@@title</h2>
+        <p>Андрей уточнит задачу, ответит на&nbsp;вопросы и&nbsp;подскажет, какие данные помогут перейти к&nbsp;подбору. Можно приложить план помещения или&nbsp;список оборудования.</p>
+      </div>
+      @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+      <div class="hs-contacts-request__author">
+        <img src="@@root/img/home-gym/expert.png" width="68" height="68" alt="" loading="lazy" />
+        <div><p><strong>Андрей</strong></p><p>Менеджер проектов по&nbsp;оснащению домашних залов</p></div>
+      </div>
+    }
   </div>
   <form class="hs-contacts-request__form" data-hs-form="@@requestType" data-hs-attachment-form method="post" enctype="multipart/form-data" aria-labelledby="hs-@@requestId-title">
     @@if (variant === 'question') {<h2 id="hs-@@requestId-title">@@title</h2>}
+    @@if (variant === 'professional') {
+      <div class="hs-professional__form-heading">
+        <h2 id="hs-@@requestId-title">@@title</h2>
+        <p>Обязательны только имя&nbsp;и&nbsp;телефон.</p>
+      </div>
+    }
     <div class="hs-contacts-request__fields">
       <div class="hs-contacts-request__pair">
         <div class="hs-contacts-request__field">
@@ -48,6 +82,18 @@
         </div>
         }
       </div>
+      @@if (variant === 'professional') {
+        <div class="hs-contacts-request__pair">
+          <div class="hs-contacts-request__field">
+            <label for="hs-@@fieldId-company">Компания</label>
+            <input class="form-control" id="hs-@@fieldId-company" type="text" name="company" autocomplete="organization" placeholder="Название компании" />
+          </div>
+          <div class="hs-contacts-request__field">
+            <label for="hs-@@fieldId-city">Город</label>
+            <input class="form-control" id="hs-@@fieldId-city" type="text" name="city" autocomplete="address-level2" placeholder="Город или регион" />
+          </div>
+        </div>
+      }
       @@if (variant === 'contacts') {
       <div class="hs-contacts-request__field">
         <label for="hs-contacts-topic">Тема обращения</label>
@@ -64,7 +110,12 @@
           <input class="form-control" id="hs-@@fieldId-email" type="email" name="email" autocomplete="email" placeholder="Почта" required />
         </div>
       }
-      @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel"})
+      @@if (variant !== 'brands') {
+        @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel"})
+      }
+      @@if (variant === 'brands') {
+        @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel","media":true})
+      }
     </div>
     @@include('layout/form-consents.html',{"id":"@@fieldId","checkClass":"hs-contacts-request__consent","groupClass":"","singleConsent":"@@singleConsent"})
     @@if (variant === 'question') {<div class="hs-contacts-request__actions">}

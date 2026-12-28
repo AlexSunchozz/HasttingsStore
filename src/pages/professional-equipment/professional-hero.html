@@ -1,0 +1,21 @@
+<!-- Figma 60:10851, 60:15077. The 700 px desktop panel includes the overlaid header. -->
+<section class="hs-professional__hero" aria-labelledby="hs-professional-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Профессиональное оборудование',href:''}]"})
+  <div class="hs-wrap hs-professional__hero-inner">
+    <div class="hs-professional__hero-copy">
+      <h1 id="hs-professional-title">Профессиональное оборудование для&nbsp;фитнес-клубов и&nbsp;спортивных залов</h1>
+      <p>Hasttings, Spirit и&nbsp;XTERRA&nbsp;— подберём оборудование под&nbsp;задачи, площадь и&nbsp;бюджет проекта.</p>
+    </div>
+    <a class="hs-button" href="#hs-professional-request">Расчёт КП в&nbsp;3&nbsp;вариантах цен</a>
+    <picture class="hs-professional__hero-media">
+      <source media="(min-width: 768px)" srcset="@@root/img/professional-equipment/hero-desktop.png" />
+      <img src="@@root/img/professional-equipment/hero-mobile.png" width="358" height="224" fetchpriority="high" alt="Кардиозона с беговыми дорожками в фитнес-клубе" />
+    </picture>
+    <p class="hs-professional__hero-fact"><strong>16&nbsp;лет</strong> <span>на&nbsp;рынке</span></p>
+  </div>
+</section>
+<div class="hs-professional__benefits">
+  <ul class="hs-wrap list-unstyled" aria-label="Преимущества Hasttings">
+    @@loop('pages/professional-equipment/professional-benefit.html','data/professional-equipment/benefits.json')
+  </ul>
+</div>

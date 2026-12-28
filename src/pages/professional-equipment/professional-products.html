@@ -1,0 +1,19 @@
+<!-- Figma: 60:13706 (768), 60:12898 (992), 60:12088 (1200), 60:11045 (1440). -->
+<section class="hs-professional__products" aria-labelledby="hs-professional-products" data-hs-featured-products>
+  <div class="hs-wrap hs-professional__inner">
+    <h2 class="hs-title" id="hs-professional-products">Профессиональное оборудование</h2>
+    <div class="hs-professional__product-list">
+      <div class="hs-home-gym__filters" role="group" aria-label="Бренды оборудования" data-hs-featured-filters>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="all" aria-pressed="true">Все</button>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="spirit" aria-pressed="false">Spirit</button>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="hasttings-digger" aria-pressed="false">Hasttings Digger</button>
+      </div>
+      <div class="swiper hs-professional__product-rail" data-hs-featured-slider data-hs-featured-grid>
+        <div class="swiper-wrapper hs-catalog-products__grid">
+          @@loop('ui/product-card/product-card.html','data/professional-equipment/products.json')
+        </div>
+      </div>
+      <p role="status" data-hs-featured-empty hidden>В&nbsp;этой подборке нет товаров выбранного бренда. <a href="/catalog">Перейти в&nbsp;каталог</a></p>
+    </div>
+  </div>
+</section>

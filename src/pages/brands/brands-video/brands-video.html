@@ -1,0 +1,35 @@
+<section class="hs-brands-video hs-brands__section" aria-labelledby="hs-brands-video-title">
+  <div class="hs-wrap hs-brands-video__inner">
+    <div class="hs-brands-video__copy hs-brands__intro">
+      <p class="hs-brands__eyebrow">Производство и&nbsp;сотрудничество</p>
+      <div class="hs-brands__heading">
+        <h2 class="hs-title" id="hs-brands-video-title">Познакомьтесь <span class="hs-accent">с&nbsp;Hasttings</span></h2>
+        <p>Посмотрите короткое видео о&nbsp;компании и&nbsp;её&nbsp;работе со&nbsp;спортивным оборудованием.</p>
+      </div>
+    </div>
+    <button class="hs-brands-video__media" type="button" data-bs-toggle="modal" data-bs-target="#hs-brands-video" aria-label="Смотреть видео о Hasttings">
+      <picture>
+        <source media="(min-width: 576px)" srcset="@@root/img/brands/video-poster.png" width="2731" height="4096" />
+        <img src="@@root/img/brands/video-poster-mobile.png" width="1792" height="1186" alt="" loading="lazy" />
+      </picture>
+      <span class="hs-brands-video__play" aria-hidden="true"></span>
+    </button>
+    <button class="hs-button hs-brands-video__action" type="button" data-bs-toggle="modal" data-bs-target="#hs-brands-video">
+      <span class="hs-brands-video__play" aria-hidden="true"></span> Смотреть видео
+    </button>
+  </div>
+</section>
+<div class="modal fade hs-brands-video__modal" id="hs-brands-video" tabindex="-1" aria-labelledby="hs-brands-video-modal-title" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="hs-brands-video-modal-title">Познакомьтесь с&nbsp;Hasttings</h2>
+        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <!-- Источник видео подключается при интеграции. -->
+        <video class="w-100" controls playsinline preload="none" aria-label="Видео о Hasttings"></video>
+      </div>
+    </div>
+  </div>
+</div>

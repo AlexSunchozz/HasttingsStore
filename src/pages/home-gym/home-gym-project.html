@@ -1,0 +1,22 @@
+<article class="swiper-slide hs-home-gym__project">
+  <picture@@if (context.detailCrop) { class="hs-professional__project-media--detail"}>
+    @@if (context.professional) {
+      @@if (context.mobilePhoto) {<source media="(max-width: 767.98px)" srcset="@@root/img/professional-equipment/@@mobilePhoto" />}
+      <img src="@@root/img/professional-equipment/@@photo" width="309" height="222" alt="" loading="lazy" />
+    }
+    @@if (!context.professional) {
+    @@if (context.desktopImage) {<source media="(min-width: 768px)" srcset="@@root/img/home-gym/@@desktopImage" />}
+    <img src="@@root/img/home-gym/layout.png" width="309" height="222" alt="" loading="lazy" />
+    }
+  </picture>
+  <div class="hs-home-gym__card-body">
+    <h3>@@title</h3>
+    <dl class="hs-home-gym__project-facts">
+      <div><dt>Площадь</dt><dd>@@area&nbsp;м²</dd></div>
+      <div><dt>Тренажёров</dt><dd>@@count</dd></div>
+      <div><dt>Город</dt><dd>Москва</dd></div>
+      <div><dt>Бюджет</dt><dd>ХХХХХХ</dd></div>
+    </dl>
+    <a class="hs-button" href="#hs-@@if (context.professional) {professional}@@if (!context.professional) {home-gym}-request" aria-label="Узнать о проекте: @@title">Подробнее о&nbsp;проекте</a>
+  </div>
+</article>

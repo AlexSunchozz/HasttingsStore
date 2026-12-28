@@ -1,0 +1,19 @@
+<section class="hs-home-gym__section hs-home-gym__section--projects@@if (context.professional) { hs-professional__projects}" aria-labelledby="hs-home-gym-projects" @@if (context.professional) {data-hs-featured-products}>
+  <div class="hs-wrap hs-home-gym__inner">
+    @@if (context.professional) {
+    <div class="hs-professional__projects-heading d-flex align-items-center justify-content-between">
+      <h2 class="hs-title" id="hs-home-gym-projects">Залы с&nbsp;оборудованием Hasttings</h2>
+      @@include('pages/index/featured-products/featured-products-navigation.html',{"prev":"Предыдущие проекты","next":"Следующие проекты"})
+    </div>
+    }
+    @@if (!context.professional) {
+    @@include('pages/home-gym/home-gym-heading.html',{"id":"projects","eyebrow":"Реализованные проекты","title":"Домашние залы, <span class='hs-accent'>которые уже работают</span>","copy":""})
+    }
+    <div class="swiper hs-home-gym__rail hs-home-gym__rail--projects" @@if (context.professional) {data-hs-featured-slider data-hs-featured-description="Карусель проектов"}@@if (!context.professional) {data-hs-journal-slider} role="region" aria-label="Реализованные проекты">
+      <div class="swiper-wrapper">
+        @@if (context.professional) {@@loop('pages/home-gym/home-gym-project.html','data/professional-equipment/projects.json')}
+        @@if (!context.professional) {@@loop('pages/home-gym/home-gym-project.html','data/home-gym/projects.json')}
+      </div>
+    </div>
+  </div>
+</section>

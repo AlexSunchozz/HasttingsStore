@@ -482,10 +482,6 @@
   }
 
   &__request--return {
-    .hs-contacts-request__intro::before {
-      background-position: right bottom;
-    }
-
     .hs-contacts-request__form {
       --hs-buyer-form-angle: 106.35090724275744deg;
     }

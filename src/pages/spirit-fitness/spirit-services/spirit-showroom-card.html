@@ -1,0 +1,28 @@
+<article class="hs-spirit-services__card@@if (context.brands) { hs-spirit-services__card--test}">
+  <div class="hs-spirit-services__intro">
+    <p class="hs-spirit-services__label">@@if (context.brands) {Тест-драйв}@@if (!context.brands) {Шоурум в&nbsp;Москве}</p>
+    <div class="hs-spirit-services__summary">
+      @@if (context.brands) {
+        <h3 class="hs-title">Попробуйте тренажёр <span class="hs-accent">в&nbsp;шоуруме</span></h3>
+        <p>Сравните несколько моделей в&nbsp;работе, оцените удобство и&nbsp;задайте вопросы специалисту. Перед&nbsp;визитом уточните, какие тренажёры доступны для&nbsp;тестирования.</p>
+      }
+      @@if (!context.brands) {
+        <h2 class="hs-title">Попробуйте перед&nbsp;покупкой</h2>
+        <p>Оцените удобство тренажера в&nbsp;работе и&nbsp;сравните модели. Перед&nbsp;поездкой уточните, какое оборудование Spirit сейчас представлено для&nbsp;тестирования.</p>
+      }
+    </div>
+    <div class="hs-spirit-services__contacts">
+      <div class="hs-spirit-services__address">
+        <p>Москва, Кировоградская, 11, корпус 1</p>
+        <p><a class="hs-plain" href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a></p>
+      </div>
+      @@if (context.brands) {
+        @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":"24"})
+      }
+      @@if (!context.brands) {
+        @@include('pages/contacts/contacts-messengers.html',{"light":false,"size":"24"})
+      }
+    </div>
+  </div>
+  <a class="hs-button@@if (!context.brands) { hs-spirit-services__directions}" href="https://yandex.ru/maps/org/hasttings/30441471588/?indoorLevel=2&ll=37.606631%2C55.614562&z=16.99" target="_blank" rel="noopener">Как&nbsp;добраться</a>
+</article>

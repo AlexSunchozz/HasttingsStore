@@ -1,0 +1,10 @@
+<section class="hs-home-gym__section hs-home-gym__section--reviews" aria-labelledby="hs-home-gym-reviews">
+  <div class="hs-wrap hs-home-gym__inner">
+    @@include('pages/home-gym/home-gym-heading.html',{"id":"reviews","eyebrow":"Опыт покупателей","title":"Видеоотзывы владельцев <span class='hs-accent'>домашних <span class='hs-home-gym__review-line'>залов</span></span>","copy":""})
+    <div class="swiper hs-home-gym__rail hs-home-gym__rail--reviews" data-hs-journal-slider role="region" aria-label="Отзывы владельцев">
+      <div class="swiper-wrapper">
+        @@loop('pages/home-gym/home-gym-review.html','data/home-gym/reviews.json')
+      </div>
+    </div>
+  </div>
+</section>

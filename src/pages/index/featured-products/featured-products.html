@@ -2,10 +2,7 @@
 <section class="hs-featured-products @@modifier" aria-labelledby="hs-featured-products-title" data-hs-featured-products>
   <div class="hs-wrap hs-featured-products__header d-flex align-items-center justify-content-between">
     <h2 class="hs-title" id="hs-featured-products-title">@@title</h2>
-    <div class="hs-featured-products__navigation d-none d-md-flex">
-      <button class="hs-plain hs-featured-products__arrow hs-featured-products__arrow--prev" type="button" aria-label="Предыдущие товары" data-hs-featured-prev disabled></button>
-      <button class="hs-plain hs-featured-products__arrow" type="button" aria-label="Следующие товары" data-hs-featured-next disabled></button>
-    </div>
+    @@include('pages/index/featured-products/featured-products-navigation.html',{"prev":"Предыдущие товары","next":"Следующие товары"})
   </div>
   <div class="hs-wrap hs-featured-products__rail">
     <div class="swiper hs-featured-products__slider" data-hs-featured-slider>
@@ -19,4 +16,10 @@
       </div>
     </div>
   </div>
+  @@if (context.professionalHits) {
+    <div class="hs-wrap hs-professional__hits-actions">
+      <a class="hs-button hs-professional__dark-button" href="#hs-professional-request">Запросить оптовое предложение</a>
+      <a class="hs-button hs-button--secondary" href="/catalog">Посмотреть каталог</a>
+    </div>
+  }
 </section>

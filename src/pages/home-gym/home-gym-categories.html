@@ -1,0 +1,9 @@
+<section class="hs-home-gym__section@@if (context.professional) { hs-professional__categories}" aria-labelledby="hs-home-gym-categories">
+  <div class="hs-wrap">
+    @@if (!context.professional) {<h2 class="visually-hidden" id="hs-home-gym-categories">Категории оборудования</h2>}
+    @@if (context.professional) {<h2 class="hs-title" id="hs-home-gym-categories">Спортивное оборудование оптом</h2>}
+    <ul class="hs-home-gym__categories list-unstyled">
+      @@loop('pages/home-gym/home-gym-category.html','data/catalog-product-types.json')
+    </ul>
+  </div>
+</section>

@@ -37,7 +37,11 @@ export default function initCatalogDemo() {
       facets: { ...JSON.parse(card.dataset.hsCatalogFacets), price: Number(card.dataset.hsCatalogPrice) },
     }));
     const filters = new Map();
-    const requestedPage = Number(new URLSearchParams(location.search).get('page'));
+    const query = new URLSearchParams(location.search);
+    const requestedPage = Number(query.get('page'));
+    const requestedType = Array.from(main.querySelectorAll('[name="hs-catalog-product-type"]'))
+      .find((input) => input.value === query.get('type'));
+    if (requestedType) requestedType.checked = true;
     let page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
     let visibleCards = [];
     let columns;

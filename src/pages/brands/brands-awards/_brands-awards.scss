@@ -1,0 +1,70 @@
+.hs-brands-awards {
+  position: relative;
+
+  &__grid {
+    display: grid;
+    gap: var(--hs-brands-gap);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    display: grid;
+    padding: 8px;
+    border-radius: var(--hs-contacts-radius);
+    background-color: $surface;
+
+    picture {
+      aspect-ratio: 684 / 586;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+  }
+
+  &__copy {
+    display: grid;
+    align-content: center;
+    gap: 8px;
+    max-width: 342px;
+    padding: 16px 8px 8px;
+
+    h3 {
+      @include text(subtitle);
+      margin: 0;
+    }
+
+    p {
+      color: $secondary-text;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__card {
+      grid-template-columns: minmax(0, 307px) minmax(0, 1fr);
+      gap: 24px;
+
+      picture {
+        border-radius: 16px;
+      }
+    }
+
+    &__copy {
+      gap: 16px;
+      max-width: none;
+      padding-top: 0;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__copy h3 {
+      @include metrics(map-get($type, h4));
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}

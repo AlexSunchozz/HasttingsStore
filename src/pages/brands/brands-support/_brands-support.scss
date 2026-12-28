@@ -1,0 +1,132 @@
+.hs-brands-support {
+  position: relative;
+  background: $surface;
+
+  &__grid {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hs-brands-support__card {
+    h3 {
+      flex: none;
+    }
+
+    img {
+      width: 36px;
+      height: 36px;
+      margin-bottom: 8px;
+    }
+  }
+
+  &__sale {
+    gap: 24px;
+    min-height: 265px;
+
+    > div {
+      display: grid;
+      gap: 8px;
+    }
+
+    h3 {
+      @include text(subtitle);
+      margin: 0;
+    }
+  }
+
+  @include media-breakpoint-up(sm) {
+    &__sale {
+      min-height: 216px;
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .hs-brands__heading .hs-accent {
+      display: block;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .hs-brands-support__card {
+      min-height: 270px;
+      gap: 16px;
+
+      img {
+        margin-bottom: auto;
+      }
+
+      h3 {
+        font-size: 32px;
+        line-height: 0.9;
+      }
+    }
+
+    &__sale {
+      min-height: 199px;
+      justify-items: start;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    .hs-brands__heading {
+      gap: 16px;
+    }
+
+    .hs-brands-support__card {
+      min-height: 237px;
+    }
+
+    &__sale {
+      grid-template-columns: minmax(0, 1fr) auto;
+      min-height: 185px;
+
+      > div {
+        gap: 16px;
+      }
+
+      h3 {
+        @include metrics(map-get($type, h4));
+      }
+    }
+  }
+
+  @include media-breakpoint-only(lg) {
+    .hs-brands-support__card:nth-child(n + 3) {
+      min-height: 258px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &::after {
+      @include hs-section-edge(left bottom, max(100%, 1440px) 100%, $color: $white);
+      inset: auto 0 -1px;
+      height: 40px;
+    }
+
+    .hs-brands__heading .hs-accent {
+      display: block;
+    }
+
+    &__sale {
+      min-height: 135px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .hs-brands-support__card {
+      min-height: 308px;
+    }
+  }
+}

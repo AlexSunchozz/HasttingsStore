@@ -1,0 +1,8 @@
+<section class="hs-home-gym__section hs-home-gym__section--products" aria-labelledby="hs-home-gym-products">
+  <div class="hs-wrap hs-home-gym__inner">
+    @@include('pages/home-gym/home-gym-heading.html',{"id":"products","eyebrow":"Каталог оборудования","title":"Популярные тренажёры <span class='hs-accent'>для&nbsp;дома</span>","copy":""})
+    <div class="hs-catalog-products__grid hs-home-gym__products" data-hs-home-gym-products>
+      @@loop('ui/product-card/product-card.html','data/home-gym/products.json')
+    </div>
+  </div>
+</section>

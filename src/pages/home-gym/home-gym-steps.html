@@ -1,0 +1,8 @@
+<section class="hs-home-gym__section hs-home-gym__section--steps" aria-labelledby="hs-home-gym-steps">
+  <div class="hs-wrap hs-home-gym__inner">
+  @@include('pages/home-gym/home-gym-heading.html',{"id":"steps","eyebrow":"От&nbsp;идеи до&nbsp;тренировок","title":"Понятный план <span class='hs-accent'>подготовки зала</span>","copy":"Поможем пройти путь от&nbsp;списка пожеланий до&nbsp;заказа оборудования и&nbsp;его&nbsp;размещения дома."})
+    <ol class="hs-home-gym__steps list-unstyled">
+      @@loop('pages/home-gym/home-gym-step.html','data/home-gym/steps.json')
+    </ol>
+  </div>
+</section>

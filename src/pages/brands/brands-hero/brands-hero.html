@@ -1,0 +1,26 @@
+<section class="hs-brands-hero" aria-labelledby="hs-brands-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Бренды',href:''}]"})
+  <div class="hs-brands-hero__panel">
+    <div class="hs-wrap hs-brands-hero__inner">
+      <div class="hs-brands-hero__content">
+        <div class="hs-brands-hero__intro">
+          <h1 id="hs-brands-title">Бренды тренажёров <span>Hasttings, Spirit и&nbsp;XTERRA</span></h1>
+          <p>Развиваем собственную марку Hasttings и&nbsp;представляем оборудование Spirit и&nbsp;XTERRA. Подбираем решения для&nbsp;дома, фитнес-клубов и&nbsp;реабилитационных центров&nbsp;— а&nbsp;перед покупкой тренажёр можно протестировать в&nbsp;нашем шоуруме.</p>
+        </div>
+        <div class="hs-brands-hero__actions d-flex flex-column flex-md-row">
+          <a class="hs-button" href="#hs-brands-request">Подобрать оборудование</a>
+          <a class="hs-button hs-button--secondary" href="/catalog">Перейти в&nbsp;каталог</a>
+        </div>
+      </div>
+      <picture class="hs-brands-hero__media">
+        <source media="(min-width: 768px)" srcset="@@root/img/brands/hero-desktop.png" width="2880" height="1400" />
+        <img src="@@root/img/brands/hero-mobile.png" width="1555" height="973" alt="Консультант показывает посетителям тренажёр в шоуруме Hasttings" fetchpriority="high" />
+      </picture>
+    </div>
+  </div>
+</section>
+<div class="hs-brands-hero__facts">
+  <ul class="hs-wrap">
+    @@loop('pages/brands/brands-hero/brands-fact.html','data/brands/facts.json')
+  </ul>
+</div>

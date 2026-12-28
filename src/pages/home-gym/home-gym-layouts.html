@@ -1,0 +1,26 @@
+<section class="hs-home-gym__section hs-home-gym__section--layouts" aria-labelledby="hs-home-gym-layouts">
+  <div class="hs-wrap hs-home-gym__inner">
+  @@include('pages/home-gym/home-gym-heading.html',{"id":"layouts","eyebrow":"Примеры планировок","title":"3D-проект домашнего <span class='hs-home-gym__heading-line'>спортзала&nbsp;— <span class='hs-accent'>бесплатно</span></span>","copy":"Впишем оборудование в&nbsp;доступную площадь&nbsp;— отдельный спортзал, готовую тренировочную зону или&nbsp;часть комнаты. Покажем расстановку до&nbsp;покупки."})
+    <div class="hs-home-gym__layout-content">
+      <div class="hs-home-gym__layouts" data-hs-home-gym-layouts>
+        <div class="hs-home-gym__filters" role="group" aria-label="Площадь помещения">
+          <button class="hs-home-gym__tag hs-plain" type="button" aria-pressed="true" data-hs-home-gym-filter="all">Все проекты</button>
+          <button class="hs-home-gym__tag hs-plain" type="button" aria-pressed="false" data-hs-home-gym-filter="small">До&nbsp;20&nbsp;м²</button>
+          <button class="hs-home-gym__tag hs-plain" type="button" aria-pressed="false" data-hs-home-gym-filter="medium">20–30&nbsp;м²</button>
+          <button class="hs-home-gym__tag hs-plain" type="button" aria-pressed="false" data-hs-home-gym-filter="standard">30–45&nbsp;м²</button>
+          <button class="hs-home-gym__tag hs-plain" type="button" aria-pressed="false" data-hs-home-gym-filter="large">От&nbsp;45&nbsp;м²</button>
+        </div>
+        <div class="swiper hs-home-gym__rail hs-home-gym__rail--layouts" data-hs-journal-slider role="region" aria-label="Планировки по площади">
+          <div class="swiper-wrapper">
+            @@loop('pages/home-gym/home-gym-layout.html','data/home-gym/layouts.json')
+          </div>
+        </div>
+        <p class="hs-home-gym__empty" data-hs-home-gym-empty role="status" hidden>Для&nbsp;этой площади пока нет примеров.</p>
+      </div>
+      <div class="hs-home-gym__layout-action">
+        <p>Для&nbsp;расчёта подготовьте размеры помещения или&nbsp;план с&nbsp;указанием габаритов</p>
+        <a class="hs-button" href="#hs-home-gym-request">Заказать бесплатный 3D-проект</a>
+      </div>
+    </div>
+  </div>
+</section>

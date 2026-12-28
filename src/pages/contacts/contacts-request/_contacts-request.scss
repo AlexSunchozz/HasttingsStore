@@ -28,7 +28,7 @@
       position: absolute;
       z-index: -1;
       inset: 0;
-      background: url('../img/contacts/brand-mobile.svg') left top / 358px 299px no-repeat;
+      background: url('../img/contacts/brand-mobile.svg') right bottom / 358px 299px no-repeat;
       content: '';
     }
   }
@@ -44,6 +44,17 @@
       height: 100%;
       object-fit: cover;
       object-position: center;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__intro--treadmill::after {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: url('../img/article/selection-treadmill-layer.png') right bottom / var(--hs-request-treadmill-width, 670px) auto no-repeat;
+      pointer-events: none;
+      content: '';
     }
   }
 
@@ -392,21 +403,18 @@
 
     .hs-contacts-request__intro {
       min-height: 474px;
-
-      // Прозрачный слой с кадрированием из Figma (17:5854), поверх фона и знака из «Контактов».
-      &::after {
-        position: absolute;
-        z-index: -1;
-        inset: 0;
-        background: url('../img/article/selection-treadmill-layer.png') right bottom / 670px auto no-repeat;
-        pointer-events: none;
-        content: '';
-      }
     }
   }
 
   @include media-breakpoint-up(xl) {
     align-items: start;
     padding-block-end: var(--hs-contacts-section-padding);
+  }
+}
+
+@include media-breakpoint-up(md) {
+  .hs-contacts-request--professional {
+    // Figma 60:11252: сохраняем масштаб фото при сужении панели формы.
+    --hs-request-treadmill-width: min(100%, 670px);
   }
 }

@@ -24,16 +24,8 @@
     border-radius: 9.655px;
 
     &::before {
-      position: absolute;
-      inset: 0;
-      padding: 1px;
-      border-radius: inherit;
-      background: url('../img/distributor/card-outline.svg') center / 100% 100%;
-      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-      mask-composite: exclude;
+      @include hs-card-outline;
       opacity: var(--hs-distributor-outline-opacity);
-      pointer-events: none;
-      content: '';
     }
 
     &--hasttings {

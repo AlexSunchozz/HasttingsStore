@@ -5,7 +5,7 @@
       <h2 class="hs-title" id="hs-journal-title">@@if (context.popular || context.related) {@@title}@@if (!context.popular && !context.related) {Журнал <span class="hs-accent">Hasttings</span>}</h2>
       @@if (!context.popular && !context.related) {<p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>}
     </div>
-    <div class="swiper hs-journal__rail" data-hs-journal-slider role="region" aria-label="@@if (context.popular || context.related) {@@title}@@if (!context.popular && !context.related) {Статьи журнала}">
+    <div class="swiper hs-journal__rail" data-hs-journal-slider role="region" @@if (context.popular || context.related) {aria-labelledby="hs-journal-title"}@@if (!context.popular && !context.related) {aria-label="Статьи журнала"}>
       <div class="swiper-wrapper">
         @@if (context.popular) {
           @@loop('pages/blog/blog-feed/popular-entry.html','data/blog-articles.json')

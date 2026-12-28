@@ -1,0 +1,34 @@
+[
+  {
+    "id": "goals",
+    "label": "Под&nbsp;какие цели"
+  },
+  {
+    "id": "layouts",
+    "label": "3D-планировки"
+  },
+  {
+    "id": "projects",
+    "label": "Реализованные проекты"
+  },
+  {
+    "id": "products",
+    "label": "Тренажёры"
+  },
+  {
+    "id": "reviews",
+    "label": "Видеоотзывы"
+  },
+  {
+    "id": "expert",
+    "label": "Консультация"
+  },
+  {
+    "id": "faq",
+    "label": "Вопросы"
+  },
+  {
+    "id": "categories",
+    "label": "Коврики под&nbsp;тренажёры"
+  }
+]

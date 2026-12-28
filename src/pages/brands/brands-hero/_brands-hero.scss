@@ -1,0 +1,182 @@
+.hs-brands-hero {
+  &__panel,
+  &__facts {
+    background-color: $artwork-charcoal;
+    color: $white;
+  }
+
+  &__inner,
+  &__intro,
+  &__content {
+    display: grid;
+  }
+
+  &__inner {
+    gap: 24px;
+    padding-block: 40px;
+  }
+
+  &__intro {
+    gap: 8px;
+    padding-top: 4px;
+
+    h1 {
+      @include text(hero);
+      margin: 0;
+
+      span {
+        display: block;
+      }
+    }
+  }
+
+  &__content {
+    gap: 24px;
+  }
+
+  &__actions {
+    gap: 12px;
+
+    .hs-button--secondary {
+      background-color: $surface;
+    }
+  }
+
+  &__media {
+    aspect-ratio: 358 / 224;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  &__facts ul {
+    display: grid;
+    gap: 24px;
+    margin-block: 0;
+    padding-block: 40px;
+    list-style: none;
+  }
+
+  &__fact {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    img {
+      flex: none;
+      width: 30px;
+      height: 30px;
+    }
+
+    div {
+      display: grid;
+      gap: 6px;
+    }
+
+    p:first-child {
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    p + p {
+      @include text(small);
+      line-height: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    min-height: 700px;
+    background-color: $ink;
+    color: $white;
+
+    .hs-breadcrumbs {
+      padding-block: 108px 0;
+      color: #9c9c9c;
+
+      [aria-current='page'] {
+        color: $white;
+      }
+    }
+
+    &__panel {
+      position: static;
+      background: transparent;
+    }
+
+    &__inner {
+      padding-block: 64px 40px;
+    }
+
+    &__content {
+      justify-items: start;
+      max-width: 629px;
+    }
+
+    &__intro {
+      gap: 12px;
+      padding-top: 0;
+      font-size: 20px;
+      line-height: 1.2;
+
+      h1 {
+        font-size: 72px;
+      }
+    }
+
+    &__media {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      aspect-ratio: auto;
+      border-radius: 0;
+
+      &::after {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(85.078deg, rgba($artwork-black, 0.42) 3.626%, transparent 98.996%);
+        content: '';
+      }
+    }
+
+    .hs-brands &__media > img {
+      object-position: right center;
+    }
+
+    &__facts {
+      background-color: $ink;
+
+      ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--hs-brands-gap);
+        padding-block: 32px;
+      }
+    }
+
+    &__fact {
+      flex-direction: column;
+      gap: 12px;
+
+      div {
+        gap: 8px;
+      }
+
+      p:first-child {
+        @include metrics(map-get($type, medium));
+      }
+
+      p + p {
+        @include metrics(map-get($type, body));
+      }
+    }
+  }
+
+  @include media-breakpoint-between(md, xl) {
+    // У планшетной шапки панель в потоке. Фото продолжается под панелью.
+    margin-top: -47px;
+  }
+}

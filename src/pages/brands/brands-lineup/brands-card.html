@@ -1,0 +1,31 @@
+<article class="hs-brands-lineup__card hs-brands-lineup__card--@@slug@@if (featured) { hs-brands-lineup__card--featured}" aria-labelledby="hs-brand-@@slug">
+  <picture class="hs-brands-lineup__photo">
+    @@if (!featured) {
+      <source media="(min-width: 768px)" srcset="@@root/img/brands/@@slug-desktop.png" width="@@width" height="@@height" />
+    }
+    <img src="@@root/img/brands/@@slug@@if (!featured) {-mobile}.png" width="@@mobileWidth" height="@@mobileHeight" alt="@@alt" loading="lazy" />
+  </picture>
+  <div class="hs-brands-lineup__body">
+    <div class="hs-brands-lineup__content">
+      <p class="hs-brands__eyebrow">@@eyebrow</p>
+      <div class="hs-brands-lineup__name">
+        <h3 class="hs-title" id="hs-brand-@@slug">@@title</h3>
+        <p>@@subtitle</p>
+      </div>
+      <p>@@copy</p>
+      <ul class="hs-brands-lineup__features">
+        @@for (var i = 0; i < features.length; i++) {
+          <li>`+features[i]+`</li>
+        }
+      </ul>
+      <ul class="hs-brands-lineup__tags" aria-label="Категории бренда">
+        @@for (var i = 0; i < tags.length; i++) {
+          <li>`+tags[i]+`</li>
+        }
+      </ul>
+    </div>
+    @@if (action) {
+      <a class="hs-button hs-brands__dark-button" href="@@href">@@action</a>
+    }
+  </div>
+</article>

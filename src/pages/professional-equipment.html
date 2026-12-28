@@ -1,0 +1,19 @@
+<!-- Figma: 60:10849 (1440), 60:11837 (1200), 60:12647 (992), 60:13453 (768), 60:14286 (576), 60:15073 (390). -->
+@@include('layout/head.html',{"title":"Профессиональное оборудование | Hasttings","description":"Профессиональные тренажёры для фитнес-клубов и спортивных залов. Подбор оборудования, бесплатный 3D-проект и оптовые поставки.","preloadDisplayFont":true})
+@@include('layout/header.html',{"inner":false,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-professional hs-home-gym hs-contacts" aria-labelledby="hs-professional-title">
+  @@include('pages/professional-equipment/professional-hero.html')
+  @@include('pages/home-gym/home-gym-projects.html',{"professional":true})
+  @@include('pages/professional-equipment/professional-audience.html')
+  @@include('pages/professional-equipment/professional-plan.html')
+  @@include('pages/professional-equipment/professional-products.html')
+  @@include('pages/professional-equipment/professional-geography.html')
+  @@include('pages/contacts/contacts-showroom/contacts-showroom.html',{"professional":true})
+  @@include('pages/blog/article-faq/article-faq.html',{"professional":true})
+  @@include('pages/home-gym/home-gym-categories.html',{"professional":true})
+  @@include('pages/index/featured-products/featured-products.html',{"title":"Хиты продаж","modifier":"hs-featured-products--recommended hs-new-arrivals hs-new-arrivals--catalog hs-featured-products--professional-hits","recommended":true,"professionalHits":true})
+  @@include('pages/professional-equipment/professional-certificates.html')
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"professional","requestId":"professional-request","requestType":"professional-cooperation","fieldId":"professional-request","title":"Заявка на&nbsp;сотрудничество","submitLabel":"Отправить заявку","commentLabel":"Комментарий","commentPlaceholder":"Расскажите о задаче или нужных категориях","uploadLabel":"План помещения или&nbsp;спецификация","singleConsent":""})
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

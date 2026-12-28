@@ -1,39 +1,68 @@
-<section class="hs-contacts-showroom" aria-labelledby="hs-contacts-showroom-title">
+<section class="hs-contacts-showroom@@if (context.professional) { hs-contacts-showroom--professional}" aria-labelledby="hs-contacts-showroom-title">
   <div class="hs-wrap hs-contacts-showroom__inner">
     <div class="hs-contacts-showroom__layout">
+      @@if (context.professional) {
+        <div class="hs-contacts-showroom__intro">
+          <p class="hs-contacts-showroom__eyebrow">Тест-драйв оборудования</p>
+          <h2 class="hs-title" id="hs-contacts-showroom-title">Посетите шоурум</h2>
+          <p class="hs-contacts-showroom__description">В&nbsp;шоуруме можно лично посмотреть оборудование и&nbsp;протестировать тренажёры. Если&nbsp;подбираете оснащение для&nbsp;зала, обсудите с&nbsp;менеджером 3D-проект и&nbsp;состав комплекта.</p>
+        </div>
+        @@include('pages/contacts/contacts-showroom/contacts-showroom-media.html')
+        <div class="hs-professional__showroom-card">
+          <p class="hs-contacts-showroom__eyebrow">Шоурум Hasttings</p>
+          <h3>Попробуйте тренажёры в&nbsp;деле</h3>
+          <address class="hs-contacts-showroom__address d-flex align-items-center">
+            <img src="@@root/img/header/pin.svg" width="20" height="20" alt="" />
+            <span>Москва, Кировоградская, 11, корпус&nbsp;1</span>
+          </address>
+          <div class="hs-professional__showroom-channels">
+            <a href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a>
+            @@include('pages/contacts/contacts-messengers.html',{"light":false,"size":20})
+          </div>
+          <p class="hs-contacts-showroom__eyebrow">Перед&nbsp;визитом уточните наличие нужной модели.</p>
+        </div>
+        <div class="hs-contacts-showroom__actions">
+          @@include('pages/contacts/contacts-showroom/contacts-showroom-route.html',{"label":"Как&nbsp;добраться"})
+        </div>
+      }
+      @@if (!context.professional) {
       <div class="hs-contacts-showroom__content">
         <div class="hs-contacts-showroom__intro">
-          <p class="hs-contacts-showroom__eyebrow">Шоурум Hasttings</p>
-          <h2 class="hs-title" id="hs-contacts-showroom-title">Попробуйте тренажёры <span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span></h2>
-          <p class="hs-contacts-showroom__description">Протестируйте несколько моделей: оцените ход&nbsp;полотна, длину шага, посадку и&nbsp;удобство управления. Специалист объяснит различия и&nbsp;поможет выбрать оборудование под&nbsp;тренировки.</p>
+          <p class="hs-contacts-showroom__eyebrow">@@if (context.homeGym) {Проверьте перед&nbsp;покупкой}@@if (!context.homeGym) {Шоурум Hasttings}</p>
+          <h2 class="hs-title" id="hs-contacts-showroom-title">Попробуйте тренажёры @@if (context.homeGym) {<span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span>}@@if (!context.homeGym) {<span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span>}</h2>
+          <p class="hs-contacts-showroom__description">@@if (context.homeGym) {Посмотрите оборудование вживую и&nbsp;протестируйте его&nbsp;в&nbsp;работе. Специалист поможет сравнить модели и&nbsp;ответит на&nbsp;вопросы.}@@if (!context.homeGym) {Протестируйте несколько моделей: оцените ход&nbsp;полотна, длину шага, посадку и&nbsp;удобство управления. Специалист объяснит различия и&nbsp;поможет выбрать оборудование под&nbsp;тренировки.}</p>
         </div>
         <address class="hs-contacts-showroom__address d-flex align-items-center">
           <img src="@@root/img/header/pin.svg" width="20" height="20" alt="" />
-          <div>Москва, Кировоградская, 11, корпус 1 <small>м. Пражская</small></div>
+          <div>Москва, Кировоградская, 11, корпус 1 @@if (!context.homeGym) {<small>м. Пражская</small>}</div>
         </address>
         <div class="hs-contacts-showroom__hours">
-          <h3>График работы</h3>
-          <p>Пн–пт: 9:00–19:00, сб–вс: выходные.</p>
+          @@if (!context.homeGym) {
+            <h3>График работы</h3>
+            <p>Пн–пт: 9:00–19:00, сб–вс: выходные.</p>
+          }
+          @@if (context.homeGym) {<p>Пн–пт: 9:00–19:00 <span>Сб–вс: выходной</span></p>}
         </div>
+        @@if (context.homeGym) {
+          <div class="hs-contacts-showroom__call">
+            <a class="hs-plain" href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a>
+            <p>Перед&nbsp;визитом уточните наличие нужной модели.</p>
+          </div>
+        }
         <div class="hs-contacts-showroom__actions">
-          <a class="hs-button" href="https://yandex.ru/maps/org/hasttings/30441471588/?indoorLevel=2&amp;ll=37.606631%2C55.614562&amp;z=16.99" target="_blank" rel="noopener">Построить маршрут</a>
+          @@include('pages/contacts/contacts-showroom/contacts-showroom-route.html',{"label":"Построить маршрут"})
           @@include('pages/contacts/contacts-messengers.html',{"light":false,"size":20})
         </div>
       </div>
-      <div class="hs-contacts-showroom__media">
-        @@include('sections/showroom-map/showroom-map.html',{"modifier":"hs-contacts-showroom__map"})
-        <picture class="hs-contacts-showroom__photo">
-          <source media="(min-width: 768px)" srcset="@@root/img/contacts/showroom-desktop.webp" width="390" height="567" />
-          <img src="@@root/img/contacts/showroom-mobile.webp" width="358" height="260" alt="Тренажёры в шоуруме Hasttings" loading="lazy" />
-        </picture>
-      </div>
+      @@include('pages/contacts/contacts-showroom/contacts-showroom-media.html')
+      }
     </div>
-    <div class="hs-contacts-showroom__pickup">
+    @@if (!context.homeGym && !context.professional) {<div class="hs-contacts-showroom__pickup">
       <div>
         <h3>Планируете самовывоз?</h3>
         <p>Заранее согласуйте самовывоз с&nbsp;менеджером. Уточним готовность заказа, время выдачи и&nbsp;размеры упаковки.</p>
       </div>
       <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Уточнить самовывоз</button>
-    </div>
+    </div>}
   </div>
 </section>

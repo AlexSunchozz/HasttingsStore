@@ -1,0 +1,20 @@
+[
+  {
+    "modifier": "hs-brands-production__card",
+    "icon": "brands/cooperation.svg",
+    "title": "Международное <span>сотрудничество</span>",
+    "copy": "С&nbsp;2012 года Hasttings сотрудничает с&nbsp;Dyaco International и&nbsp;официально представляет оборудование Spirit Fitness в&nbsp;России."
+  },
+  {
+    "modifier": "hs-brands-production__card",
+    "icon": "brands/models.svg",
+    "title": "Собственные <span>модели</span>",
+    "copy": "В&nbsp;2013 году Hasttings начала производство новых тренажёров при&nbsp;содействии Dyaco International. Компания расширяла ассортимент и&nbsp;совершенствовала конструкцию батутов."
+  },
+  {
+    "modifier": "hs-brands-production__card",
+    "icon": "brands/equipment.svg",
+    "title": "Оборудование <span>для&nbsp;разных задач</span>",
+    "copy": "С&nbsp;2015 года компания развивает направление спортивного оборудования для&nbsp;медицинской реабилитации и&nbsp;домашние силовые тренажёры."
+  }
+]

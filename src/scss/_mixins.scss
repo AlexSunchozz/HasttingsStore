@@ -33,3 +33,15 @@
     mask: $image $position / $size no-repeat;
   }
 }
+
+@mixin hs-card-outline {
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: url('../img/distributor/card-outline.svg') center / 100% 100%;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  content: '';
+}

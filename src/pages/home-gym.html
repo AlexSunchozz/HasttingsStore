@@ -1,0 +1,29 @@
+<!-- Figma: 38:10004 (1440), 38:11166 (1200), 38:12151 (992), 38:13143 (768), 38:14202 (576), 38:14937 (390). -->
+@@include('layout/head.html',{"title":"Домашний спортзал под ключ | Hasttings","description":"Подберём тренажёры для домашнего спортзала, рассчитаем комплект и бесплатно подготовим 3D-проект.","preloadDisplayFont":true})
+@@include('layout/header.html',{"inner":false,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-home-gym hs-contacts" aria-labelledby="hs-home-gym-title">
+  @@include('pages/home-gym/home-gym-hero.html')
+  <nav class="hs-home-gym__nav" aria-label="Разделы страницы">
+    <div class="hs-wrap">
+      <ul class="hs-home-gym__links list-unstyled">
+        @@loop('pages/home-gym/home-gym-link.html','data/home-gym/links.json')
+      </ul>
+    </div>
+  </nav>
+  @@include('pages/home-gym/home-gym-goals.html')
+  @@include('pages/home-gym/home-gym-steps.html')
+  @@include('pages/home-gym/home-gym-layouts.html')
+  @@include('pages/home-gym/home-gym-projects.html')
+  @@include('pages/home-gym/home-gym-reviews.html')
+  @@include('pages/home-gym/home-gym-split.html')
+  @@include('pages/home-gym/home-gym-products.html')
+  @@include('pages/home-gym/home-gym-categories.html')
+  @@include('pages/home-gym/home-gym-benefits.html')
+  @@include('pages/contacts/contacts-showroom/contacts-showroom.html',{"homeGym":true})
+  @@include('pages/home-gym/home-gym-expert.html')
+  @@include('pages/index/journal/journal.html',{"related":true,"title":"Читайте перед&nbsp;<span class='hs-accent'>выбором</span>"})
+  @@include('pages/blog/article-faq/article-faq.html',{"homeGym":true})
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"home-gym","requestId":"home-gym-request","requestType":"equipment-selection","fieldId":"home-gym-request","title":"Расскажите, какой <span class='hs-home-gym__request-line'>зал <span class='hs-accent'>нужно оборудовать</span></span>","submitLabel":"Отправить заявку Андрею","commentLabel":"Организация и&nbsp;задача","commentPlaceholder":"Тип учреждения, город, площадь или что нужно подобрать","uploadLabel":"План помещения или&nbsp;спецификация","singleConsent":""})
+</main>
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

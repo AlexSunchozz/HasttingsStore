@@ -1,0 +1,19 @@
+<section class="hs-home-gym__hero" aria-labelledby="hs-home-gym-title">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Домашний спортзал',href:''}]"})
+  <div class="hs-wrap hs-home-gym__hero-inner">
+    <div class="hs-home-gym__hero-copy">
+      <h1 id="hs-home-gym-title">Спроектируем и&nbsp;укомплектуем домашний спортзал</h1>
+      <p>Подберём оборудование под&nbsp;тренировки и&nbsp;площадь, рассчитаем комплект и&nbsp;подготовим 3D-проект бесплатно.</p>
+      <a class="hs-button" href="#hs-home-gym-request">Получить расчёт и&nbsp;3D-проект</a>
+    </div>
+    <picture class="hs-home-gym__hero-photo">
+      <source media="(min-width: 768px)" srcset="@@root/img/home-gym/hero-desktop.png" />
+      <img src="@@root/img/home-gym/hero-mobile.png" width="358" height="224" alt="Велотренажёр в домашнем интерьере" fetchpriority="high" />
+    </picture>
+    <dl class="hs-home-gym__facts">
+      <div><dt>Под&nbsp;любой бюджет</dt><dd>от&nbsp;нескольких тренажёров <span class="hs-home-gym__fact-line">до&nbsp;полноценного зала</span></dd></div>
+      <div><dt>16&nbsp;лет</dt><dd>производим Hasttings</dd></div>
+      <div><dt>Москва</dt><dd>бесплатная доставка <span class="hs-home-gym__fact-line">своим транспортом</span></dd></div>
+    </dl>
+  </div>
+</section>

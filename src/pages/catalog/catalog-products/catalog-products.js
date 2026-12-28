@@ -1,15 +1,11 @@
-import { emitProductCart } from '../../../ui/product-card/product-card.js';
+import { bindProductGridCart } from '../../../ui/product-card/product-card.js';
 
 const initialized = new WeakSet();
 
 export default function initCatalogProducts() {
   document.querySelectorAll('[data-hs-catalog-products]').forEach((section) => {
     if (initialized.has(section)) return;
-    section.addEventListener('click', (event) => {
-      const button = event.target.closest('[data-hs-product-cart]');
-      if (!button) return;
-      emitProductCart(button);
-    });
+    bindProductGridCart(section);
     initialized.add(section);
     initCatalogSortControls(section);
     initCatalogFilterControls(section);

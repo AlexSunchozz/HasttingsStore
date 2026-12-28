@@ -1,0 +1,6 @@
+[
+  {"professional":true,"photo":"fitness","title":"Фитнес-клубы","copy":"Кардио&nbsp;— и&nbsp;силовое оборудование для&nbsp;залов"},
+  {"professional":true,"photo":"hotels","title":"Отели и&nbsp;ЖК","copy":"Оборудование <span class='hs-professional__audience-copy-line'>для&nbsp;тренажёрных залов</span> <span class='hs-professional__audience-copy-line'>при&nbsp;отелях и&nbsp;в&nbsp;жилых комплексах</span>"},
+  {"professional":true,"photo":"institutions","title":"Спортивные <span>учреждения</span>","copy":"Для&nbsp;школ, секций <span class='hs-professional__audience-copy-line'>и&nbsp;организаций, которым нужно оснастить спортивный зал</span>"},
+  {"professional":true,"photo":"private","title":"Частные <span>спортзалы</span>","copy":"Для&nbsp;корпоративных залов <span class='hs-professional__audience-line'>и&nbsp;владельцев частных домов</span>"}
+]

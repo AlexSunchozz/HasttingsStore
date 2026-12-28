@@ -1,0 +1,17 @@
+<li class="hs-home-gym__goal">
+  @@if (context.professional) {
+    <picture class="hs-professional__audience-media hs-professional__audience-media--@@photo">
+      <source media="(min-width: 768px)" srcset="@@root/img/professional-equipment/audience-@@photo.png" />
+      <img src="@@root/img/professional-equipment/audience-@@photo-mobile.png" width="358" height="224" alt="" loading="lazy" />
+    </picture>
+    <h3 class="hs-professional__audience-title">@@title</h3>
+  }
+  @@if (!context.professional) {
+  <img src="@@root/img/home-gym/goal-@@photo.png" width="358" height="210" alt="" loading="lazy" />
+  }
+  <div class="hs-home-gym__card-body">
+    @@if (!context.professional) {<h3>@@title</h3>}
+    <p>@@copy</p>
+    @@if (!context.professional) {<a class="hs-home-gym__goal-link" href="#hs-home-gym-request">Подобрать комплект</a>}
+  </div>
+</li>

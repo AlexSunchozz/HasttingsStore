@@ -1,0 +1,125 @@
+.hs-brands-video {
+  background: $surface;
+
+  &__inner {
+    display: grid;
+    gap: 32px;
+  }
+
+  &__copy {
+    max-width: 358px;
+  }
+
+  &__media {
+    position: relative;
+    aspect-ratio: 670 / 444;
+    min-width: 0;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+    border-radius: var(--hs-contacts-radius);
+    background: $ink;
+
+    &:focus-visible {
+      outline: 2px solid $ink;
+      outline-offset: 2px;
+    }
+
+    picture {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hs-brands-video__play {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      margin: auto;
+      border-radius: 8px;
+      background: $brand;
+    }
+  }
+
+  &__play {
+    display: inline-grid;
+    place-items: center;
+    width: 16px;
+    height: 16px;
+
+    &::before {
+      width: 10.3923px;
+      height: 9px;
+      background: url('../img/brands/play.svg') center / contain no-repeat;
+      transform: rotate(90deg);
+      content: '';
+    }
+  }
+
+  &__action {
+    gap: 8px;
+  }
+
+  &__modal video {
+    display: block;
+    aspect-ratio: 16 / 9;
+    background: $ink;
+  }
+
+  @include media-breakpoint-up(md) {
+    background: linear-gradient(152.493deg, $surface 37.742%, $light-line 86.906%);
+
+    &__copy.hs-brands__intro {
+      gap: 32px;
+      max-width: none;
+    }
+
+    &__action {
+      grid-row: 2;
+      justify-self: start;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__copy .hs-brands__heading {
+      gap: 16px;
+
+      > p {
+        max-width: 466px;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 670px);
+      grid-template-rows: auto auto minmax(0, 1fr);
+      align-items: start;
+      gap: 32px 8px;
+    }
+
+    &__copy {
+      .hs-brands__heading {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+
+        .hs-title {
+          max-width: 502px;
+        }
+
+        .hs-accent {
+          display: block;
+        }
+      }
+    }
+
+    &__media {
+      grid-column: 2;
+      grid-row: 1 / 4;
+      align-self: start;
+      width: 100%;
+    }
+  }
+}

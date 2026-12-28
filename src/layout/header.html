@@ -42,9 +42,9 @@
           @@include('layout/search.html')
           <nav class="hs-header__nav" aria-label="Основная навигация">
             <button class="hs-plain" type="button" data-hs-panel="catalog">Каталог</button>
-            <a data-hs-link>Домашний спортзал</a>
+            <a class="hs-plain" href="/home-gym">Домашний спортзал</a>
             <button class="hs-plain" type="button" data-hs-panel="business">Для бизнеса</button>
-            <a data-hs-link>Бренды</a><a data-hs-link>Блог</a>
+            <a class="hs-plain" href="/brands">Бренды</a><a data-hs-link>Блог</a>
             <a class="hs-plain" href="@@aboutHref">О компании</a>
             <a class="hs-plain" href="#hs-footer-contacts">Контакты</a>
           </nav>
@@ -62,7 +62,7 @@
           @@include('layout/catalog.html')
           <div class="hs-header__flyout hs-header__flyout--business collapse" id="hs-business" data-hs-view="business">
             <div class="hs-header__business">
-              <a data-hs-link>Профессиональное оборудование</a>
+              <a href="/professional-equipment">Профессиональное оборудование</a>
               <a data-hs-link>Реабилитационное оборудование для бизнеса</a>
               <a data-hs-link>Оснащение спортивных залов</a>
             </div>

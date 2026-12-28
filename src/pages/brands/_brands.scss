@@ -1,0 +1,268 @@
+@import 'brands-hero/brands-hero', 'brands-lineup/brands-lineup', 'brands-history/brands-history',
+  'brands-production/brands-production', 'brands-awards/brands-awards', 'brands-video/brands-video',
+  'brands-support/brands-support';
+
+@include media-breakpoint-up(xl) {
+  .hs-brands-awards::after,
+  .hs-brands-support::before {
+    @include hs-section-edge(left bottom, max(100%, 1440px) 100%, $color: $surface);
+    inset-inline: 0;
+    height: 40px;
+  }
+
+  .hs-brands-awards::after {
+    bottom: -1px;
+  }
+
+  .hs-brands-support::before {
+    // Extend the section background into the space above it.
+    bottom: calc(100% - 1px);
+  }
+}
+
+.hs-brands {
+  @include text(body);
+  --hs-brands-gap: 16px;
+  --hs-brands-section-gap: 32px;
+  --hs-spirit-space: var(--hs-contacts-section-padding);
+  --hs-spirit-gap: var(--hs-brands-gap);
+  --hs-spirit-radius: var(--hs-contacts-radius);
+
+  picture {
+    display: block;
+  }
+
+  picture img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hs-button {
+    min-height: 40px;
+    padding-block: 8px;
+    line-height: 1.3;
+  }
+
+  &__section {
+    padding-block: var(--hs-contacts-section-padding);
+  }
+
+  &__stack,
+  &__intro,
+  &__heading,
+  &__cards {
+    display: grid;
+    min-width: 0;
+  }
+
+  &__stack {
+    gap: var(--hs-brands-section-gap);
+  }
+
+  &__intro {
+    gap: 16px;
+  }
+
+  &__heading {
+    align-items: start;
+    gap: 8px;
+
+    > p {
+      color: $secondary-text;
+    }
+  }
+
+  &__eyebrow {
+    @include text(small);
+    line-height: 20px;
+    color: $secondary-text;
+  }
+
+  &__cards {
+    gap: 8px;
+  }
+
+  &__dark-button {
+    color: $white;
+    background-color: $ink;
+  }
+
+  &__banner {
+    display: grid;
+    gap: 12px;
+    align-items: center;
+    padding: 16px;
+    border-radius: var(--hs-contacts-radius);
+    background-color: $ink;
+    color: $white;
+  }
+
+  @include media-breakpoint-up(md) {
+    &__cards {
+      gap: 20px;
+    }
+
+    &__banner {
+      gap: 24px;
+      padding: 24px;
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-brands-gap: 20px;
+
+    &__eyebrow {
+      line-height: 1.3;
+    }
+
+    &__intro {
+      gap: 32px;
+    }
+
+    &__heading > p {
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-brands-section-gap: 64px;
+
+    &__heading {
+      grid-template-columns: minmax(0, 785fr) minmax(0, 555fr);
+      gap: 20px;
+    }
+  }
+}
+
+.hs-brands .hs-spirit-services--brands {
+  .hs-spirit-services {
+    &__grid {
+      padding-block: 0;
+      gap: 16px;
+    }
+
+    &__card--test {
+      background: $ink url('../img/contacts/brand-desktop.svg') right bottom / auto 100% no-repeat;
+      color: $white;
+
+      .hs-spirit-services__summary p,
+      .hs-spirit-services__contacts {
+        color: inherit;
+      }
+    }
+  }
+
+  .hs-brands__heading {
+    margin-bottom: 16px;
+  }
+
+  @include media-breakpoint-down(md) {
+    .hs-spirit-services__grid {
+      gap: 8px;
+    }
+
+    .hs-brands__heading {
+      padding-top: 4px;
+      margin-bottom: 24px;
+    }
+
+    .hs-spirit-services__card {
+      gap: 16px;
+    }
+
+    .hs-spirit-services__summary h3 {
+      @include metrics(map-get($type, subtitle));
+    }
+
+    .hs-spirit-services__summary .hs-brands__eyebrow {
+      margin-top: 8px;
+    }
+
+    .hs-spirit-services__contacts {
+      line-height: 1.3;
+    }
+
+    .hs-contacts__messengers {
+      display: none !important;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    .hs-spirit-services__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hs-brands__heading {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    .hs-spirit-services__grid {
+      gap: 20px;
+    }
+
+    .hs-brands__heading {
+      grid-template-columns: minmax(0, 785px) minmax(0, 1fr);
+      margin-bottom: 44px;
+    }
+
+    .hs-spirit-services__card--test .hs-accent {
+      display: block;
+    }
+  }
+}
+
+.hs-brands .hs-contacts-request--brands {
+  .hs-contacts-request {
+    &__intro-copy h2 {
+      @include text(title);
+    }
+
+    &__form {
+      background: linear-gradient(118.385deg, $surface 37.742%, $light-line 86.906%);
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+
+    .hs-contacts-request {
+      &__intro,
+      &__form {
+        padding: 24px;
+      }
+
+      &__intro {
+        min-height: 390px;
+      }
+
+      &__intro-copy h2 {
+        font-size: 56px;
+        line-height: 0.9;
+      }
+
+      &__form {
+        background: linear-gradient(145.872deg, $surface 37.742%, $light-line 86.906%);
+      }
+
+      &__upload:not(:has([aria-invalid='true'])) {
+        display: none;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    .hs-contacts-request {
+      &__intro,
+      &__form {
+        padding: 40px;
+      }
+    }
+  }
+}

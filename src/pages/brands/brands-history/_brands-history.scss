@@ -1,0 +1,188 @@
+.hs-brands-history {
+  position: relative;
+  isolation: isolate;
+  background-color: $artwork-charcoal;
+  color: $white;
+
+  &__inner,
+  &__copy,
+  &__lead,
+  &__media,
+  &__stats {
+    display: grid;
+  }
+
+  &__inner,
+  &__media {
+    gap: 32px;
+  }
+
+  &__copy {
+    align-content: start;
+    gap: 16px;
+
+    .hs-brands__eyebrow {
+      color: inherit;
+    }
+  }
+
+  &__lead {
+    gap: 8px;
+
+    p {
+      font-weight: 500;
+    }
+  }
+
+  @include media-breakpoint-down(sm) {
+    &__lead .hs-accent {
+      display: block;
+    }
+  }
+
+  @include media-breakpoint-only(sm) {
+    &__copy {
+      min-height: 239px;
+    }
+  }
+
+  picture {
+    aspect-ratio: 358 / 212;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  &__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      position: relative;
+      display: grid;
+      align-content: start;
+      gap: 8px;
+      min-height: 110px;
+      padding: 16px;
+      border-radius: 8px;
+
+      &::before {
+        // Matches the radial stroke on Figma node 31:4560.
+        @include hs-card-outline;
+      }
+    }
+
+    strong {
+      @include text(subtitle);
+    }
+
+    span {
+      @include text(small);
+      line-height: 20px;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__copy {
+      gap: 32px;
+    }
+
+    &__media {
+      gap: 20px;
+    }
+
+    picture {
+      aspect-ratio: 1340 / 782;
+      border-radius: 12px;
+    }
+
+    &__stats {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 7px;
+
+      li {
+        padding: 24px;
+        border-radius: 16px;
+      }
+
+      strong {
+        font-size: 22px;
+        line-height: 0.9;
+      }
+
+      span {
+        @include metrics(map-get($type, body));
+        max-width: 126px;
+      }
+    }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__lead {
+      gap: 16px;
+
+      p {
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+    }
+
+    &__stats strong {
+      font-size: 32px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    min-height: 740px;
+    background: $ink url('../img/brands/history-backdrop.png') center / cover no-repeat;
+
+    &::after {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: url('../img/brands/history-mark.svg') calc(16.667vw + 74px) 36px / 813px 871px no-repeat;
+      pointer-events: none;
+      content: '';
+    }
+
+    &::before {
+      // Figma 31:4576 and 31:5094 rotate the same 1440 × 41 divider.
+      @include hs-section-edge(right bottom, max(100%, 1440px) 100%, $color: $white, $fragment: '#full');
+      inset: 0 0 auto;
+      height: 41px;
+      transform: rotate(180deg);
+    }
+
+    &__inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 670px);
+    }
+
+    &__copy {
+      grid-template-rows: auto auto 1fr;
+
+      .hs-accent {
+        display: block;
+      }
+
+      > p:last-child {
+        align-self: end;
+      }
+    }
+
+    &__stats {
+      grid-template-columns: minmax(0, 145fr) minmax(0, 154fr) minmax(0, 176fr) minmax(0, 174fr);
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__inner {
+      gap: 58px;
+    }
+
+    &__copy > p:last-child {
+      margin-bottom: 21px;
+    }
+  }
+}

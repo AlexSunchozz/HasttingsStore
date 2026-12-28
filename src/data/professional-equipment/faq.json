@@ -1,0 +1,6 @@
+[
+  {"key":"professional-plan","question":"Сколько стоит 3D-проект зала?","answer":"3D-проект зала для&nbsp;фитнес-клуба или&nbsp;спортивного объекта подготовим бесплатно. Чтобы&nbsp;оценить задачу, понадобится план помещения или&nbsp;его&nbsp;размеры и&nbsp;пожелания по&nbsp;оборудованию.","open":true},
+  {"key":"professional-delivery","question":"Как&nbsp;доставляете оборудование?","answer":"Условия доставки зависят от&nbsp;города и&nbsp;комплектации заказа. Подробности на&nbsp;странице <a href='/buyers/delivery'>«Доставка»</a>."},
+  {"key":"professional-warranty","question":"Есть&nbsp;ли&nbsp;у&nbsp;оборудования гарантия?","answer":"Да. Подробности на&nbsp;странице <a href='/buyers/warranty'>«Гарантия»</a>."},
+  {"key":"professional-split","question":"Можно&nbsp;ли&nbsp;оплатить заказ через&nbsp;Сплит?","answer":"Доступность сплита зависит от&nbsp;условий сервиса и&nbsp;выбранного товара. Уточните условия у&nbsp;эксперта."}
+]

@@ -1,0 +1,1292 @@
+.hs-home-gym {
+  --hs-home-gym-padding: 40px;
+  --hs-home-gym-gap: 32px;
+  --hs-home-gym-column-gap: 16px;
+  --hs-home-gym-radius: 8px;
+  --hs-home-gym-rail-extension: max(0px, (100cqi - 1440px) / 2);
+  --hs-home-gym-rail-gutter: calc(var(--hs-gutter) + var(--hs-home-gym-rail-extension));
+  container-type: inline-size;
+
+  p, dl, dd, ul, ol {
+    margin-block: 0;
+  }
+
+  :is(&__goal, &__step, &__layout-card, &__project, &__review) h3,
+  &__facts dt {
+    @include text(subtitle);
+    margin: 0;
+  }
+
+  :is(&__links, &__goals, &__steps, &__categories) {
+    padding-inline-start: 0;
+    list-style: none;
+  }
+
+  &__hero,
+  &__section--split,
+  &__section--expert,
+  &__benefits {
+    background-color: $artwork-charcoal;
+    color: $white;
+  }
+
+  &__hero {
+    position: relative;
+    isolation: isolate;
+
+    .hs-breadcrumbs {
+      background: $white;
+      color: $secondary-text;
+    }
+  }
+
+  &__hero-inner,
+  &__hero-copy,
+  &__facts,
+  &__inner,
+  &__heading,
+  &__heading-row {
+    display: grid;
+    min-width: 0;
+  }
+
+  &__hero-inner {
+    padding-block: 40px;
+    gap: 24px;
+  }
+
+  &__hero-copy {
+    gap: 8px;
+
+    h1 {
+      @include text(hero);
+      margin: 0;
+    }
+
+    p {
+      @include text(body);
+    }
+
+    .hs-button {
+      margin-top: 16px;
+    }
+  }
+
+  &__hero-photo img,
+  &__split-photo img,
+  &__goal > img,
+  &__layout-card > img,
+  &__project picture img,
+  &__expert-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  &__hero-photo img {
+    aspect-ratio: 358 / 224;
+    border-radius: var(--hs-home-gym-radius);
+  }
+
+  &__facts {
+    gap: 16px;
+
+    > div {
+      display: grid;
+      gap: 4px;
+    }
+
+    dd {
+      @include text(small);
+      line-height: 20px;
+    }
+  }
+
+  &__nav {
+    background: $surface;
+  }
+
+  &__links,
+  &__filters {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    > * { flex: none; }
+  }
+
+  &__links {
+    padding-block: 8px;
+  }
+
+  &__tag {
+    @include text(small);
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border: 1px solid $line;
+    border-radius: 8px;
+    line-height: 16px;
+    white-space: nowrap;
+
+    &:focus-visible {
+      outline-offset: -2px;
+    }
+
+    &[aria-pressed='true'] {
+      background: $ink;
+      border-color: $ink;
+      color: $white;
+    }
+  }
+
+  :is(h2[id], [id].hs-contacts-request) {
+    scroll-margin-top: 80px;
+  }
+
+  &__section {
+    padding-block: var(--hs-home-gym-padding);
+  }
+
+  &__inner {
+    gap: var(--hs-home-gym-gap);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__heading {
+    gap: 16px;
+  }
+
+  &__heading-row {
+    gap: 8px;
+
+    > * {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+  }
+
+  &__heading-line,
+  &__section--projects .hs-accent,
+  &__section--reviews .hs-accent {
+    display: block;
+  }
+
+  &__eyebrow {
+    @include text(small);
+    line-height: 20px;
+    color: $secondary-text;
+  }
+
+  &__description,
+  &__card-body > p,
+  &__step p {
+    @include text(body);
+    color: $secondary-text;
+  }
+
+  &__goals,
+  &__steps,
+  &__categories {
+    display: grid;
+    gap: var(--hs-home-gym-column-gap);
+  }
+
+  &__goal,
+  &__layout-card,
+  &__project {
+    display: flex;
+    height: auto;
+    min-width: 0;
+    flex-direction: column;
+    border-radius: var(--hs-home-gym-radius);
+    background: $surface;
+    overflow: hidden;
+  }
+
+  &__goal > img {
+    aspect-ratio: 358 / 210;
+  }
+
+  &__goal-link {
+    @include text(body);
+    justify-self: start;
+    margin-top: 8px;
+    color: $ink;
+    line-height: 1.24;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  &__goal .hs-home-gym__card-body {
+    width: min(100%, 358px);
+    row-gap: 8px;
+  }
+
+  &__card-body {
+    display: grid;
+    align-content: start;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+
+    .hs-button {
+      margin-top: 8px;
+    }
+  }
+
+  &__section--steps,
+  &__section--reviews,
+  &__section--products {
+    background: $surface;
+  }
+
+  &__steps {
+    gap: 8px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__step {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px;
+    border-radius: var(--hs-home-gym-radius);
+    background: $white;
+
+    > span {
+      @include text(medium);
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      background: $surface;
+      border-radius: 4px;
+    }
+
+    p { margin-top: 8px; }
+  }
+
+  &__layouts {
+    display: grid;
+    min-width: 0;
+    gap: 16px;
+  }
+
+  &__layout-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  &__filters .hs-home-gym__tag { min-height: 40px; }
+
+  &__rail {
+    width: calc(100% + 2 * var(--hs-home-gym-rail-gutter));
+    min-width: 0;
+    margin-inline: calc(-1 * var(--hs-home-gym-rail-gutter));
+    padding-inline: var(--hs-home-gym-rail-gutter);
+    column-gap: var(--hs-home-gym-column-gap);
+    overflow: clip;
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    &:not(.swiper-initialized) .swiper-wrapper {
+      gap: inherit;
+    }
+
+    &[hidden],
+    [hidden] { display: none; }
+  }
+
+  .hs-journal__rail {
+    width: calc(100% + 2 * var(--hs-home-gym-rail-extension));
+    margin-inline: calc(-1 * var(--hs-home-gym-rail-extension));
+    padding-inline: var(--hs-home-gym-rail-gutter);
+  }
+
+  &__layout-card,
+  &__review {
+    width: 310px;
+  }
+
+  &__layout-card > img {
+    width: calc(100% - 16px);
+    height: 202px;
+    margin: 8px 8px 0;
+    border-radius: var(--hs-home-gym-radius);
+  }
+
+  &__layout-card .hs-home-gym__card-body {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  &__layout-card .hs-home-gym__area {
+    @include text(price);
+    margin-top: 8px;
+    color: $ink;
+  }
+
+  &__layout-action {
+    @include text(small);
+    display: grid;
+    align-items: center;
+    gap: 16px;
+    line-height: 20px;
+    color: $secondary-text;
+  }
+
+  &__section--projects {
+    background: #fafafa;
+  }
+
+  &__rail--projects { column-gap: 12px; }
+
+  &__project {
+    width: 309px;
+
+    picture img {
+      height: 222px;
+      border-radius: var(--hs-home-gym-radius);
+    }
+
+    .hs-home-gym__card-body {
+      grid-template-rows: auto 1fr auto;
+      gap: 16px;
+    }
+
+    .hs-button { margin-top: 0; }
+  }
+
+  &__project-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 8px;
+
+    > div {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 4px;
+    }
+
+    dt { @include text(caption); }
+    dd { @include text(price); }
+  }
+
+  &__review {
+    display: grid;
+    align-content: start;
+    gap: 16px;
+    height: auto;
+  }
+
+  &__review-media {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 310 / 208;
+    border-radius: var(--hs-home-gym-radius);
+    object-fit: cover;
+    overflow: hidden;
+
+    > img:first-child {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__play {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: $brand;
+    transform: translate(-50%, -50%);
+
+    &::after {
+      width: 10.3923px;
+      height: 9px;
+      background: url('../img/brands/play.svg') center / contain no-repeat;
+      transform: rotate(90deg);
+      content: '';
+    }
+  }
+
+  &__section--split {
+    padding-bottom: 0;
+  }
+
+  &__split-copy,
+  &__split-action,
+  &__expert-copy {
+    display: grid;
+    align-content: start;
+    min-width: 0;
+    gap: 8px;
+    @include text(body);
+
+    .hs-home-gym__eyebrow { color: inherit; }
+  }
+
+  &__split-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+
+  }
+
+  // The shared Split artwork includes the shadow around the 56px mark.
+  &__split-logo {
+    flex: none;
+    width: 32px;
+    aspect-ratio: 1;
+    background: url('../img/home-gym/split-logo.svg')
+      calc(83.9336 / (201 - 56) * 100%) calc(71.9922 / (208 - 56) * 100%) /
+      calc(201 / 56 * 100%) calc(208 / 56 * 100%) no-repeat;
+  }
+
+  &__split-action {
+    @include text(caption);
+    margin-top: 24px;
+    gap: 16px;
+  }
+
+  &__split-photo {
+    display: block;
+    width: min(100%, 358px);
+    justify-self: center;
+
+    img {
+      aspect-ratio: 2;
+      border-radius: var(--hs-home-gym-radius);
+    }
+  }
+
+  &__products {
+    .hs-product-card {
+      background: $white;
+    }
+
+    .hs-product-card__media {
+      background: $surface;
+    }
+
+    .hs-product-card__actions .hs-button {
+      font-size: 16px;
+    }
+  }
+
+  &__categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  &__category {
+    @include text(product);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    gap: 16px;
+    padding: 8px;
+    background: $surface;
+    border-radius: var(--hs-home-gym-radius);
+  }
+
+  &__category-item--additional { grid-column: 1 / -1; }
+
+  &__category-item--treadmills .hs-home-gym__category span { max-width: 122px; }
+  &__category-item--rowing-machines .hs-home-gym__category span { max-width: 135px; }
+  &__category-item--cardio .hs-home-gym__category span { max-width: 133px; }
+
+  &__benefits {
+    padding-block: 40px;
+    ul, li { display: grid; gap: 24px; }
+
+    li {
+      grid-template-columns: 30px minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    h3 {
+      @include text(medium);
+      font-size: 18px;
+      line-height: 1.1;
+    }
+
+    p {
+      @include text(small);
+      margin-top: 8px;
+      line-height: 20px;
+    }
+
+    img { filter: none; }
+  }
+
+  .hs-contacts-showroom {
+    padding-block: var(--hs-home-gym-padding);
+
+    &::after { content: none; }
+
+    &__content { gap: 24px; }
+
+    &__intro { margin-bottom: 0; }
+
+    &__address { letter-spacing: 0; }
+
+    &__hours { @include text(small); }
+    &__hours span { display: block; }
+
+    &__actions { margin-top: 8px; }
+
+    &__map {
+      background: $light-line url('../img/buyers/showroom-map.png') center / cover no-repeat;
+    }
+
+    &__call {
+      display: grid;
+      gap: 8px;
+
+      > a {
+        @include text(medium);
+        justify-self: start;
+        font-size: 24px;
+        text-decoration: underline;
+        color: $ink;
+      }
+
+      > p { @include text(small); }
+    }
+  }
+
+  &__section--expert {
+    background-position: center;
+    background-size: cover;
+
+    @include media-breakpoint-down(md) {
+      position: relative;
+      isolation: isolate;
+    }
+  }
+
+  &__expert-background {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    contain: paint;
+    pointer-events: none;
+
+    // Figma 38:15344 и 38:14609: размытие слоя мобильного фона.
+    &::before {
+      position: absolute;
+      inset: 50% auto auto 50%;
+      width: 776px;
+      height: max(100%, 439px);
+      background:
+        linear-gradient(rgba($artwork-black, 0.55), rgba($artwork-black, 0.55)),
+        url('../img/home-gym/expert-background.png') center / cover no-repeat;
+      filter: blur(38px);
+      transform: translate(-50%, -50%);
+      content: '';
+    }
+  }
+
+  &__expert-copy {
+    gap: 24px;
+
+    .hs-button {
+      background: $white;
+      color: $ink;
+      padding-inline: 16px;
+    }
+  }
+
+  &__expert-profile {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    @include text(small);
+    line-height: 20px;
+
+    img {
+      flex: none;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    h2 {
+      @include text(subtitle);
+      margin: 8px 0 4px;
+    }
+
+    p + p { margin-top: 4px; }
+  }
+
+  .hs-contacts-request__author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    img {
+      flex: none;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+
+  .hs-article-faq__contact h3 {
+    @include text(title);
+  }
+
+  .hs-article-faq__channels {
+    gap: 8px;
+  }
+
+  .hs-contacts-request__author p + p {
+    @include text(small);
+    margin-top: 4px;
+  }
+
+  @include media-breakpoint-down(md) {
+    &__links { max-width: 358px; }
+    &__product--extra { display: none; }
+    &__section--steps .hs-accent { display: block; }
+    &__products .hs-product-card__media { height: 108px; }
+    &__products .hs-product-card { min-height: 344px; }
+
+    .hs-article-faq__layout { gap: 32px; }
+    .hs-article-faq__toggle { min-height: 24px; }
+    .hs-article-faq__question:first-child .hs-article-faq__toggle {
+      position: relative;
+      padding-inline-end: max(28px, calc(100% - 298px));
+
+      &::after { position: absolute; inset-inline-end: 0; }
+    }
+    .hs-contacts-request__form textarea.form-control { min-height: 86px; }
+    .hs-contacts-request__intro-copy h2 { text-wrap: initial; }
+    .hs-contacts-showroom .hs-title { max-width: 358px; }
+    .hs-contacts-showroom__eyebrow { line-height: 20px; }
+    .hs-contacts-showroom__address { font-size: 14px; }
+    &__benefit-line { display: block; }
+
+    :is(&__hero-copy, &__card-body, &__layout-action, &__split-action, &__expert-copy) .hs-button {
+      width: 100%;
+    }
+  }
+
+  @include media-breakpoint-down(sm) {
+    &__request-line { display: block; }
+  }
+
+  @include media-breakpoint-up(md) {
+    --hs-home-gym-radius: 16px;
+
+    &__hero {
+      // The tablet header occupies the top of the 700px reference hero.
+      min-height: 653px;
+
+      .hs-breadcrumbs {
+        padding-block: 61px 0;
+        background: transparent;
+        color: $white;
+      }
+
+      .hs-breadcrumbs [aria-current='page'] { color: inherit; }
+    }
+
+    &__hero-inner {
+      padding-block: 64px 40px;
+      gap: 21px;
+    }
+
+    &__hero-copy {
+      align-items: start;
+      justify-items: start;
+      gap: 12px;
+      grid-template-columns: minmax(0, 1fr);
+
+      p {
+        @include text(copy);
+        font-size: 20px;
+      }
+
+      .hs-button { margin-top: 12px; }
+    }
+
+    &__hero-photo {
+      position: absolute;
+      z-index: -1;
+      inset: -47px 0 0;
+      overflow: clip;
+
+      img {
+        min-width: 1440px;
+        height: 100%;
+        border-radius: 0;
+        object-position: left center;
+      }
+    }
+
+    &__facts {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      justify-self: end;
+      width: 100%;
+
+      > div {
+        align-content: start;
+        padding: 24px;
+        gap: 8px;
+        border-radius: var(--hs-home-gym-radius);
+        background: $white;
+        color: $ink;
+      }
+
+      dt { @include text(h4); }
+      dd { @include text(body); color: $secondary-text; }
+    }
+
+    &__fact-line { display: block; }
+
+    &__nav {
+      background: $ink;
+      color: $white;
+    }
+
+    &__links {
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-block: 16px;
+
+      .hs-home-gym__tag {
+        @include text(body);
+        padding-block: 11px;
+      }
+
+      .hs-home-gym__tag--featured {
+        background: $brand;
+        border-color: $brand;
+        color: $ink;
+      }
+    }
+
+    &__heading { gap: 32px; }
+    &__eyebrow { line-height: 1.3; }
+    &__description { letter-spacing: -0.02em; }
+
+    &__goals {
+      grid-auto-flow: column;
+      grid-auto-columns: 256px;
+      margin-inline: calc(-1 * var(--hs-home-gym-rail-gutter));
+      padding-inline: var(--hs-home-gym-rail-gutter);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    &__goal > img { aspect-ratio: 256 / 190; }
+
+    &__card-body {
+      padding: 24px;
+
+      .hs-button { margin-top: auto; }
+    }
+
+    &__goal .hs-home-gym__card-body {
+      min-height: 271px;
+      grid-template-rows: auto 1fr auto;
+      gap: 16px;
+    }
+
+    &__goal h3, &__step h3, &__layout-card h3 { @include text(h4); }
+    &__goal-link { margin-top: 0; }
+
+    &__steps {
+      gap: 20px var(--hs-home-gym-column-gap);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__step {
+      padding: 24px;
+      gap: 24px;
+
+      &:first-child { gap: 64px; }
+      p { margin-top: 16px; }
+    }
+
+    &__step-line { display: block; }
+    &__filters .hs-home-gym__tag { min-height: 34px; }
+    &__layouts { gap: 24px; }
+
+    &__layout-card {
+      width: 340px;
+      align-self: flex-start;
+      min-height: 464px;
+
+      > img { height: 263px; }
+
+      .hs-home-gym__card-body {
+        gap: 16px;
+        padding: 24px 16px 8px;
+      }
+
+      .hs-home-gym__area {
+        justify-self: start;
+        margin-top: 0;
+        padding: 8px 16px;
+        border-radius: 8px;
+        background: $white;
+        font-size: 20px;
+        line-height: 26px;
+      }
+    }
+
+    &__rail--projects {
+      column-gap: var(--hs-home-gym-column-gap);
+    }
+
+    &__project {
+      width: calc((100% - var(--hs-home-gym-column-gap)) / 2);
+      padding: 8px;
+
+      h3 { @include text(h4); }
+      picture img {
+        height: 263px;
+        border-radius: var(--hs-home-gym-radius);
+      }
+
+      .hs-home-gym__card-body { padding: 24px 8px 0; }
+    }
+
+    &__project-facts {
+      row-gap: 8px;
+
+      > div {
+        padding: 8px 16px;
+        border-radius: 8px;
+        background: $white;
+      }
+
+      dt { @include text(small); }
+      dd { font-size: 20px; line-height: 26px; }
+    }
+
+    &__review {
+      width: 221px;
+      gap: 16px;
+
+      h3 { @include text(product); line-height: 0.9; }
+    }
+
+    &__review-media { aspect-ratio: 325 / 296; }
+
+    &__layout-action {
+      grid-template-columns: minmax(0, 337px) auto;
+      justify-content: space-between;
+      line-height: 1.3;
+    }
+
+    &__split-photo {
+      width: 100%;
+      max-width: none;
+
+      img {
+        aspect-ratio: 768 / 530;
+        border-radius: 0;
+      }
+    }
+
+    &__split-action .hs-button,
+    &__expert-copy .hs-button,
+    &__hero-copy .hs-button { justify-self: start; }
+
+    &__split-copy {
+      gap: 16px;
+
+      > p:not(.hs-home-gym__eyebrow) { max-width: 552px; }
+    }
+
+    &__split-title { margin-top: 16px; }
+    &__split-logo { width: 56px; }
+    &__split-action {
+      margin-top: 24px;
+
+      p { max-width: 552px; }
+    }
+
+    &__products {
+      .hs-product-card { min-height: 459px; }
+
+      .hs-product-card__media {
+        height: 225px;
+        object-fit: contain;
+      }
+    }
+
+    &__categories {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    &__category {
+      @include text(product);
+      line-height: 0.9;
+      min-height: 120px;
+      padding: 24px;
+    }
+
+    :is(&__category-item--exercise-bikes, &__category-item--rowing-machines) .hs-home-gym__category { min-height: 128px; }
+    &__category-item .hs-home-gym__category span { max-width: none; }
+
+    &__benefits {
+      padding-block: 32px;
+
+      ul { gap: 20px; }
+
+      li {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+      }
+
+      p { @include text(body); }
+      h3 { font-size: 16px; line-height: 1.3; }
+    }
+
+    &__section--expert {
+      background-image: url('../img/home-gym/expert-desktop.png');
+    }
+
+    &__expert-profile {
+      gap: 32px;
+
+      img { width: 148px; height: 148px; }
+      h2 { margin-top: 24px; font-size: 56px; line-height: 0.9; }
+    }
+
+    &__expert-copy {
+      gap: 24px;
+
+      .hs-button {
+        margin-top: 8px;
+        padding-inline: 25px;
+      }
+    }
+
+    .hs-contacts-showroom__media :is(.hs-contacts-showroom__map, .hs-contacts-showroom__photo) {
+      height: 567px;
+    }
+
+    .hs-contacts-showroom__layout { gap: 24px; }
+    .hs-contacts-showroom__content { gap: 24px; }
+    .hs-contacts-showroom__description { font-size: 16px; letter-spacing: -0.02em; }
+    .hs-contacts-showroom__hours { display: none; }
+    .hs-contacts-showroom__address img { width: 24px; height: 24px; }
+    .hs-contacts-showroom__actions { margin-top: 8px; }
+
+    .hs-journal .hs-title,
+    .hs-article-faq .hs-title { font-size: 48px; }
+
+    .hs-article-faq__layout { gap: 24px; }
+    .hs-article-faq__contact h3 { font-size: 56px; line-height: 0.9; }
+    .hs-article-faq__channels > a { font-size: 16px; }
+  }
+
+  @include media-breakpoint-only(md) {
+    &__facts > div:first-child {
+      padding-inline-end: 7px;
+
+      dt { max-width: 192px; }
+    }
+    &__step:nth-child(n + 3) { gap: 20px; }
+    .hs-contacts-showroom__media { grid-template-columns: minmax(0, 1fr); }
+    .hs-article-faq__contact .hs-home-gym__heading-line { display: inline; }
+    &__review h3 { max-width: 200px; }
+    &__section--reviews .hs-accent { display: inline; }
+    &__review-line { display: block; }
+
+    &__section--split .hs-home-gym__inner { gap: 0; }
+    &__split-copy > p:not(.hs-home-gym__eyebrow) { max-width: none; }
+    &__split-photo {
+      width: calc(100% + 2 * var(--hs-gutter));
+      margin-top: -22px;
+    }
+  }
+
+  @include media-breakpoint-only(sm) {
+    &__category-item--cardio .hs-home-gym__category { gap: 0; }
+    &__expert-copy > p { max-width: 466px; }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hs-home-gym-padding: 64px;
+    --hs-home-gym-column-gap: 20px;
+
+    &__hero-inner { gap: 32px; }
+    &__facts { grid-template-columns: minmax(0, 265px) repeat(2, minmax(0, 1fr)); }
+
+    &__heading-row {
+      row-gap: 16px;
+    }
+
+    &__heading-row:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
+    &__heading-row .hs-title { text-wrap: wrap; }
+
+    &__goal h3,
+    &__step h3,
+    &__layout-card h3,
+    &__project h3,
+    &__review h3 {
+      @include text(h4);
+    }
+
+    &__description { font-size: 18px; }
+    &__layout-card { width: 360px; min-height: 435px; }
+    &__layout-card .hs-home-gym__card-body { min-height: 156px; }
+    &__review { gap: 24px; }
+    &__review h3 { max-width: 277px; }
+    &__section--reviews .hs-title { max-width: 590px; }
+
+    &__section--split {
+      position: relative;
+      overflow: clip;
+
+      .hs-home-gym__inner {
+        display: block;
+      }
+    }
+
+    &__split-copy {
+      max-width: 552px;
+      padding-bottom: var(--hs-home-gym-padding);
+    }
+
+    &__split-action { margin-top: 24px; }
+
+    &__split-photo {
+      position: absolute;
+      inset: 0 auto 0 calc(max(40px, (100% - 1360px) / 2) + 596px);
+      width: 764px;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    &__section--products { --hs-home-gym-gap: 64px; }
+
+    &__categories { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; }
+    &__category-item { grid-column: span 6; }
+    &__category {
+      @include text(h4);
+      min-height: 137px;
+      gap: 24px;
+    }
+
+    :is(&__category-item--exercise-bikes, &__category-item--rowing-machines) .hs-home-gym__category { min-height: 137px; }
+
+    :is(&__category-item--home-strength, &__category-item--accessories, &__category-item--cardio) {
+      grid-column: span 4;
+
+      .hs-home-gym__category { min-height: 166px; }
+    }
+
+    &__category-item--home-strength .hs-home-gym__category span { max-width: 231px; }
+    &__category-item--cardio .hs-home-gym__category span { max-width: 197px; }
+
+    .hs-contacts-showroom__description { font-size: 18px; }
+    .hs-contacts-showroom__call > p { max-width: 215px; }
+    .hs-contacts-showroom__actions { margin-top: 14px; }
+    .hs-journal .hs-title,
+    .hs-article-faq .hs-title { font-size: 64px; }
+
+    .hs-article-faq__inner { gap: 32px; }
+    .hs-article-faq__layout { gap: 20px; }
+    .hs-article-faq__contact {
+      align-self: start;
+      grid-template-rows: auto;
+    }
+  }
+
+  @include media-breakpoint-only(lg) {
+    :is(&__category-item--home-strength, &__category-item--accessories, &__category-item--cardio, &__category-item--functional-training, &__category-item--rehab-cardio) {
+      padding-top: 12px;
+    }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hs-home-gym-padding: 100px;
+    --hs-home-gym-gap: 64px;
+
+    &__hero {
+      min-height: 700px;
+
+      .hs-breadcrumbs { padding-top: 108px; }
+    }
+
+    &__hero-photo { inset-block-start: 0; }
+
+    &__hero-inner {
+      padding-block-start: 64px;
+      gap: 0;
+    }
+
+    &__hero-copy { max-width: 615px; }
+    dl.hs-home-gym__facts {
+      grid-template-columns: minmax(0, 265fr) minmax(0, 143fr) minmax(0, 214fr);
+      width: min(100%, 638px);
+      margin-top: -16px;
+    }
+
+    &__links { flex-wrap: nowrap; }
+
+    &__heading-row {
+      grid-template-columns: minmax(0, 785px) minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    :is(&__section--goals, &__section--layouts) .hs-home-gym__heading-row {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 466px);
+      gap: 24px;
+    }
+
+    &__section--goals .hs-title { max-width: 630px; }
+    &__section--steps .hs-accent { display: block; }
+
+    &__steps {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    &__section--goals,
+    &__section--steps,
+    &__section--layouts,
+    &__section--projects,
+    &__section--products {
+      position: relative;
+
+      &::after {
+        @include hs-section-edge(left bottom, max(100%, 1440px) 100%, $color: var(--hs-home-gym-edge));
+        inset: auto 0 0;
+        height: 41px;
+      }
+    }
+
+    &__section--goals,
+    &__section--projects { --hs-home-gym-edge: #{$surface}; }
+    &__section--steps,
+    &__section--products { --hs-home-gym-edge: #{$white}; }
+    &__section--layouts { --hs-home-gym-edge: #fafafa; }
+
+    &__section--projects {
+      isolation: isolate;
+      overflow: clip;
+
+      // Figma 38:11009: the same dial artwork as the gym design section.
+      &::before {
+        position: absolute;
+        z-index: -1;
+        inset: 202.00048828125px auto auto calc(max(0px, (100% - 1440px) / 2) + 960px);
+        width: 700.857421875px;
+        aspect-ratio: 1;
+        background: url('../img/special-offers/dial-blurred.png') center / contain no-repeat;
+        pointer-events: none;
+        content: '';
+      }
+    }
+
+    &__project { min-height: 548px; }
+    &__review {
+      width: calc((100% - 3 * var(--hs-home-gym-column-gap)) / 4);
+    }
+
+    &__categories {
+      gap: 32px 20px;
+    }
+
+    &__category-item { grid-column: span 3; }
+    :is(&__category-item--home-strength, &__category-item--accessories, &__category-item--cardio) { grid-column: span 4; }
+    .hs-home-gym__category-item .hs-home-gym__category { min-height: 166px; }
+    &__category-item--treadmills .hs-home-gym__category span { max-width: 186px; }
+    &__category-item--rowing-machines .hs-home-gym__category span { max-width: 187px; }
+
+    &__benefits ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    &__benefit-line { display: block; }
+
+    .hs-contacts-showroom {
+      &__layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 796px);
+        align-items: center;
+        gap: 24px;
+      }
+    }
+
+    &__section--expert .hs-home-gym__inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 670px);
+      gap: 24px;
+      align-items: end;
+    }
+
+    &__expert-profile { align-items: center; }
+    &__expert-copy > p { @include text(copy); line-height: 1.4; }
+
+    &__expert-gallery {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+
+      img { aspect-ratio: 325 / 422; border-radius: 16px; }
+      img:first-child { margin-top: 65px; }
+    }
+
+    .hs-article-faq__inner { gap: 64px; }
+  }
+
+  @include media-breakpoint-only(xl) {
+    .hs-contacts-showroom__description { text-wrap: wrap; }
+    .hs-contacts-showroom__layout { align-items: start; }
+    &__expert-profile { min-height: 216px; }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    :is(&__section--goals, &__section--layouts) .hs-home-gym__heading-row {
+      grid-template-columns: minmax(0, 785px) minmax(0, 466px);
+      gap: 20px;
+    }
+
+    &__section--goals .hs-title { max-width: 513px; }
+    &__layout-card { width: 440px; }
+    .hs-contacts-showroom__layout { gap: 38px; }
+    .hs-contacts-showroom__call > p { max-width: 343px; }
+
+    &__section--expert .hs-home-gym__inner {
+      gap: 135px;
+      align-items: center;
+    }
+
+    .hs-contacts-request { align-items: start; }
+    .hs-contacts-request__intro {
+      min-height: 474px;
+      grid-template-rows: auto auto 1fr;
+    }
+    .hs-contacts-request__intro-copy h2 { max-width: 532px; }
+    .hs-contacts-request__author { align-self: end; }
+    &__request-line { display: block; }
+  }
+}

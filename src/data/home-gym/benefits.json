@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "badge",
+    "title": "Тест-драйв в&nbsp;шоуруме",
+    "copy": "Приезжайте и&nbsp;проверьте, как&nbsp;тренажёр ощущается в&nbsp;работе. Москва, Кировоградская, 11&nbsp;к1."
+  },
+  {
+    "icon": "delivery",
+    "title": "Бесплатная доставка по&nbsp;Москве",
+    "copy": "Доставим собственным транспортом. <span class='hs-home-gym__benefit-line'>Условия и&nbsp;дату согласуем при&nbsp;оформлении заказа.</span>"
+  },
+  {
+    "icon": "shield",
+    "title": "Цена ниже маркетплейсов",
+    "copy": "Покупайте напрямую <span class='hs-home-gym__benefit-line'>в&nbsp;официальном магазине Hasttings.</span>"
+  }
+]

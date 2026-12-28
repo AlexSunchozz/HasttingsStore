@@ -1,0 +1,17 @@
+<article class="hs-spirit-services__card@@if (!context.brands) { hs-spirit-services__card--design}">
+  <div class="hs-spirit-services__intro">
+    <p class="hs-spirit-services__label">@@if (context.brands) {Бесплатно}@@if (!context.brands) {Оснащение залов}</p>
+    <div class="hs-spirit-services__summary">
+      @@if (context.brands) {
+        <h3 class="hs-title">Спроектируем зал в&nbsp;3D</h3>
+        <p>Подготовим бесплатный 3D-проект будущего зала. Продумаем расстановку и&nbsp;подберём оборудование с&nbsp;учётом площади помещения, задач и&nbsp;бюджета.</p>
+        <p class="hs-brands__eyebrow">Для&nbsp;проекта расскажите о&nbsp;помещении и&nbsp;тренировках</p>
+      }
+      @@if (!context.brands) {
+        <h2 class="hs-title">Подберем оборудование <span class="hs-accent">и&nbsp;покажем расстановку</span></h2>
+        <p>Для домашнего или профессионального зала подготовим бесплатный 3D-проект с&nbsp;учетом площади, задач и&nbsp;бюджета.</p>
+      }
+    </div>
+  </div>
+  <button class="hs-button@@if (context.brands) { hs-brands__dark-button}" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Заказать 3D-проект</button>
+</article>
