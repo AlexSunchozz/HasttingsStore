@@ -6,10 +6,19 @@
     </a>
   }
   @@if (!context.videoUrl) {
-    <div class="hs-home-gym__review-media">
+    @@if (context.id) {
+    <button class="hs-plain hs-home-gym__review-media" type="button" data-bs-toggle="modal" data-bs-target="#@@id" aria-haspopup="dialog" aria-controls="@@id" aria-label="Смотреть видеоотзыв: @@title">
+    }
+    @@if (!context.id) {<div class="hs-home-gym__review-media">}
       <img src="@@root/img/home-gym/@@poster" width="310" height="208" alt="" loading="lazy" />
+    @@if (context.id) {
+      @@include('ui/video-play/video-play.html')
+    </button>
+    }
+    @@if (!context.id) {
       @@include('ui/video-play/video-play.html',{"label":"Видео пока недоступно"})
     </div>
+    }
   }
   <h3>@@title</h3>
 </article>

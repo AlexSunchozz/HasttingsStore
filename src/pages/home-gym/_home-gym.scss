@@ -1060,6 +1060,16 @@
 
     &__section--products { --hs-home-gym-gap: 64px; }
 
+    // Figma 38:10368, 38:11513, 38:12498: four fluid columns on desktop.
+    &__products {
+      --hs-catalog-columns: 4;
+
+      .hs-product-card__buy {
+        flex: 1;
+        width: auto;
+      }
+    }
+
     &__categories { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; }
     &__category-item { grid-column: span 6; }
     &__category {

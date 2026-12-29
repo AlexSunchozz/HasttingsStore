@@ -25,5 +25,6 @@
   @@include('pages/blog/article-faq/article-faq.html',{"homeGym":true})
   @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"home-gym","requestId":"home-gym-request","requestType":"equipment-selection","fieldId":"home-gym-request","title":"Расскажите, какой <span class='hs-home-gym__request-line'>зал <span class='hs-accent'>нужно оборудовать</span></span>","submitLabel":"Отправить заявку Андрею","commentLabel":"Задача и&nbsp;пожелания","commentPlaceholder":"Площадь помещения, цели тренировок, желаемое оборудование","uploadLabel":"План или&nbsp;фотографии помещения","singleConsent":""})
 </main>
+@@loop('ui/video-modal/video-modal.html','data/home-gym/reviews.json')
 @@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
 @@include('layout/scripts.html')
