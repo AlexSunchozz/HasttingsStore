@@ -139,6 +139,7 @@
     padding: 8px 16px;
     border: 1px solid $line;
     border-radius: 8px;
+    color: $ink;
     line-height: 16px;
     white-space: nowrap;
 
@@ -738,7 +739,6 @@
 
     &__nav {
       background: $ink;
-      color: $white;
     }
 
     &__links {
@@ -749,6 +749,7 @@
       .hs-home-gym__tag {
         @include text(body);
         padding-block: 11px;
+        color: $white;
       }
     }
 
