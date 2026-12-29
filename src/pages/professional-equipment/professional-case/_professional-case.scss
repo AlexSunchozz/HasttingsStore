@@ -1,0 +1,417 @@
+[data-hs-case-card] { cursor: pointer; }
+
+.hs-professional-case {
+  // The desktop dialog scrolls inside its white panel, below the viewport-level close control.
+  --bs-modal-border-width: 0;
+  --bs-modal-border-radius: 16px;
+  --bs-modal-bg: #{$white};
+  --hs-case-surface: #{$surface};
+
+  &__body {
+    padding: 0 16px 24px;
+    overscroll-behavior: contain;
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-areas: 'header' 'gallery' 'details' 'equipment';
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+
+    &:has(> .hs-professional-case__gallery[hidden]) {
+      grid-template-areas: 'header' 'details' 'equipment';
+    }
+  }
+
+  &__story { display: contents; }
+
+  &__header {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    grid-area: header;
+    margin-inline: -16px;
+    padding: 16px 56px 4px;
+    background: $white;
+    text-align: center;
+  }
+
+  &__title {
+    @include metrics(map-get($type, subtitle));
+    margin: 0;
+  }
+
+  &__close {
+    position: absolute;
+    inset: 16px 16px auto auto;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    background: none;
+    color: $ink;
+
+    &::before {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: currentColor;
+      mask: url('../img/header/close.svg') center / contain no-repeat;
+      content: '';
+    }
+  }
+
+  &__gallery {
+    grid-area: gallery;
+    column-gap: 12px;
+    min-width: 0;
+    margin-inline: -16px;
+
+    &[hidden] { display: none; }
+
+    .swiper-slide {
+      width: 312px;
+      aspect-ratio: 312 / 219;
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 8px;
+        object-fit: cover;
+        object-position: center;
+      }
+    }
+
+    .hs-professional-case__dots { display: none; }
+  }
+
+  &__details {
+    grid-area: details;
+    display: grid;
+    gap: 24px;
+    min-width: 0;
+  }
+
+  &__lead,
+  &__copy {
+    @include text(body);
+    margin: 0;
+    color: $secondary-text;
+  }
+
+  &__facts {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    align-items: stretch;
+    gap: 8px;
+    margin: 0;
+
+    > div {
+      display: flex;
+      flex-direction: column-reverse;
+      justify-content: space-between;
+      grid-column: span 2;
+      gap: 4px;
+      padding: 8px;
+      border-radius: 8px;
+      background: var(--hs-case-surface);
+    }
+
+    > :nth-child(n + 4) { grid-column: span 3; }
+
+    dt {
+      @include text(small);
+      color: $secondary-text;
+    }
+
+    dd {
+      @include text(medium);
+      margin: 0;
+      font-size: 18px;
+    }
+  }
+
+  &__section {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+
+    h3 {
+      @include text(medium);
+      margin: 0;
+    }
+  }
+
+  &__steps {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: $secondary-text;
+    @include text(medium);
+    line-height: 20px;
+
+    li {
+      display: flex;
+      gap: 4px;
+
+      &::before {
+        flex: 0 0 20px;
+        height: 20px;
+        background: url('../img/about/check.svg') center / contain no-repeat;
+        content: '';
+      }
+    }
+  }
+
+  &__action {
+    @include text(body);
+    padding-block: 8px;
+    min-height: 40px;
+  }
+
+  &__equipment {
+    grid-area: equipment;
+    align-content: start;
+    margin-top: 16px;
+  }
+
+  &__equipment-list,
+  &__products {
+    display: grid;
+    gap: 8px;
+  }
+
+  &__category {
+    border-radius: 8px;
+    background: var(--hs-case-surface);
+
+    &--summary {
+      display: grid;
+      gap: 4px;
+      padding: 16px;
+    }
+  }
+
+  &__category-label {
+    display: grid;
+    grid-template-columns: 1fr 18px;
+    align-items: center;
+    gap: 4px;
+    padding: 16px;
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+
+    &::after {
+      grid-area: 1 / 2 / span 2;
+      width: 18px;
+      height: 18px;
+      background: currentColor;
+      mask: url('../img/catalog-toolbar/chevron.svg') center / auto no-repeat;
+      transform: rotate(90deg);
+      content: '';
+    }
+
+    [open] > &::after { transform: rotate(-90deg); }
+  }
+
+  &__category-name { @include text(medium); }
+
+  &__note {
+    @include text(small);
+    color: $secondary-text;
+  }
+
+  &__products {
+    padding: 0 16px 16px;
+    margin: 0;
+    list-style: none;
+  }
+
+  &__product {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-radius: 4px;
+    padding: 8px;
+    background: $white;
+
+    img {
+      flex: none;
+      width: 56px;
+      height: 56px;
+      padding: 2px 0 3px 5px;
+      border-radius: 8px;
+      background: var(--hs-case-surface);
+      object-fit: contain;
+    }
+  }
+
+  &__product-copy {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  &__product-name {
+    @include text(medium);
+    font-size: 14px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  &__total {
+    @include text(medium);
+    margin: 0;
+  }
+
+  @include media-breakpoint-up(lg) {
+    --bs-modal-width: calc(100% - #{48px});
+    --bs-modal-margin: 56px;
+    --hs-case-story-width: calc((100% - #{40px}) / 2);
+    background: $ink;
+
+    &__body { padding: 40px; }
+
+    &__layout {
+      grid-template-areas: 'gallery story' 'equipment story';
+      grid-template-columns: minmax(0, 1fr) minmax(0, var(--hs-case-story-width));
+      grid-template-rows: auto 1fr;
+      gap: 24px 40px;
+
+      &:has(> .hs-professional-case__gallery[hidden]) {
+        grid-template-areas: 'equipment story';
+        grid-template-rows: auto;
+      }
+    }
+
+    &__story {
+      grid-area: story;
+      display: grid;
+      align-content: start;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    &__header {
+      position: static;
+      grid-area: auto;
+      margin: 0;
+      padding: 0;
+      text-align: start;
+    }
+
+    &__title {
+      font-size: 56px;
+      line-height: 0.9;
+    }
+
+    &__close {
+      position: fixed;
+      inset: 32px 24px auto auto;
+      color: $white;
+
+      &::before { mask-size: 28px; }
+    }
+
+    &__gallery {
+      align-self: start;
+      column-gap: 0;
+      margin-inline: 0;
+      border-radius: 8px;
+
+      .swiper-slide {
+        width: 100%;
+        aspect-ratio: 519 / 453;
+      }
+
+      .hs-professional-case__dots:not(.swiper-pagination-lock) {
+        position: absolute;
+        inset: calc(100% * 421 / 453) 0 auto;
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        pointer-events: none;
+
+        .swiper-pagination-bullet {
+          width: 16px;
+          height: 16px;
+          border-radius: 50%;
+          background: $light-line;
+          cursor: pointer;
+          pointer-events: auto;
+        }
+
+        .swiper-pagination-bullet-active { background: $brand; }
+      }
+    }
+
+    &__details { grid-area: auto; }
+
+    &__lead,
+    &__copy { max-width: 466px; }
+
+    &__lead {
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      white-space: pre-line;
+    }
+
+    &__facts {
+      > div { padding-inline: 16px; }
+
+      dd { font-size: 20px; }
+    }
+
+    &__section { gap: 16px; }
+
+    &__steps {
+      line-height: normal;
+      letter-spacing: -0.02em;
+      white-space: pre-line;
+
+      li {
+        align-items: center;
+        gap: 8px;
+
+        &::before {
+          flex-basis: 24px;
+          height: 24px;
+          align-self: flex-start;
+        }
+      }
+    }
+
+    &__equipment { margin-top: 0; }
+
+    &__category-name {
+      font-size: 20px;
+    }
+
+    &__product-name { font-size: 18px; }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --bs-modal-width: 992px;
+    --bs-modal-margin: 48px;
+    --hs-case-story-width: 491px;
+
+    &__close { right: 32px; }
+    &__steps li::before { align-self: auto; }
+  }
+
+  @include media-breakpoint-between(xl, xxl) {
+    // The 1200 px mockup lets the model name use the equipment band's right padding.
+    &__product { padding-inline-end: 0; }
+    &__product-copy { margin-inline-end: -16px; }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    --bs-modal-width: 1130px;
+  }
+}

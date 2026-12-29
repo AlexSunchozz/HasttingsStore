@@ -9,8 +9,11 @@ html {
     font-size: calc(100vw / 120);
   }
 }
-body {
-  overflow-wrap: anywhere;
+body,
+textarea {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
 }
 .hs-page .btn-close {
   --bs-btn-close-opacity: 1;

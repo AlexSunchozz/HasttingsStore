@@ -1,11 +1,27 @@
-<article class="hs-article-card hs-article-card--@@photo @@if (context.variant) {hs-article-card--@@variant} d-flex flex-column">
+<article class="hs-article-card hs-article-card--@@photo @@if (context.variant) {hs-article-card--@@variant}@@if (!context.preview) { d-flex flex-column}">
   <div class="hs-article-card__media">
+    @@if (context.preview) {
+    <img src="@@root/img/@@image" width="342" height="216" alt="@@alt" loading="lazy" decoding="async" />
+    @@if (context.videoId) {<span class="hs-home-gym__play" aria-hidden="true"></span>}
+    }
+    @@if (!context.preview) {
     <picture>
       <source media="(min-width: 768px)" srcset="@@root/img/journal/@@imageDesktop" width="@@imageDesktopWidth" height="@@imageDesktopHeight" />
       <img src="@@root/img/journal/@@imageMobile" width="@@imageMobileWidth" height="@@imageMobileHeight" alt="@@alt" loading="@@loading" decoding="async" />
     </picture>
+    }
   </div>
   <div class="hs-article-card__copy d-flex flex-column">
+    @@if (context.preview) {
+    <h3>
+      @@if (context.videoId) {
+      <button class="hs-plain hs-article-card__video-trigger stretched-link" type="button" data-bs-toggle="modal" data-bs-target="#@@videoId" aria-haspopup="dialog" aria-controls="@@videoId" aria-label="Смотреть видео: @@title">@@title</button>
+      }
+      @@if (!context.videoId) {@@title}
+    </h3>
+    <p>@@copy</p>
+    }
+    @@if (!context.preview) {
     <h3>
       <a class="hs-plain" data-hs-link>
         @@if (!context.tabletTitle) {@@title}
@@ -15,5 +31,6 @@
       </a>
     </h3>
     <time datetime="@@datetime">@@date</time>
+    }
   </div>
 </article>

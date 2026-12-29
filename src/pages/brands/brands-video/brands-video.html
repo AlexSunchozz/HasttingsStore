@@ -19,17 +19,4 @@
     </button>
   </div>
 </section>
-<div class="modal fade hs-brands-video__modal" id="hs-brands-video" tabindex="-1" aria-labelledby="hs-brands-video-modal-title" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h2 class="modal-title" id="hs-brands-video-modal-title">Познакомьтесь с&nbsp;Hasttings</h2>
-        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Закрыть"></button>
-      </div>
-      <div class="modal-body">
-        <!-- Источник видео подключается при интеграции. -->
-        <video class="w-100" controls playsinline preload="none" aria-label="Видео о Hasttings"></video>
-      </div>
-    </div>
-  </div>
-</div>
+@@include('ui/video-modal/video-modal.html',{"id":"hs-brands-video","title":"Познакомьтесь с&nbsp;Hasttings"})

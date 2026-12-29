@@ -4,7 +4,8 @@
             <@@tag class="hs-hero__heading">@@title</@@tag>
             <p class="hs-hero__copy">@@copy</p>
         </div>
-        <button class="hs-button" type="button" data-hs-panel="@@panel">@@label</button>
+        @@if (context.href) {<a class="hs-button" href="@@href">@@label</a>}
+        @@if (!context.href) {<button class="hs-button" type="button" data-hs-panel="@@panel">@@label</button>}
     </div>
     <div class="hs-hero__media">
         <picture>

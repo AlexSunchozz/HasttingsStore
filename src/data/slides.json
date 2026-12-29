@@ -44,7 +44,7 @@
     "copy": "Решения для медицинских и реабилитационных учреждений с возможностью подбора оборудования под задачи центра.",
     "label": "Смотреть направление",
     "tag": "h2",
-    "panel": "business",
+    "href": "/rehabilitation",
     "photo": "hero5",
     "variant": "hs-hero__text--compact",
     "showModel": false

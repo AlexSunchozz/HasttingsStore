@@ -509,10 +509,6 @@
     color: $secondary-text;
   }
 
-  :is(section, form)[id] {
-    scroll-margin-top: 116px;
-  }
-
   &__support {
     grid-area: support;
     display: grid;
@@ -786,9 +782,6 @@
       padding: 24px;
     }
 
-    &__cards--three {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
   }
 
   @include media-breakpoint-up(xl) {
@@ -802,13 +795,19 @@
       --hs-buyer-sidebar-top: calc(76px + 16px);
     }
 
-    &__cards--four {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+    &__cards--three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     &__request {
       align-items: stretch;
       padding-block-end: 100px;
+    }
+  }
+
+  @include media-breakpoint-up(xxl) {
+    &__cards--four {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 }

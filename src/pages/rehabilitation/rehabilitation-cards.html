@@ -1,0 +1,16 @@
+<!-- Figma: 73:13373 / 73:13910 (особенности), 73:13509 / 73:13977 (подбор для дома). -->
+<section class="hs-rehabilitation__cards hs-rehabilitation__cards--@@id" aria-labelledby="hs-rehabilitation-@@id-title">
+  <div class="hs-wrap hs-rehabilitation__inner">
+    @@include('pages/rehabilitation/rehabilitation-heading.html',{"id":"@@id","title":"@@title","copy":"@@copy"})
+    <ul class="hs-rehabilitation__card-list list-unstyled">
+      @@if (context.features) {@@loop('pages/rehabilitation/rehabilitation-card.html','data/rehabilitation/features.json')}
+      @@if (!context.features) {@@loop('pages/rehabilitation/rehabilitation-card.html','data/rehabilitation/home.json')}
+    </ul>
+    @@if (context.features) {
+    <div class="hs-rehabilitation__card-footer">
+      <p>Скорость старта, доступ, управление и&nbsp;диапазон регулировок отличаются в&nbsp;зависимости от&nbsp;модели и&nbsp;комплектации.</p>
+      <a class="hs-button" href="#hs-rehabilitation-expert">Запросить подбор по&nbsp;функциям</a>
+    </div>
+    }
+  </div>
+</section>

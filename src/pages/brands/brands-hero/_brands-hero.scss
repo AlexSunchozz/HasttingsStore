@@ -95,12 +95,8 @@
     color: $white;
 
     .hs-breadcrumbs {
+      @include hs-breadcrumbs-on-dark;
       padding-block: 108px 0;
-      color: #9c9c9c;
-
-      [aria-current='page'] {
-        color: $white;
-      }
     }
 
     &__panel {

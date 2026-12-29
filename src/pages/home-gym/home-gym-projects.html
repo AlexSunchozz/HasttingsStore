@@ -1,8 +1,8 @@
-<section class="hs-home-gym__section hs-home-gym__section--projects@@if (context.professional) { hs-professional__projects}" aria-labelledby="hs-home-gym-projects" @@if (context.professional) {data-hs-featured-products}>
+<section class="hs-home-gym__section hs-home-gym__section--projects@@if (context.professional) { hs-professional__projects}@@if (context.rehabilitation) { hs-professional__projects--rehabilitation}" id="hs-home-gym-projects" aria-labelledby="hs-home-gym-projects-title" @@if (context.professional) {data-hs-featured-products}>
   <div class="hs-wrap hs-home-gym__inner">
     @@if (context.professional) {
     <div class="hs-professional__projects-heading d-flex align-items-center justify-content-between">
-      <h2 class="hs-title" id="hs-home-gym-projects">Залы с&nbsp;оборудованием Hasttings</h2>
+      <h2 class="hs-title" id="hs-home-gym-projects-title">@@if (context.rehabilitation) {Реализованные объекты}@@if (!context.rehabilitation) {Залы с&nbsp;оборудованием Hasttings}</h2>
       @@include('pages/index/featured-products/featured-products-navigation.html',{"prev":"Предыдущие проекты","next":"Следующие проекты"})
     </div>
     }

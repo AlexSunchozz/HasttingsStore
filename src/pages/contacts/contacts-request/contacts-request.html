@@ -1,6 +1,30 @@
 <section class="hs-contacts-request hs-wrap@@if (variant !== 'contacts') { hs-contacts-request--@@variant}" id="hs-@@requestId" tabindex="-1" aria-labelledby="hs-@@requestId-title">
   <div class="hs-contacts-request__intro@@if (variant === 'selection' || variant === 'professional') { hs-contacts-request__intro--treadmill}">
-    @@include('pages/contacts/contacts-request/contacts-request-photo.html')
+    @@if (variant !== 'rehabilitation-expert') {@@include('pages/contacts/contacts-request/contacts-request-photo.html')}
+    @@if (variant === 'rehabilitation-expert') {
+      <div class="hs-contacts-request__intro-copy">
+        <div class="hs-contacts-request__author">
+          <img src="@@root/img/rehabilitation/expert.png" width="148" height="148" alt="" loading="lazy" />
+          <div>
+            <p class="hs-contacts-request__eyebrow">Эксперт направления</p>
+            <h2 id="hs-@@requestId-title">@@title</h2>
+            <p>Медицинское образование</p>
+          </div>
+        </div>
+        <p>Восстановление после&nbsp;травм, реабилитация спортсменов, ЛФК&nbsp;— для&nbsp;каждой задачи нужен свой состав оборудования. Поможем определить комплектацию и&nbsp;продумать зоны зала.</p>
+      </div>
+    }
+    @@if (variant === 'rehabilitation') {
+      <div class="hs-contacts-request__intro-copy">
+        <h2 id="hs-@@requestId-title">@@title</h2>
+        <p>Уточним задачу, ответим на&nbsp;вопросы и&nbsp;подскажем, какие данные помогут перейти к&nbsp;подбору. Можно приложить план помещения или&nbsp;список оборудования.</p>
+      </div>
+      @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":24})
+      <div class="hs-contacts-request__author">
+        <img src="@@root/img/rehabilitation/expert.png" width="70" height="70" alt="" loading="lazy" />
+        <div><p><strong>Елизавета</strong></p><p>Медицинское образование</p></div>
+      </div>
+    }
     @@if (variant === 'contacts') {
     <div class="hs-contacts-request__intro-copy">
       <p class="hs-contacts-request__eyebrow">Связаться с&nbsp;Hasttings</p>
@@ -110,8 +134,11 @@
           <input class="form-control" id="hs-@@fieldId-email" type="email" name="email" autocomplete="email" placeholder="Почта" required />
         </div>
       }
-      @@if (variant !== 'brands') {
+      @@if (variant !== 'brands' && variant !== 'home-gym') {
         @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel"})
+      }
+      @@if (variant === 'home-gym') {
+        @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel","photos":true})
       }
       @@if (variant === 'brands') {
         @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"@@fieldId","label":"@@uploadLabel","media":true})

@@ -1,4 +1,4 @@
-<section class="hs-contacts-showroom@@if (context.professional) { hs-contacts-showroom--professional}" aria-labelledby="hs-contacts-showroom-title">
+<section class="hs-contacts-showroom@@if (context.professional) { hs-contacts-showroom--professional}@@if (context.rehabilitation) { hs-contacts-showroom--rehabilitation}" aria-labelledby="hs-contacts-showroom-title">
   <div class="hs-wrap hs-contacts-showroom__inner">
     <div class="hs-contacts-showroom__layout">
       @@if (context.professional) {
@@ -28,9 +28,9 @@
       @@if (!context.professional) {
       <div class="hs-contacts-showroom__content">
         <div class="hs-contacts-showroom__intro">
-          <p class="hs-contacts-showroom__eyebrow">@@if (context.homeGym) {Проверьте перед&nbsp;покупкой}@@if (!context.homeGym) {Шоурум Hasttings}</p>
-          <h2 class="hs-title" id="hs-contacts-showroom-title">Попробуйте тренажёры @@if (context.homeGym) {<span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span>}@@if (!context.homeGym) {<span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span>}</h2>
-          <p class="hs-contacts-showroom__description">@@if (context.homeGym) {Посмотрите оборудование вживую и&nbsp;протестируйте его&nbsp;в&nbsp;работе. Специалист поможет сравнить модели и&nbsp;ответит на&nbsp;вопросы.}@@if (!context.homeGym) {Протестируйте несколько моделей: оцените ход&nbsp;полотна, длину шага, посадку и&nbsp;удобство управления. Специалист объяснит различия и&nbsp;поможет выбрать оборудование под&nbsp;тренировки.}</p>
+          <p class="hs-contacts-showroom__eyebrow">@@if (context.homeGym && !context.rehabilitation) {Проверьте перед&nbsp;покупкой}@@if (!context.homeGym || context.rehabilitation) {Шоурум Hasttings}</p>
+          <h2 class="hs-title" id="hs-contacts-showroom-title">Попробуйте тренажёры @@if (!context.rehabilitation) {<span class="d-md-none">до&nbsp;покупки</span><span class="d-none d-md-inline">в&nbsp;шоуруме</span>}@@if (context.rehabilitation) {<span class="hs-accent">до&nbsp;покупки</span>}</h2>
+          <p class="hs-contacts-showroom__description">@@if (context.rehabilitation) {Проверьте посадку, опору, управление и&nbsp;плавность старта. Менеджер покажет регулировки и&nbsp;поможет сравнить комплектации.}@@if (context.homeGym && !context.rehabilitation) {Посмотрите оборудование вживую и&nbsp;протестируйте его&nbsp;в&nbsp;работе. Специалист поможет сравнить модели и&nbsp;ответит на&nbsp;вопросы.}@@if (!context.homeGym) {Протестируйте несколько моделей: оцените ход&nbsp;полотна, длину шага, посадку и&nbsp;удобство управления. Специалист объяснит различия и&nbsp;поможет выбрать оборудование под&nbsp;тренировки.}</p>
         </div>
         <address class="hs-contacts-showroom__address d-flex align-items-center">
           <img src="@@root/img/header/pin.svg" width="20" height="20" alt="" />
@@ -50,13 +50,28 @@
           </div>
         }
         <div class="hs-contacts-showroom__actions">
-          @@include('pages/contacts/contacts-showroom/contacts-showroom-route.html',{"label":"Построить маршрут"})
+          @@if (context.rehabilitation) {
+          <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Записаться на&nbsp;тест-драйв</button>
+          }
+          @@if (!context.rehabilitation) {@@include('pages/contacts/contacts-showroom/contacts-showroom-route.html',{"label":"Построить маршрут"})}
           @@include('pages/contacts/contacts-messengers.html',{"light":false,"size":20})
         </div>
       </div>
       @@include('pages/contacts/contacts-showroom/contacts-showroom-media.html')
       }
     </div>
+    @@if (context.rehabilitation) {
+    <div class="hs-contacts-showroom__delivery">
+      <div>
+        <h3>По&nbsp;Москве доставим бесплатно</h3>
+        <p>Доставляем собственным транспортом. Подъём, сборку и&nbsp;настройку согласуем при&nbsp;заказе с&nbsp;учётом модели и&nbsp;условий доступа.</p>
+      </div>
+      <div>
+        <h3>Организуем доставку по&nbsp;России</h3>
+        <p>Подберём самый выгодный способ доставки по&nbsp;срокам и&nbsp;стоимости. Проверим габариты упаковки, дверей и&nbsp;лифта до&nbsp;отправки.</p>
+      </div>
+    </div>
+    }
     @@if (!context.homeGym && !context.professional) {<div class="hs-contacts-showroom__pickup">
       <div>
         <h3>Планируете самовывоз?</h3>

@@ -3,7 +3,6 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 16px;
   padding-block: var(--hs-contacts-section-padding);
-  scroll-margin-top: 80px;
   @include text(body);
 
   &__intro,
@@ -200,7 +199,6 @@
 
   @include media-breakpoint-up(md) {
     gap: 20px;
-    scroll-margin-top: 116px;
 
     &__intro,
     &__form {

@@ -1,3 +1,11 @@
+@mixin hs-breadcrumbs-on-dark {
+  color: #9c9c9c;
+
+  [aria-current='page'] {
+    color: $white;
+  }
+}
+
 .hs-breadcrumbs {
   @include text(caption);
   padding-block: 8px;

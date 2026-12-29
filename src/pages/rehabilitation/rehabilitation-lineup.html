@@ -1,0 +1,28 @@
+<!-- Figma: 73:13405, 73:13426, 73:13432 (1440), 73:13933 (390). -->
+<section class="hs-rehabilitation__lineup hs-professional__products" id="hs-rehabilitation-lineup" aria-labelledby="hs-rehabilitation-lineup-title" data-hs-featured-products>
+  <div class="hs-wrap hs-rehabilitation__inner">
+    @@include('pages/rehabilitation/rehabilitation-heading.html',{"id":"lineup","title":"Что&nbsp;есть в&nbsp;линейке","copy":"Около 20&nbsp;позиций в&nbsp;четырёх категориях. Можно выбрать один тренажёр для&nbsp;дома или&nbsp;собрать комплект для&nbsp;кабинета и&nbsp;зала."})
+    <ul class="hs-rehabilitation__card-list list-unstyled">
+      @@loop('pages/rehabilitation/rehabilitation-card.html','data/rehabilitation/lineup.json')
+    </ul>
+    <div class="hs-professional__product-list">
+      <div class="hs-home-gym__filters" role="group" aria-label="Категории тренажёров" data-hs-featured-filters>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="all" aria-pressed="true">Все модели</button>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="treadmill" aria-pressed="false">Беговые дорожки</button>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="bike" aria-pressed="false">Велотренажёры</button>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="stepper" aria-pressed="false">Горизонтальные степперы</button>
+        <button class="hs-home-gym__tag" type="button" data-hs-featured-filter="recumbent-bike" aria-pressed="false">Горизонтальные велотренажёры</button>
+      </div>
+      <div class="swiper hs-professional__product-rail" data-hs-featured-slider data-hs-featured-grid>
+        <div class="swiper-wrapper hs-catalog-products__grid">
+          @@loop('ui/product-card/product-card.html','data/rehabilitation/products.json')
+        </div>
+      </div>
+      <p role="status" data-hs-featured-empty hidden>В&nbsp;этой подборке нет моделей выбранной категории. <a href="/catalog">Перейти в&nbsp;каталог</a></p>
+    </div>
+    <div class="hs-rehabilitation__lineup-actions">
+      <a class="hs-button hs-professional__dark-button" href="#hs-rehabilitation-request">Запросить оптовое предложение</a>
+      <a class="hs-button hs-button--secondary" href="/catalog">Посмотреть каталог</a>
+    </div>
+  </div>
+</section>

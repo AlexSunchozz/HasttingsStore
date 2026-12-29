@@ -1,5 +1,6 @@
 .hs-journal {
   position: relative;
+  container-type: inline-size;
   padding-block: 40px;
   background: $white;
 
@@ -39,9 +40,13 @@
     column-gap: 12px;
     overflow: clip;
 
+    &.swiper {
+      @include hs-slider-bleed(0px);
+    }
+
     &:focus-visible {
       outline: 2px solid currentColor;
-      outline-offset: 3px;
+      outline-offset: -2px;
     }
 
     &:not(.swiper-initialized) .swiper-wrapper {

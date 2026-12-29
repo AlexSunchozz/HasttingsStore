@@ -110,9 +110,10 @@
 
   &__links,
   &__filters {
+    @include hs-slider-bleed($overflow: auto);
     display: flex;
     gap: 8px;
-    overflow-x: auto;
+    scroll-padding-inline: var(--hs-slider-padding);
     scrollbar-width: none;
 
     > * { flex: none; }
@@ -120,6 +121,15 @@
 
   &__links {
     padding-block: 8px;
+  }
+
+  @media (hover: hover) {
+    .hs-page &__links .hs-home-gym__tag:hover {
+      background: $brand;
+      border-color: $brand;
+      color: $ink;
+      opacity: 1;
+    }
   }
 
   &__tag {
@@ -143,10 +153,6 @@
     }
   }
 
-  :is(h2[id], [id].hs-contacts-request) {
-    scroll-margin-top: 80px;
-  }
-
   &__section {
     padding-block: var(--hs-home-gym-padding);
   }
@@ -165,7 +171,6 @@
 
     > * {
       min-width: 0;
-      overflow-wrap: anywhere;
     }
   }
 
@@ -287,16 +292,12 @@
   &__filters .hs-home-gym__tag { min-height: 40px; }
 
   &__rail {
-    width: calc(100% + 2 * var(--hs-home-gym-rail-gutter));
-    min-width: 0;
-    margin-inline: calc(-1 * var(--hs-home-gym-rail-gutter));
-    padding-inline: var(--hs-home-gym-rail-gutter);
+    @include hs-slider-bleed;
     column-gap: var(--hs-home-gym-column-gap);
-    overflow: clip;
 
     &:focus-visible {
       outline: 2px solid currentColor;
-      outline-offset: 3px;
+      outline-offset: -2px;
     }
 
     &:not(.swiper-initialized) .swiper-wrapper {
@@ -305,12 +306,6 @@
 
     &[hidden],
     [hidden] { display: none; }
-  }
-
-  .hs-journal__rail {
-    width: calc(100% + 2 * var(--hs-home-gym-rail-extension));
-    margin-inline: calc(-1 * var(--hs-home-gym-rail-extension));
-    padding-inline: var(--hs-home-gym-rail-gutter);
   }
 
   &__layout-card,
@@ -512,7 +507,6 @@
 
   &__category-item--treadmills .hs-home-gym__category span { max-width: 122px; }
   &__category-item--rowing-machines .hs-home-gym__category span { max-width: 135px; }
-  &__category-item--cardio .hs-home-gym__category span { max-width: 133px; }
 
   &__benefits {
     padding-block: 40px;
@@ -665,7 +659,6 @@
   }
 
   @include media-breakpoint-down(md) {
-    &__links { max-width: 358px; }
     &__product--extra { display: none; }
     &__section--steps .hs-accent { display: block; }
     &__products .hs-product-card__media { height: 108px; }
@@ -703,12 +696,10 @@
       min-height: 653px;
 
       .hs-breadcrumbs {
+        @include hs-breadcrumbs-on-dark;
         padding-block: 61px 0;
         background: transparent;
-        color: $white;
       }
-
-      .hs-breadcrumbs [aria-current='page'] { color: inherit; }
     }
 
     &__hero-inner {
@@ -778,12 +769,6 @@
       .hs-home-gym__tag {
         @include text(body);
         padding-block: 11px;
-      }
-
-      .hs-home-gym__tag--featured {
-        background: $brand;
-        border-color: $brand;
-        color: $ink;
       }
     }
 
@@ -1108,7 +1093,6 @@
     }
 
     &__category-item--home-strength .hs-home-gym__category span { max-width: 231px; }
-    &__category-item--cardio .hs-home-gym__category span { max-width: 197px; }
 
     .hs-contacts-showroom__description { font-size: 18px; }
     .hs-contacts-showroom__call > p { max-width: 215px; }

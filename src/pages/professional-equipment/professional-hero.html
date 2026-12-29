@@ -1,21 +1,49 @@
 <!-- Figma 60:10851, 60:15077. The 700 px desktop panel includes the overlaid header. -->
-<section class="hs-professional__hero" aria-labelledby="hs-professional-title">
+<section class="hs-professional__hero@@if (context.rehabilitation) { hs-professional__hero--rehabilitation}" aria-labelledby="@@if (context.rehabilitation) {hs-rehabilitation-title}@@if (!context.rehabilitation) {hs-professional-title}">
+  @@if (context.rehabilitation) {
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Реабилитационное оборудование для&nbsp;бизнеса',href:''}]"})
+  }
+  @@if (!context.rehabilitation) {
   @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Профессиональное оборудование',href:''}]"})
+  }
   <div class="hs-wrap hs-professional__hero-inner">
     <div class="hs-professional__hero-copy">
+      @@if (context.rehabilitation) {
+      <h1 id="hs-rehabilitation-title">Оборудование для&nbsp;реабилитационных залов и&nbsp;кабинетов</h1>
+      <p>Поручни по&nbsp;всей длине дорожки, съёмное сиденье, пассивный режим и&nbsp;регулировки посадки&nbsp;— подберём оборудование нужной комплектации под&nbsp;задачи зала.</p>
+      }
+      @@if (!context.rehabilitation) {
       <h1 id="hs-professional-title">Профессиональное оборудование для&nbsp;фитнес-клубов и&nbsp;спортивных залов</h1>
       <p>Hasttings, Spirit и&nbsp;XTERRA&nbsp;— подберём оборудование под&nbsp;задачи, площадь и&nbsp;бюджет проекта.</p>
+      }
     </div>
+    @@if (context.rehabilitation) {
+    <div class="hs-professional__hero-actions">
+      <a class="hs-button" href="#hs-rehabilitation-expert">Подобрать тренажёр</a>
+      <a class="hs-button hs-button--secondary" href="#hs-rehabilitation-lineup">Посмотреть модели</a>
+    </div>
+    <picture class="hs-professional__hero-media">
+      <source media="(min-width: 768px)" srcset="@@root/img/@@desktopPhoto" />
+      <img src="@@root/img/@@mobilePhoto" width="358" height="224" fetchpriority="high" alt="Тренировка на реабилитационном оборудовании" />
+    </picture>
+    }
+    @@if (!context.rehabilitation) {
     <a class="hs-button" href="#hs-professional-request">Расчёт КП в&nbsp;3&nbsp;вариантах цен</a>
     <picture class="hs-professional__hero-media">
       <source media="(min-width: 768px)" srcset="@@root/img/professional-equipment/hero-desktop.png" />
       <img src="@@root/img/professional-equipment/hero-mobile.png" width="358" height="224" fetchpriority="high" alt="Кардиозона с беговыми дорожками в фитнес-клубе" />
     </picture>
+    }
     <p class="hs-professional__hero-fact"><strong>16&nbsp;лет</strong> <span>на&nbsp;рынке</span></p>
   </div>
 </section>
-<div class="hs-professional__benefits">
+<div class="hs-professional__benefits@@if (context.rehabilitation) { hs-professional__benefits--rehabilitation}">
   <ul class="hs-wrap list-unstyled" aria-label="Преимущества Hasttings">
+    @@if (context.rehabilitation) {
+    @@loop('pages/professional-equipment/professional-benefit.html','data/rehabilitation/benefits.json')
+    }
+    @@if (!context.rehabilitation) {
     @@loop('pages/professional-equipment/professional-benefit.html','data/professional-equipment/benefits.json')
+    }
   </ul>
 </div>

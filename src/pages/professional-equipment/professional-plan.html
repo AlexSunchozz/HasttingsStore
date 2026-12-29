@@ -1,23 +1,39 @@
 <!-- Figma 60:11670, 60:12030, 60:12840, 60:13648, 60:14367, 60:15154. -->
-<section class="hs-professional__plan hs-professional__edge" aria-labelledby="hs-professional-plan">
+<section class="hs-professional__plan hs-professional__edge@@if (context.rehabilitation) { hs-professional__plan--rehabilitation}" aria-labelledby="hs-professional-plan">
   <div class="hs-wrap hs-professional__inner">
+    @@if (!context.rehabilitation) {
     <header class="hs-professional__heading">
       <h2 class="hs-title" id="hs-professional-plan">Зал&nbsp;начинается <span class="hs-accent">с&nbsp;понятного плана</span></h2>
       <p>Для&nbsp;фитнес-клубов и&nbsp;спортивных объектов бесплатно подготовим 3D-проект: учтём площадь, задачи и&nbsp;состав оборудования.</p>
     </header>
+    }
     <div class="hs-professional__plan-card">
       <div class="hs-professional__plan-copy">
         <div>
+          @@if (context.rehabilitation) {
+          <h2 id="hs-professional-plan">Бесплатно подготовим <span class="hs-accent">3D-проект зала</span></h2>
+          <p>Увидите оборудование в&nbsp;масштабе помещения, оцените расстановку и&nbsp;сможете обсудить состав комплекта до&nbsp;оформления заказа.</p>
+          }
+          @@if (!context.rehabilitation) {
           <h3>Бесплатный 3D-проект зала</h3>
           <p>Посмотрите, как&nbsp;оборудование будет располагаться в&nbsp;помещении, и&nbsp;обсудите состав комплекта до&nbsp;закупки. Чтобы&nbsp;начать, укажите размеры или&nbsp;приложите план в&nbsp;заявке.</p>
+          }
         </div>
         <ul class="hs-professional__plan-features list-unstyled">
+          @@if (context.rehabilitation) {
+          <li>План помещения с&nbsp;размерами</li>
+          <li>Пожелания по&nbsp;зонам и&nbsp;назначению зала</li>
+          <li>Ограничения по&nbsp;проходам, дверям и&nbsp;коммуникациям</li>
+          }
+          @@if (!context.rehabilitation) {
           <li>Подбор оборудования под&nbsp;задачу</li>
           <li>План расстановки тренажёров</li>
           <li>Учёт площади зала</li>
           <li>Расчёт комплектации по&nbsp;запросу</li>
+          }
         </ul>
-        <a class="hs-button" href="#hs-professional-request">Заказать 3D-проект</a>
+        @@if (context.rehabilitation) {<a class="hs-button" href="#hs-rehabilitation-request">Отправить план на&nbsp;расчёт</a>}
+        @@if (!context.rehabilitation) {<a class="hs-button" href="#hs-professional-request">Заказать 3D-проект</a>}
       </div>
       <figure class="hs-professional__plan-example">
         <img src="@@root/img/gym-design/gym.webp" width="1200" height="896" alt="Ряд эллиптических тренажёров на визуализации шоурума Hasttings" loading="lazy" />

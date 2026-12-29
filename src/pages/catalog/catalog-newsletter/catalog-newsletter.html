@@ -1,9 +1,10 @@
 <!-- Figma: 158:8184 (390), 158:6870 (576), 157:5282 (768), 157:4769 (992), 157:2927 (1200), 158:8949 (1440). -->
-<section class="hs-catalog-newsletter @@if (context.blog) {hs-catalog-newsletter--blog}" aria-labelledby="hs-catalog-newsletter-title">
+<section class="hs-catalog-newsletter @@if (context.blog) {hs-catalog-newsletter--blog}@@if (context.rehabilitation) {hs-catalog-newsletter--rehabilitation}" aria-labelledby="hs-catalog-newsletter-title">
   <div class="hs-wrap hs-catalog-newsletter__inner">
     <div class="hs-catalog-newsletter__intro d-flex flex-column">
       <h2 class="hs-title" id="hs-catalog-newsletter-title">
-        @@if (!context.blog) {
+        @@if (context.rehabilitation) {Подпишитесь и&nbsp;получайте спецпредложения <span class="hs-accent">и&nbsp;обзоры оборудования</span>}
+        @@if (!context.blog && !context.rehabilitation) {
           Скидки и&nbsp;специальные предложения <span class="hs-accent">HASTTINGS<br class="d-md-none" /> на&nbsp;почту</span>
         }
         @@if (context.blog) {
@@ -12,7 +13,8 @@
         }
       </h2>
       <p>
-        @@if (!context.blog) {Подпишитесь на&nbsp;рассылку о&nbsp;новинках, акциях и&nbsp;выборе оборудования.}
+        @@if (context.rehabilitation) {Обещаем не&nbsp;спамить, пишем только по&nbsp;делу}
+        @@if (!context.blog && !context.rehabilitation) {Подпишитесь на&nbsp;рассылку о&nbsp;новинках, акциях и&nbsp;выборе оборудования.}
         @@if (context.blog) {
           <span class="d-md-none d-xxl-inline">Пишем только по&nbsp;делу, с&nbsp;заботой о&nbsp;вас</span>
           <span class="d-none d-md-inline d-xxl-none">Подпишитесь на&nbsp;рассылку о&nbsp;новинках, акциях и&nbsp;выборе оборудования.</span>

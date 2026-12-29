@@ -1,0 +1,12 @@
+<li class="hs-rehabilitation__card">
+  @@if (context.photo) {
+  <picture>
+    <source media="(min-width: 576px)" srcset="@@root/img/rehabilitation/@@photo.png" />
+    <img src="@@root/img/rehabilitation/@@photo-mobile.png" width="358" height="220" alt="@@alt" loading="lazy" />
+  </picture>
+  }
+  <div class="hs-rehabilitation__card-copy">
+    <h3>@@title</h3>
+    <p>@@copy</p>
+  </div>
+</li>

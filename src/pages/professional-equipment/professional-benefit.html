@@ -1,4 +1,4 @@
 <li class="hs-professional__benefit">
   <img src="@@root/img/@@icon.svg" width="30" height="30" alt="" />
-  <p>@@label</p>
+  <p>@@if (context.copy) {<strong>@@label</strong><span>@@copy</span>}@@if (!context.copy) {@@label}</p>
 </li>

@@ -261,7 +261,6 @@
   &__products {
     --hs-professional-edge-color: #151515;
     background: $surface;
-    overflow-wrap: anywhere;
 
     .hs-home-gym__filters { gap: 8px; }
     .hs-home-gym__tag { max-width: 100%; white-space: normal; }
@@ -382,20 +381,10 @@
   }
 
   @include media-breakpoint-down(md) {
-    &__categories .hs-home-gym__category-item--cardio .hs-home-gym__category span {
-      max-width: none;
-    }
-
     .hs-featured-products--professional-hits {
       background: $surface;
 
       &::before { content: none; }
-
-      .hs-featured-products__slider {
-        width: calc(100% - var(--hs-gutter));
-        margin-inline-end: var(--hs-gutter);
-        padding-inline-end: 0;
-      }
     }
   }
 
@@ -522,12 +511,11 @@
       min-height: 653px;
 
       .hs-breadcrumbs {
+        @include hs-breadcrumbs-on-dark;
         padding-block: 61px 0;
-        color: $white;
       }
 
       .hs-breadcrumbs::before { content: none; }
-      .hs-breadcrumbs [aria-current='page'] { color: inherit; }
     }
 
     &__hero-inner {
@@ -705,15 +693,13 @@
 
       .hs-product-card__buy {
         @include text(body);
-        flex: none;
-        width: auto;
+        flex: 1 1 auto;
         padding-inline: 24px;
       }
     }
 
     &__product-rail {
-      margin-inline: 0 calc(-1 * var(--hs-gutter));
-      padding-inline-end: var(--hs-gutter);
+      @include hs-slider-bleed;
       column-gap: 20px;
 
       .swiper-wrapper { display: flex; gap: 0; }
@@ -776,7 +762,7 @@
     &__categories .hs-home-gym__categories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
     .hs-featured-products--professional-hits {
-      .hs-product-card__buy { width: auto; }
+      .hs-product-card__buy { flex: 1 1 auto; }
       .hs-featured-products__navigation { color: $ink; }
     }
 
@@ -848,7 +834,6 @@
     &__plan-features li { font-size: 18px; }
     &__geography-copy .hs-title { font-size: 32px; }
 
-    &__certificate-rail { width: 100%; margin: 0; padding: 0; }
     &__certificate { width: calc((100% - 60px) / 4); gap: 24px; }
     &__certificate-media {
       aspect-ratio: 325 / 444;
@@ -920,7 +905,6 @@
     .hs-contacts-request--professional { align-items: stretch; }
 
     &__projects {
-      .hs-home-gym__rail { width: 100%; padding: 0; margin: 0; }
       .hs-home-gym__project { width: calc((100% - 40px) / 3); }
     }
 

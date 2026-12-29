@@ -19,6 +19,12 @@ export default function initHeader() {
   let opener;
   let nextModal;
 
+  const syncBarHeight = () => {
+    document.documentElement.style.setProperty('--hs-header-bar-height', `${bar.getBoundingClientRect().height}px`);
+  };
+  new ResizeObserver(syncBarHeight).observe(bar);
+  syncBarHeight();
+
   controls.forEach((control) => {
     const name = control.dataset.hsPanel;
     control.setAttribute('aria-controls', 'hs-' + name);

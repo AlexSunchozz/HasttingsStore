@@ -31,7 +31,7 @@ function initContents(article) {
   let frame;
   const update = () => {
     frame = undefined;
-    const offset = parseFloat(getComputedStyle(links[0].heading).scrollMarginBlockStart) + 1;
+    const offset = (parseFloat(getComputedStyle(document.documentElement).scrollPaddingBlockStart) || 0) + 1;
     const next = prose.getBoundingClientRect().bottom > offset
       ? links.find(({ heading }) => heading.getBoundingClientRect().top <= offset)
       : undefined;

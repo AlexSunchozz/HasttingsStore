@@ -1,0 +1,616 @@
+.hs-rehabilitation {
+  &__inner,
+  &__heading,
+  &__card-list,
+  &__card-copy,
+  &__card-footer,
+  &__lineup-actions,
+  &__procurement-card,
+  &__procurement-copy,
+  &__procurement-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__inner { gap: var(--hs-home-gym-gap); }
+
+  &__heading,
+  &__card-copy { gap: 8px; }
+
+  &__heading p,
+  &__card-copy p,
+  &__procurement p {
+    @include text(body);
+    color: $secondary-text;
+  }
+
+  &__cards,
+  &__clients,
+  &__procurement {
+    position: relative;
+    padding-block: var(--hs-home-gym-padding);
+  }
+
+  &__cards--home,
+  &__clients { background: $surface; }
+
+  &__cards--home .hs-accent,
+  &__clients .hs-accent,
+  &__title-line { display: block; }
+
+  &__card-list { gap: 16px; padding-inline-start: 0; }
+
+  &__card {
+    display: grid;
+    align-content: start;
+    min-width: 0;
+    gap: 16px;
+    overflow: clip;
+    border-radius: var(--hs-home-gym-radius);
+    background: $white;
+
+    picture { position: relative; display: block; }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 358 / 220;
+      object-fit: cover;
+    }
+  }
+
+  &__cards--features &__card { background: $surface; }
+  &__card-copy { padding: 16px; }
+
+  &__card-copy h3,
+  .hs-contacts-showroom__delivery h3 {
+    @include text(subtitle);
+    margin: 0;
+  }
+
+  &__card-footer {
+    align-items: center;
+    gap: 16px;
+
+    p {
+      @include text(small);
+      color: $secondary-text;
+    }
+  }
+
+  &__lineup {
+    .hs-rehabilitation__card-list { gap: 8px; }
+    .hs-home-gym__tag { white-space: nowrap; }
+    &::after { content: none; }
+  }
+
+  &__lineup-actions {
+    gap: 12px;
+    justify-content: center;
+  }
+
+  :is(&__lineup-actions, &__card-footer) .hs-button { min-height: 40px; }
+
+  &__procurement-card {
+    gap: 32px;
+    padding: var(--hs-contacts-card-padding);
+    border-radius: var(--hs-contacts-radius);
+    background: $surface;
+  }
+
+  &__procurement-copy,
+  &__procurement-details {
+    align-content: start;
+    gap: 16px;
+  }
+
+  &__procurement-copy { row-gap: 8px; }
+  &__procurement-copy .hs-button { margin-top: 8px; }
+
+  &__procurement-details {
+    h3 {
+      @include text(medium);
+      margin: 0;
+    }
+
+    p { @include text(caption); }
+
+    .hs-professional__plan-features {
+      grid-template-columns: minmax(0, 1fr);
+
+      li { @include text(body); }
+    }
+  }
+
+  &__client-rail {
+    column-gap: 12px;
+    .swiper-wrapper { padding-inline-start: 0; }
+  }
+
+  &__client-card {
+    display: grid;
+    place-items: center;
+    width: 125px;
+    height: 104px;
+    padding: 12px;
+    border-radius: var(--hs-home-gym-radius);
+    background: $white;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 80px;
+      object-fit: contain;
+    }
+  }
+
+  .hs-professional__hero--rehabilitation {
+    color: $ink;
+    background: $white;
+
+    .hs-professional__hero-copy p { color: $secondary-text; }
+  }
+
+  .hs-professional__hero-actions { display: grid; gap: 8px; }
+  .hs-professional__hero-actions .hs-button--secondary { background: $surface; }
+
+  .hs-professional__benefits--rehabilitation {
+    color: $ink;
+    background: $surface;
+
+    .hs-professional__benefit p {
+      display: grid;
+      gap: 6px;
+      @include text(small);
+      line-height: 20px;
+      letter-spacing: normal;
+    }
+
+    strong {
+      @include text(medium);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    span { color: $secondary-text; }
+  }
+
+  .hs-contacts-showroom--rehabilitation {
+    padding-block: var(--hs-contacts-section-padding);
+
+    &::after { content: none; }
+
+    .hs-title { margin-block: 16px 8px; }
+    .hs-accent { display: block; color: inherit; }
+    .hs-contacts-showroom__hours { display: block; }
+    .hs-contacts-showroom__hours span { display: block; }
+    .hs-contacts-showroom__actions { margin-top: 8px; }
+    .hs-contacts-showroom__call {
+      display: grid;
+      justify-items: start;
+      gap: 8px;
+
+      a {
+        @include text(price);
+        font-size: 24px;
+        color: $ink;
+        text-decoration: underline;
+      }
+
+      p { @include text(small); }
+    }
+  }
+
+  .hs-contacts-showroom__delivery {
+    display: grid;
+    gap: 8px;
+
+    > div {
+      display: grid;
+      align-content: start;
+      gap: 8px;
+      padding: var(--hs-contacts-card-padding);
+      border-radius: var(--hs-contacts-radius);
+      background: $surface;
+    }
+
+    h3 { color: $ink; }
+  }
+
+  .hs-professional__projects--rehabilitation .hs-featured-products__navigation { display: none; }
+  .hs-professional__projects--rehabilitation .hs-home-gym__project { max-width: 100%; }
+
+  .hs-professional__plan--rehabilitation {
+    &::before { content: none; }
+
+    h2 {
+      @include text(subtitle);
+      margin: 0 0 8px;
+    }
+
+    .hs-accent { display: block; }
+
+    .hs-professional__plan-features {
+      grid-template-columns: minmax(0, 1fr);
+      li { line-height: 20px; }
+    }
+  }
+
+  .hs-home-gym__section--rehabilitation-reviews {
+    background: $surface;
+    &::after { content: none; }
+    .hs-title, .hs-home-gym__review h3 { max-width: none; }
+    .hs-accent { display: inline; }
+  }
+
+  .hs-home-gym__play::after {
+    background: $white;
+    mask: url('../img/brands/play.svg') center / contain no-repeat;
+  }
+
+  .hs-journal--rehabilitation {
+    padding-block: var(--hs-home-gym-padding);
+
+    &::before { content: none; }
+
+    .hs-journal__inner {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas: 'intro' 'rail';
+      row-gap: var(--hs-home-gym-gap);
+      padding-inline: var(--hs-gutter);
+    }
+
+    .hs-journal__intro { margin: 0; }
+
+    .hs-journal__rail--grid {
+      display: grid;
+      gap: 16px;
+      width: 100%;
+      margin-inline: 0;
+      padding-inline: 0;
+    }
+
+    .hs-article-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+
+      &:has(.hs-article-card__video-trigger:focus-visible) {
+        outline: 2px solid $ink;
+        outline-offset: 3px;
+      }
+    }
+
+    .hs-article-card__video-trigger {
+      text-align: start;
+      &:focus-visible { outline: none; }
+    }
+
+    .hs-article-card__media {
+      width: 100%;
+      min-width: 0;
+      height: auto;
+      aspect-ratio: 342 / 216;
+    }
+
+    .hs-article-card__copy {
+      min-width: 0;
+      justify-content: center;
+      gap: 8px;
+
+      p { @include text(body); color: $secondary-text; }
+    }
+  }
+
+  .hs-professional__certificates--rehabilitation {
+    --hs-professional-edge-color: #{$surface};
+    background: $white;
+  }
+  .hs-article-faq--rehabilitation .hs-home-gym__heading-line { display: block; }
+
+  :is(.hs-contacts-request--rehabilitation, .hs-contacts-request--rehabilitation-expert) {
+    @include media-breakpoint-down(xl) {
+      .hs-contacts-request__intro { min-height: auto; }
+    }
+
+    .hs-contacts-request__author {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      img {
+        flex: none;
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+
+      p:last-child { @include text(small); }
+    }
+
+    .hs-contacts-request__form { gap: 16px; }
+    .hs-contacts-request__consent.form-check { min-height: 0; }
+  }
+
+  .hs-contacts-request--rehabilitation-expert {
+    position: relative;
+    isolation: isolate;
+    gap: 32px;
+
+    &::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: url('../img/contacts/application-desktop.webp') center / cover no-repeat;
+      filter: invert(1) blur(19px);
+      opacity: 0.11;
+      pointer-events: none;
+      content: '';
+    }
+
+    .hs-contacts-request__intro {
+      padding: 0;
+      overflow: visible;
+      background: none;
+      color: $secondary-text;
+
+      &::before { content: none; }
+    }
+
+    .hs-contacts-request__intro-copy {
+      gap: 16px;
+
+      h2 {
+        @include text(subtitle);
+        color: $ink;
+      }
+    }
+
+    .hs-contacts-request__eyebrow { padding: 0; }
+    .hs-contacts-request__form { background: $surface; }
+  }
+
+  @include media-breakpoint-up(sm) {
+    &__card-list,
+    .hs-contacts-showroom__delivery,
+    .hs-journal__rail--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @include media-breakpoint-down(sm) {
+    &__cards &__card img { object-fit: contain; }
+    &__cards &__card picture::after {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent 62.955%, var(--hs-rehabilitation-card-background));
+      pointer-events: none;
+      content: '';
+    }
+    &__cards--features { --hs-rehabilitation-card-background: #{$surface}; }
+    &__cards--home { --hs-rehabilitation-card-background: #{$white}; }
+  }
+
+  @include media-breakpoint-up(md) {
+    &__lineup-actions,
+    &__card-footer { display: flex; flex-wrap: wrap; }
+    &__card-footer { justify-content: space-between; }
+    &__card-footer p { max-width: 466px; }
+    &__card-list { gap: var(--hs-home-gym-column-gap); }
+
+    .hs-professional__hero--rehabilitation {
+      color: $white;
+      background: $artwork-charcoal;
+
+      .hs-professional__hero-copy { max-width: 615px; }
+      .hs-professional__hero-copy p { color: inherit; }
+    }
+
+    .hs-professional__hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .hs-professional__benefits--rehabilitation {
+      .hs-professional__benefit p, strong { @include text(body); }
+      .hs-professional__benefit p { gap: 8px; max-width: 225px; }
+      strong { font-weight: 500; }
+    }
+
+    .hs-professional__projects--rehabilitation .hs-featured-products__navigation { display: flex; }
+    .hs-professional__plan--rehabilitation h2 { @include text(h4); }
+  }
+
+  @include media-breakpoint-up(lg) {
+    &__heading {
+      grid-template-columns: minmax(0, 785fr) minmax(0, 555fr);
+      gap: 20px;
+      align-items: start;
+
+      p {
+        max-width: 466px;
+        @include text(body);
+        font-size: 18px;
+        line-height: 1.3;
+        letter-spacing: -0.02em;
+      }
+    }
+
+    &__cards--features &__card-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    &__cards--home &__card-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    &__cards--features &__card img { aspect-ratio: 880 / 556; }
+    &__cards--home &__card img { aspect-ratio: 650 / 556; }
+    &__card { gap: 0; }
+    &__card-copy { gap: 16px; padding: 24px; }
+    &__card-copy h3,
+    .hs-contacts-showroom__delivery h3 { @include text(h4); }
+    &__lineup .hs-rehabilitation__card-list { gap: var(--hs-home-gym-column-gap); }
+
+    &__procurement-card { grid-template-columns: minmax(0, 625fr) minmax(0, 423fr); }
+    &__procurement-copy .hs-title { max-width: 490px; }
+    &__procurement-copy p {
+      max-width: 538px;
+      font-size: 18px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    &__procurement-copy .hs-button { justify-self: start; margin-top: 32px; }
+    &__procurement-details { gap: 24px; }
+    &__procurement-details h3 { @include text(large); font-weight: 500; }
+    &__procurement-details p { @include text(small); max-width: 387px; }
+
+    .hs-contacts-showroom--rehabilitation {
+      .hs-contacts-showroom__layout {
+        grid-template-columns: minmax(0, 526fr) minmax(0, 796fr);
+        align-items: center;
+      }
+
+      .hs-contacts-showroom__address img { width: 20px; height: 20px; }
+      .hs-accent { color: $brand; }
+    }
+
+    .hs-contacts-showroom__delivery { gap: 20px; }
+    .hs-contacts-showroom__delivery > div { gap: 16px; }
+
+    .hs-professional__certificates--rehabilitation .hs-accent { display: block; }
+
+  }
+
+  @include media-breakpoint-up(xl) {
+    &__cards,
+    &__procurement {
+      &::after {
+        @include hs-section-edge(left bottom, max(100%, 1440px) 100%, $color: var(--hs-rehabilitation-edge));
+        inset: auto 0 0;
+        height: 41px;
+      }
+    }
+
+    &__cards--features,
+    &__procurement { --hs-rehabilitation-edge: #{$surface}; }
+    &__cards--home { --hs-rehabilitation-edge: #{$white}; }
+    &__cards--home &__card-copy { padding-top: 39px; }
+    &__card-footer { margin-top: -16px; }
+
+    &__lineup > &__inner { gap: 24px; }
+    &__lineup &__card-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    &__lineup &__heading { margin-bottom: 16px; }
+    &__lineup &__heading p { max-width: none; }
+    &__lineup .hs-professional__product-list { gap: 32px; margin-top: 16px; }
+    &__lineup-actions { margin-top: 24px; }
+
+    &__procurement { padding-top: 0; }
+    &__procurement-card {
+      gap: min(10.3%, 140px);
+      padding: 40px;
+      background: $surface url('../img/brands/history-mark.svg') right -205px top -229px / 949px 1019px no-repeat;
+    }
+
+    &__clients .hs-title { max-width: 785px; }
+    &__client-rail { column-gap: 20px; }
+    &__client-card {
+      width: calc((100% - 60px) / 4);
+      height: 188px;
+      img { height: 146px; max-width: 221px; }
+      &:nth-child(3) img { height: 112.585px; object-fit: cover; }
+    }
+
+    .hs-contacts-showroom--rehabilitation {
+      .hs-contacts-showroom__content { gap: 24px; }
+      .hs-contacts-showroom__description { max-width: 466px; }
+      .hs-contacts-showroom__hours { @include text(small); }
+    }
+
+    .hs-professional__projects--rehabilitation {
+      padding-bottom: 100px;
+      &::after { content: none; }
+    }
+
+    .hs-professional__projects--rehabilitation .hs-home-gym__project {
+      min-height: 0;
+      padding: 8px;
+
+      picture img { height: 263px; }
+    }
+
+    .hs-professional__plan--rehabilitation {
+      padding-top: 0;
+
+      .hs-professional__plan-card {
+        grid-template-columns: minmax(0, 749fr) minmax(0, 531fr);
+        align-items: start;
+      }
+
+      .hs-professional__plan-copy {
+        gap: 32px;
+        max-width: 640px;
+
+        h2 { font-size: 56px; line-height: 0.9; }
+        .hs-button { margin-top: 16px; }
+      }
+
+      .hs-professional__plan-example {
+        img { height: 386px; min-height: 0; }
+
+        figcaption {
+          position: absolute;
+          inset: auto auto 16px 24px;
+          max-width: calc(100% - 48px);
+          padding: 8px 16px;
+          border-radius: 8px;
+          background: rgba($artwork-charcoal, 0.5);
+          color: $white;
+          text-shadow: 0 1px 3px $ink;
+        }
+      }
+    }
+
+    .hs-home-gym__section--rehabilitation-reviews .hs-home-gym__review {
+      width: calc((100% - 40px) / 3);
+      gap: 16px;
+    }
+
+    .hs-home-gym__section--rehabilitation-reviews .hs-home-gym__review-media { aspect-ratio: 440 / 299; }
+
+    .hs-journal--rehabilitation {
+      .hs-journal__rail--grid { gap: 20px; }
+
+      .hs-article-card {
+        grid-template-columns: minmax(0, 284fr) minmax(min-content, 330fr);
+        align-items: center;
+        gap: 24px;
+        padding: 8px 24px 8px 8px;
+      }
+
+      .hs-article-card__media { height: 225px; aspect-ratio: auto; }
+      .hs-article-card__copy { padding: 0; }
+    }
+
+    :is(.hs-contacts-request--rehabilitation, .hs-contacts-request--rehabilitation-expert) {
+      align-items: stretch;
+
+      .hs-contacts-request__intro h2 { font-size: 56px; line-height: 0.9; }
+      .hs-contacts-request__intro-copy > p { max-width: 487px; }
+      .hs-contacts-request__form { padding: 40px; }
+    }
+
+    .hs-contacts-request--rehabilitation {
+      .hs-contacts-request__intro-copy h2 { max-width: 532px; }
+      .hs-contacts-request__author { align-self: end; margin-top: auto; }
+    }
+
+    .hs-contacts-request--rehabilitation-expert {
+      column-gap: 20px;
+
+      .hs-contacts-request__intro {
+        grid-template-rows: auto;
+        align-content: center;
+      }
+      .hs-contacts-request__intro-copy { gap: 64px; max-width: 555px; }
+      .hs-contacts-request__intro-copy > p { max-width: 555px; font-size: 20px; line-height: 1.4; }
+      .hs-contacts-request__author { display: grid; gap: 24px; }
+      .hs-contacts-request__author img { width: 148px; height: 148px; }
+      .hs-contacts-request__author div { display: grid; gap: 16px; }
+      .hs-contacts-request__eyebrow { margin-bottom: 8px; }
+    }
+  }
+}

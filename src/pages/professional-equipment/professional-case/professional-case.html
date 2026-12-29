@@ -1,0 +1,73 @@
+<!-- Figma 70:7255: 70:11892 (390), 70:12408 (576), 70:12282 (768), 70:12152 (992), 70:12018 (1200), 70:11763 (1440). -->
+<div class="modal hs-professional-case" id="hs-professional-case" tabindex="-1" aria-labelledby="hs-professional-case-title" aria-hidden="true" data-hs-case-images="@@root/img/professional-equipment/">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-fullscreen-lg-down">
+    <div class="modal-content">
+      <div class="modal-body hs-professional-case__body">
+        <div class="hs-professional-case__layout">
+          <div class="hs-professional-case__story">
+            <header class="hs-professional-case__header">
+              <h2 class="hs-professional-case__title" id="hs-professional-case-title" data-hs-case-field="title"></h2>
+              <button class="btn-close hs-professional-case__close" type="button" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </header>
+            <div class="hs-professional-case__details">
+              <p class="hs-professional-case__lead" data-hs-case-field="lead"></p>
+              <dl class="hs-professional-case__facts">
+                <div><dt>Площадь</dt><dd data-hs-case-field="area"></dd></div>
+                <div><dt>Тренажёров</dt><dd data-hs-case-field="count"></dd></div>
+                <div><dt>Срок реализации</dt><dd data-hs-case-field="duration"></dd></div>
+                <div><dt>Город</dt><dd data-hs-case-field="city"></dd></div>
+                <div><dt>Бюджет</dt><dd data-hs-case-field="budget"></dd></div>
+              </dl>
+              <section class="hs-professional-case__section">
+                <h3>Задача</h3>
+                <p class="hs-professional-case__copy" data-hs-case-field="task"></p>
+              </section>
+              <section class="hs-professional-case__section">
+                <h3>Что&nbsp;сделали</h3>
+                <ul class="hs-professional-case__steps" data-hs-case-steps></ul>
+              </section>
+              <section class="hs-professional-case__section">
+                <h3>Результат</h3>
+                <p class="hs-professional-case__copy" data-hs-case-field="result"></p>
+              </section>
+              <a class="hs-button hs-professional-case__action" href="@@if (context.requestHref) {@@requestHref}@@if (!context.requestHref) {#hs-professional-request}" data-hs-case-action>Обсудить свой проект</a>
+            </div>
+          </div>
+          <div class="swiper hs-professional-case__gallery" role="region" aria-label="Фотографии зала" tabindex="0" data-hs-case-gallery>
+            <div class="swiper-wrapper"></div>
+            <div class="swiper-pagination hs-professional-case__dots"></div>
+          </div>
+          <section class="hs-professional-case__section hs-professional-case__equipment">
+            <h3>Установленное оборудование</h3>
+            <div class="hs-professional-case__equipment-list" data-hs-case-equipment></div>
+            <p class="hs-professional-case__total">Итого: <span data-hs-case-field="total"></span></p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+  <template data-hs-case-category>
+    <details class="hs-professional-case__category">
+      <summary class="hs-professional-case__category-label">
+        <span class="hs-professional-case__category-name" data-hs-case-field="name"></span>
+        <span class="hs-professional-case__note" data-hs-case-field="note"></span>
+      </summary>
+      <ul class="hs-professional-case__products"></ul>
+    </details>
+  </template>
+  <template data-hs-case-product>
+    <li class="hs-professional-case__product">
+      <img width="56" height="56" alt="" />
+      <div class="hs-professional-case__product-copy">
+        <span class="hs-professional-case__product-name" data-hs-case-field="name"></span>
+        <span class="hs-professional-case__note" data-hs-case-field="price"></span>
+      </div>
+    </li>
+  </template>
+  <script type="application/json" data-hs-case-data>
+    {
+      "projects": @@include('data/professional-equipment/projects.json'),
+      "details": @@include('data/professional-equipment/case-details.json')
+    }
+  </script>
+</div>

@@ -1,6 +1,7 @@
 .hs-special-offers {
   position: relative;
   isolation: isolate;
+  container-type: inline-size;
   padding-block: 40px;
   background: $white;
 
@@ -172,12 +173,8 @@
   }
 
   @include media-breakpoint-up(md) {
-    &__rail {
-      padding-inline-end: 0;
-    }
-
     &__slider {
-      padding-inline-end: var(--hs-gutter);
+      @include hs-slider-bleed;
 
       &:not(.swiper-initialized) .swiper-wrapper {
         flex-direction: row;

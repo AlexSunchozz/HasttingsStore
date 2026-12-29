@@ -1,0 +1,26 @@
+<!-- Figma: 73:13296 (1440), 73:13871 (390). -->
+@@include('layout/head.html',{"title":"Реабилитационное оборудование для залов и кабинетов | Hasttings","description":"Подбор реабилитационных тренажёров для зала, кабинета и дома. Тест-драйв в шоуруме, бесплатный 3D-проект и комплектация под задачу.","preloadDisplayFont":true})
+@@include('layout/header.html',{"inner":false,"homeHref":"/","aboutHref":"/#hs-about"})
+<main class="hs-rehabilitation hs-professional hs-home-gym hs-contacts" aria-labelledby="hs-rehabilitation-title">
+  @@include('pages/professional-equipment/professional-hero.html',{"rehabilitation":true,"desktopPhoto":"rehabilitation/hero-desktop.png","mobilePhoto":"rehabilitation/hero-mobile.png"})
+  @@include('pages/rehabilitation/rehabilitation-cards.html',{"features":true,"id":"features","title":"Особенности <span class='hs-accent'>реабилитационных <span class='hs-rehabilitation__title-line'>тренажёров</span></span>","copy":"При&nbsp;выборе обратите внимание на&nbsp;плавность движения, доступ к&nbsp;тренажёру и&nbsp;настройки под&nbsp;пользователя. Функции зависят от&nbsp;модели."})
+  @@include('pages/rehabilitation/rehabilitation-lineup.html')
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"rehabilitation-expert","requestId":"rehabilitation-expert","requestType":"equipment-selection","fieldId":"rehabilitation-expert","title":"Елизавета Шабаева","submitLabel":"Отправить заявку Елизавете","commentLabel":"Организация и&nbsp;задача","commentPlaceholder":"Тип учреждения, город, площадь или что нужно подобрать","uploadLabel":"План помещения или&nbsp;спецификация","singleConsent":""})
+  @@include('pages/rehabilitation/rehabilitation-cards.html',{"id":"home","title":"Подберём удобный <span class='hs-accent'>тренажёр для&nbsp;занятий</span>","copy":"Если&nbsp;выбираете оборудование для&nbsp;дома, расскажите о&nbsp;нужных функциях и&nbsp;возьмите на&nbsp;встречу рекомендации вашего специалиста."})
+  @@include('pages/contacts/contacts-showroom/contacts-showroom.html',{"rehabilitation":true,"homeGym":true})
+  @@include('pages/rehabilitation/rehabilitation-procurement.html')
+  @@include('pages/rehabilitation/rehabilitation-clients.html')
+  @@include('pages/home-gym/home-gym-projects.html',{"professional":true,"rehabilitation":true})
+  @@include('pages/professional-equipment/professional-plan.html',{"rehabilitation":true})
+  @@include('pages/home-gym/home-gym-reviews.html',{"rehabilitation":true})
+  @@include('pages/index/journal/journal.html',{"rehabilitation":true,"title":"Как&nbsp;правильно <span class='hs-accent'>оснастить зал</span>"})
+  @@include('pages/catalog/catalog-newsletter/catalog-newsletter.html',{"rehabilitation":true})
+  @@include('pages/professional-equipment/professional-certificates.html',{"rehabilitation":true})
+  <!-- Figma: 2:8076, вопросы FAQ. -->
+  @@include('pages/blog/article-faq/article-faq.html',{"rehabilitation":true})
+  @@include('pages/contacts/contacts-request/contacts-request.html',{"variant":"rehabilitation","requestId":"rehabilitation-request","requestType":"equipment-selection","fieldId":"rehabilitation-request","title":"Расскажите, какой зал&nbsp;<span class='hs-accent'>нужно оборудовать</span>","submitLabel":"Отправить заявку Елизавете","commentLabel":"Организация и&nbsp;задача","commentPlaceholder":"Тип учреждения, город, площадь или что нужно подобрать","uploadLabel":"План помещения или&nbsp;спецификация","singleConsent":""})
+</main>
+@@loop('pages/rehabilitation/rehabilitation-video.html','data/rehabilitation/journal.json')
+@@include('pages/professional-equipment/professional-case/professional-case.html',{"requestHref":"#hs-rehabilitation-request"})
+@@include('layout/footer.html',{"homeHref":"/","aboutHref":"/#hs-about"})
+@@include('layout/scripts.html')

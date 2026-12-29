@@ -9,8 +9,6 @@
 }
 
 .hs-article {
-  overflow-wrap: anywhere;
-
   &__header,
   &__heading {
     display: grid;
@@ -183,10 +181,6 @@
 
     :where(h2, h3, h4, h5, h6):not(:first-child) {
       margin-block-start: 24px;
-    }
-
-    :where([id]) {
-      scroll-margin-block-start: 80px;
     }
 
     :where(ul, ol) {
@@ -377,10 +371,6 @@
 
       :where(h2) {
         @include text(h4);
-      }
-
-      :where([id]) {
-        scroll-margin-block-start: 116px;
       }
     }
 

@@ -1,4 +1,4 @@
-<article class="swiper-slide hs-home-gym__project">
+<article class="swiper-slide hs-home-gym__project" @@if (context.professional) {data-hs-case-card}>
   <picture@@if (context.detailCrop) { class="hs-professional__project-media--detail"}>
     @@if (context.professional) {
       @@if (context.mobilePhoto) {<source media="(max-width: 767.98px)" srcset="@@root/img/professional-equipment/@@mobilePhoto" />}
@@ -17,6 +17,11 @@
       <div><dt>Город</dt><dd>Москва</dd></div>
       <div><dt>Бюджет</dt><dd>ХХХХХХ</dd></div>
     </dl>
-    <a class="hs-button" href="#hs-@@if (context.professional) {professional}@@if (!context.professional) {home-gym}-request" aria-label="Узнать о проекте: @@title">Подробнее о&nbsp;проекте</a>
+    @@if (context.professional) {
+    <button class="hs-button" type="button" data-hs-case-id="@@id" aria-haspopup="dialog" aria-controls="hs-professional-case" aria-label="Узнать о проекте: @@title">Подробнее о&nbsp;проекте</button>
+    }
+    @@if (!context.professional) {
+    <a class="hs-button" href="#hs-home-gym-request" aria-label="Узнать о проекте: @@title">Подробнее о&nbsp;проекте</a>
+    }
   </div>
 </article>

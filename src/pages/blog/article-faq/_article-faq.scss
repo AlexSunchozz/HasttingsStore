@@ -45,7 +45,8 @@
     line-height: 20px;
 
     &::after {
-      flex: 0 0 16px;
+      flex: none;
+      width: 16px;
       height: 16px;
       background:
         linear-gradient(currentColor, currentColor) center / 12px 1px no-repeat,

@@ -1,7 +1,8 @@
-<section class="hs-article-faq@@if (context.professional) { hs-article-faq--professional hs-professional__edge}" aria-labelledby="@@if (context.homeGym) {hs-home-gym-faq}@@if (!context.homeGym) {hs-article-faq-title}">
+<section class="hs-article-faq@@if (context.professional) { hs-article-faq--professional hs-professional__edge}@@if (context.rehabilitation) { hs-article-faq--rehabilitation}"@@if (context.homeGym) { id="hs-home-gym-faq"} aria-labelledby="hs-article-faq-title">
   <div class="hs-wrap hs-article-faq__inner">
-    @@if (!context.homeGym && !context.professional) {<h2 class="hs-title" id="hs-article-faq-title">Частые вопросы</h2>}
-    @@if (context.homeGym) {<h2 class="hs-title" id="hs-home-gym-faq">Что&nbsp;важно знать <span class="hs-accent">перед&nbsp;заказом</span></h2>}
+    @@if (!context.homeGym && !context.professional && !context.rehabilitation) {<h2 class="hs-title" id="hs-article-faq-title">Частые вопросы</h2>}
+    @@if (context.rehabilitation) {<h2 class="hs-title" id="hs-article-faq-title">Что&nbsp;важно знать <span class="hs-accent">до&nbsp;заказа</span></h2>}
+    @@if (context.homeGym) {<h2 class="hs-title" id="hs-article-faq-title">Что&nbsp;важно знать <span class="hs-accent">перед&nbsp;заказом</span></h2>}
     @@if (context.professional) {
     <header class="hs-professional__faq-intro">
       <h2 class="hs-title" id="hs-article-faq-title">Условия работы с&nbsp;дилерами</h2>
@@ -11,14 +12,15 @@
     <div class="hs-article-faq__layout">
       <div class="hs-article-faq__list">
         <!-- Тексты FAQ в Figma bANLTiRBVGmprSswDij02N: статья 17:5857, домашний зал 2:8992. -->
-        @@if (!context.homeGym && !context.professional) {@@loop('pages/blog/article-faq/question.html','data/article-faq.json')}
+        @@if (!context.homeGym && !context.professional && !context.rehabilitation) {@@loop('pages/blog/article-faq/question.html','data/article-faq.json')}
         @@if (context.homeGym) {@@loop('pages/blog/article-faq/question.html','data/home-gym/faq.json')}
         @@if (context.professional) {@@loop('pages/blog/article-faq/question.html','data/professional-equipment/faq.json')}
+        @@if (context.rehabilitation) {@@loop('pages/blog/article-faq/question.html','data/rehabilitation/faq.json')}
       </div>
       <aside class="hs-article-faq__contact" aria-labelledby="hs-article-faq-contact-title">
         <img src="@@root/img/article/faq-chat.svg" width="36" height="36" alt="" loading="lazy" />
         <div>
-          <h3 id="hs-article-faq-contact-title">Уточним детали @@if (context.homeGym || context.professional) {<span class="hs-home-gym__heading-line">до&nbsp;заказа</span>}@@if (!context.homeGym && !context.professional) {до&nbsp;заказа}</h3>
+          <h3 id="hs-article-faq-contact-title">Уточним детали @@if (context.homeGym || context.professional || context.rehabilitation) {<span class="hs-home-gym__heading-line">до&nbsp;заказа</span>}@@if (!context.homeGym && !context.professional && !context.rehabilitation) {до&nbsp;заказа}</h3>
           <p>Поможем оценить размеры, выбрать модель под&nbsp;задачи и&nbsp;рассчитать доставку.</p>
         </div>
         <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-call">Заказать звонок</button>

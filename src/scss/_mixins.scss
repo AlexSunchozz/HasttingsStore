@@ -34,6 +34,19 @@
   }
 }
 
+@mixin hs-slider-bleed($parent-padding: var(--hs-gutter), $overflow: clip) {
+  // Расширяем окно прокрутки относительно полноширинной секции, сохраняя поля контента.
+  --hs-slider-outer-gutter: max(0px, (100cqi - 1440px) / 2);
+  --hs-slider-outset: calc(var(--hs-slider-outer-gutter) + #{$parent-padding});
+  --hs-slider-padding: calc(var(--hs-gutter) + var(--hs-slider-outer-gutter));
+
+  width: calc(100% + 2 * var(--hs-slider-outset));
+  min-width: 0;
+  margin-inline: calc(-1 * var(--hs-slider-outset));
+  padding-inline: var(--hs-slider-padding);
+  overflow: $overflow;
+}
+
 @mixin hs-card-outline {
   position: absolute;
   inset: 0;
