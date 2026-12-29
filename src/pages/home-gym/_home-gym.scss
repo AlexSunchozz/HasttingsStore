@@ -401,26 +401,6 @@
     }
   }
 
-  &__play {
-    position: absolute;
-    inset: 50% auto auto 50%;
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 8px;
-    background: $brand;
-    transform: translate(-50%, -50%);
-
-    &::after {
-      width: 10.3923px;
-      height: 9px;
-      background: url('../img/brands/play.svg') center / contain no-repeat;
-      transform: rotate(90deg);
-      content: '';
-    }
-  }
-
   &__section--split {
     padding-bottom: 0;
   }
@@ -887,6 +867,8 @@
       line-height: 1.3;
     }
 
+    &__section--split { background-color: $ink; }
+
     &__split-photo {
       width: 100%;
       max-width: none;
@@ -894,6 +876,8 @@
       img {
         aspect-ratio: 768 / 530;
         border-radius: 0;
+        // Figma 38:13492: align the original photo crop inside the wider export.
+        object-position: calc(156 / (960 - 764) * 100%) center;
       }
     }
 
@@ -902,6 +886,8 @@
     &__hero-copy .hs-button { justify-self: start; }
 
     &__split-copy {
+      position: relative;
+      z-index: 1;
       gap: 16px;
 
       > p:not(.hs-home-gym__eyebrow) { max-width: 552px; }
@@ -1064,14 +1050,12 @@
     &__split-action { margin-top: 24px; }
 
     &__split-photo {
+      // Figma 38:10304. The 960px export includes the 156px shadow area to the left of the 764px crop.
       position: absolute;
-      inset: 0 auto 0 calc(max(40px, (100% - 1360px) / 2) + 596px);
-      width: 764px;
+      inset: 0 auto auto calc(max(40px, (100% - 1360px) / 2) + 440px);
+      width: 960px;
 
-      img {
-        width: 100%;
-        height: 100%;
-      }
+      img { aspect-ratio: 960 / 527; }
     }
 
     &__section--products { --hs-home-gym-gap: 64px; }
@@ -1246,6 +1230,9 @@
     .hs-contacts-showroom__description { text-wrap: wrap; }
     .hs-contacts-showroom__layout { align-items: start; }
     &__expert-profile { min-height: 216px; }
+
+    // Figma 38:11783: use the shorter intro when the request panels sit side by side.
+    .hs-contacts-request--home-gym .hs-contacts-request__intro { min-height: 474px; }
   }
 
   @include media-breakpoint-up(xxl) {

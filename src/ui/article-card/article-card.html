@@ -2,7 +2,7 @@
   <div class="hs-article-card__media">
     @@if (context.preview) {
     <img src="@@root/img/@@image" width="342" height="216" alt="@@alt" loading="lazy" decoding="async" />
-    @@if (context.videoId) {<span class="hs-home-gym__play" aria-hidden="true"></span>}
+    @@if (context.videoId) {@@include('ui/video-play/video-play.html')}
     }
     @@if (!context.preview) {
     <picture>

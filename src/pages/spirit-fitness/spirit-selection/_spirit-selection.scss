@@ -52,7 +52,7 @@
       gap: 8px;
     }
 
-    &__consent.form-check,
+    &__form > .hs-form-consents,
     &__actions {
       margin-top: 8px;
     }
@@ -112,7 +112,7 @@
         }
       }
 
-      &__consent.form-check,
+      &__form > .hs-form-consents,
       &__actions {
         margin-top: 0;
       }

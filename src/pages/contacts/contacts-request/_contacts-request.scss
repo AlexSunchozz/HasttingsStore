@@ -148,6 +148,9 @@
     @include text(small);
     line-height: 20px;
 
+    > img { flex: none; }
+    > span { min-width: 0; }
+
     > span > span {
       display: block;
 
@@ -163,6 +166,8 @@
 
   &__upload-status {
     @include text(small);
+    margin: 0;
+    overflow-wrap: anywhere;
 
     &:not(:empty) {
       padding-top: 8px;
@@ -171,7 +176,7 @@
 
   &__consent.form-check {
     gap: 12px;
-    min-height: 64px;
+    min-height: 0;
     margin: 0;
     padding: 0;
 
@@ -259,7 +264,6 @@
     }
 
     &__consent.form-check {
-      min-height: 0;
       align-items: center;
 
       .form-check-label {
@@ -288,10 +292,6 @@
   .hs-contacts-request__form {
     gap: 24px;
     background: linear-gradient(var(--hs-article-request-gradient-angle), $surface 37.742%, $light-line 86.906%);
-  }
-
-  .hs-contacts-request__consent.form-check {
-    min-height: 0;
   }
 
   p {

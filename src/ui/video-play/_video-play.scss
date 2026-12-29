@@ -1,0 +1,20 @@
+.hs-video-play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: $brand;
+  transform: translate(-50%, -50%);
+
+  &::after {
+    width: 10.3923px;
+    height: 9px;
+    background: $white;
+    mask: url('../img/brands/play.svg') center / contain no-repeat;
+    transform: rotate(90deg);
+    content: '';
+  }
+}

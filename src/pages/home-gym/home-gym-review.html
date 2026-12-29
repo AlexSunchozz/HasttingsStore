@@ -2,13 +2,13 @@
   @@if (context.videoUrl) {
     <a class="hs-home-gym__review-media" href="@@videoUrl">
       <img src="@@root/img/home-gym/@@poster" width="310" height="208" alt="Смотреть видеоотзыв" loading="lazy" />
-      <span class="hs-home-gym__play" aria-hidden="true"></span>
+      @@include('ui/video-play/video-play.html')
     </a>
   }
   @@if (!context.videoUrl) {
     <div class="hs-home-gym__review-media">
       <img src="@@root/img/home-gym/@@poster" width="310" height="208" alt="" loading="lazy" />
-      <span class="hs-home-gym__play" role="img" aria-label="Видео пока недоступно"></span>
+      @@include('ui/video-play/video-play.html',{"label":"Видео пока недоступно"})
     </div>
   }
   <h3>@@title</h3>

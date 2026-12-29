@@ -1,6 +1,6 @@
 [
   {"icon":"brands/badge","label":"Попробуйте до&nbsp;покупки","copy":"Тест-драйв в&nbsp;московском шоуруме"},
   {"icon":"brands/shield","label":"Бесплатный 3D-проект","copy":"Расстановка оборудования в&nbsp;вашем зале"},
-  {"icon":"brands/delivery","label":"Доставка и&nbsp;сборка","copy":"По&nbsp;Москве&nbsp;— собственный транспорт и&nbsp;услуга сборки"},
-  {"icon":"brands/service","label":"Официальная гарантия","copy":"Сервис и&nbsp;обращение по&nbsp;запчастям"}
+  {"icon":"rehabilitation/benefit-delivery","label":"Доставка и&nbsp;сборка","copy":"По&nbsp;Москве&nbsp;— собственный транспорт и&nbsp;услуга сборки"},
+  {"icon":"rehabilitation/benefit-warranty","label":"Официальная гарантия","copy":"Сервис и&nbsp;обращение по&nbsp;запчастям"}
 ]

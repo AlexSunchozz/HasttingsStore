@@ -40,6 +40,7 @@
 <div class="hs-professional__benefits@@if (context.rehabilitation) { hs-professional__benefits--rehabilitation}">
   <ul class="hs-wrap list-unstyled" aria-label="Преимущества Hasttings">
     @@if (context.rehabilitation) {
+    <!-- Figma: 73:13348. -->
     @@loop('pages/professional-equipment/professional-benefit.html','data/rehabilitation/benefits.json')
     }
     @@if (!context.rehabilitation) {

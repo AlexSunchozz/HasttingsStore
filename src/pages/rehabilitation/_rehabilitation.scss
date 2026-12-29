@@ -244,11 +244,6 @@
     .hs-accent { display: inline; }
   }
 
-  .hs-home-gym__play::after {
-    background: $white;
-    mask: url('../img/brands/play.svg') center / contain no-repeat;
-  }
-
   .hs-journal--rehabilitation {
     padding-block: var(--hs-home-gym-padding);
 
@@ -332,7 +327,6 @@
     }
 
     .hs-contacts-request__form { gap: 16px; }
-    .hs-contacts-request__consent.form-check { min-height: 0; }
   }
 
   .hs-contacts-request--rehabilitation-expert {
@@ -502,7 +496,8 @@
     &__procurement-card {
       gap: min(10.3%, 140px);
       padding: 40px;
-      background: $surface url('../img/brands/history-mark.svg') right -205px top -229px / 949px 1019px no-repeat;
+      // Figma 73:13549. The white gradient is part of the mark.
+      background: $surface url('../img/rehabilitation/procurement-mark.svg') right -205px top -229px / 949px 1019px no-repeat;
     }
 
     &__clients .hs-title { max-width: 785px; }
