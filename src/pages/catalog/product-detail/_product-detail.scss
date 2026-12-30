@@ -52,7 +52,7 @@
 
   &__sku { order: 2; color: $secondary-text; }
   &__sku, &__rating-link { @include text(caption); }
-  &__brand, &__use, &__excerpt, &__quick { display: none; }
+  &__brand, &__use, &__excerpt { display: none; }
   &__intro { grid-area: intro; margin-top: 14px; }
   &__intro:not(:has(.hs-product-detail__short, .hs-product-detail__all, .hs-product-detail__excerpt, .hs-product-detail__quick a)) { display: none; }
   &__use { @include text(caption); color: $secondary-text; margin-bottom: 8px !important; }
@@ -79,6 +79,7 @@
   &__all {
     display: inline-flex;
     align-items: center;
+    text-decoration: underline;
     gap: 8px;
     padding-top: 8px;
     margin-top: 0;
@@ -92,6 +93,17 @@
       background: currentColor;
       mask: url('../img/header/arrow.svg') center / 10px auto no-repeat;
     }
+    &[aria-expanded='true'] span { transform: rotate(180deg); }
+  }
+
+  &__quick {
+    display: grid;
+    gap: 8px;
+    padding-top: 16px;
+    color: $secondary-text;
+    @include text(small);
+
+    a { justify-self: start; }
   }
 
   &__navigation {
@@ -163,13 +175,7 @@
       dd { text-align: end; }
     }
     &__all { @include text(body); padding: 0; margin-top: 16px; box-shadow: none; width: auto; }
-    &__quick {
-      display: grid;
-      gap: 8px;
-      margin-top: 16px;
-      color: $secondary-text;
-    }
-    &__quick a { justify-self: start; @include text(body); }
+    &__quick { @include text(body); }
     &__navigation--top {
       display: block;
       background: white;

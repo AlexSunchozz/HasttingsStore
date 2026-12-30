@@ -23,13 +23,24 @@
         @@if (context.shortSpecs) {
           <dl class="hs-product-detail__short">@@loop('pages/catalog/product-detail/product-spec.html','data/product-detail/@@shortSpecs')</dl>
         }
-        @@if (context.specs) {<a class="hs-product-detail__all" href="#hs-product-specs">Все характеристики <span aria-hidden="true"></span></a>}
-        <div class="hs-product-detail__quick">
-          @@if (context.videoPoster) {<a href="#hs-product-video">Видеообзор</a>}
-          @@if (context.support) {<a href="#hs-product-instructions">Инструкция и документы</a>}
-          @@if (context.delivery) {<a href="#hs-product-showroom">Попробовать в шоуруме</a>}
-          @@if (context.categoryHref) {<a href="@@categoryHref">@@categoryLabel</a>}
-        </div>
+        @@if (context.videoPoster || context.support || context.delivery || context.categoryHref) {
+          @@if (context.specs) {
+            <button class="hs-plain hs-product-detail__all collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hs-product-quick-links" aria-expanded="false" aria-controls="hs-product-quick-links">
+              Все характеристики <span aria-hidden="true"></span>
+            </button>
+          }
+          <div id="hs-product-quick-links" class="@@if (context.specs) {collapse}">
+            <div class="hs-product-detail__quick">
+              @@if (context.videoPoster) {<a href="#hs-product-video">Видеообзор</a>}
+              @@if (context.support) {<a href="#hs-product-instructions">Инструкция и документы</a>}
+              @@if (context.delivery) {<a href="#hs-product-showroom">Попробовать в шоуруме</a>}
+              @@if (context.categoryHref) {<a href="@@categoryHref">@@categoryLabel</a>}
+            </div>
+          </div>
+        }
+        @@if (context.specs && !context.videoPoster && !context.support && !context.delivery && !context.categoryHref) {
+          <a class="hs-product-detail__all" href="#hs-product-specs">Все характеристики</a>
+        }
       </div>
       @@include('pages/catalog/product-detail/product-purchase.html',{"id":"@@id","model":"@@model","available":@@available,"alternateHref":"@@alternateHref","alternateImage":"@@alternateImage","alternateName":"@@alternateName","alternateStock":"@@alternateStock","price":"@@price","stock":"@@stock","marketPrice":"@@marketPrice","split":@@split,"splitPayment":"@@splitPayment","splitTerms":"@@splitTerms","splitPeriod":"@@splitPeriod","splitToday":"@@splitToday","splitSchedule":"@@splitSchedule","promoCode":"@@promoCode","promoDiscount":"@@promoDiscount","promoTerms":"@@promoTerms","delivery":@@delivery,"support":@@support})
     </div>
