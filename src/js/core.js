@@ -1,5 +1,19 @@
 import initHeader from '../layout/header.js';
 
+// Допустимые символы совпадают с pattern телефонных полей.
+const nonPhoneChars = /[^\d\s+()-]/g;
+
+function filterPhone(event) {
+  const input = event.target;
+  if (input.type !== 'tel' || event.isComposing) return;
+  const { value, selectionStart } = input;
+  const filtered = value.replace(nonPhoneChars, '');
+  if (filtered === value) return;
+  const cursor = value.slice(0, selectionStart).replace(nonPhoneChars, '').length;
+  input.value = filtered;
+  input.setSelectionRange(cursor, cursor);
+}
+
 function formatPhone(input) {
   if (!input.value || !input.validity.valid) return;
   const digits = input.value.replace(/\D/g, '');
@@ -10,6 +24,14 @@ function formatPhone(input) {
 
 export default function initCore() {
   initHeader();
+  document.addEventListener('beforeinput', (event) => {
+    // Не затираем выделенную часть номера при вводе букв.
+    if (event.target.type === 'tel' && !event.isComposing && event.data && !event.data.replace(nonPhoneChars, '')) {
+      event.preventDefault();
+    }
+  });
+  document.addEventListener('input', filterPhone);
+  document.addEventListener('compositionend', filterPhone);
   document.addEventListener('focusout', (event) => {
     if (event.target.matches('[data-hs-phone]')) formatPhone(event.target);
   });

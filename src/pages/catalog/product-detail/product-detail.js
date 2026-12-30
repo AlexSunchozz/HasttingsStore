@@ -116,13 +116,6 @@ function initForms(product) {
     field.hidden = !hsProductPackage;
   });
 
-  const carry = product.querySelector('[data-hs-product-carry]');
-  carry?.addEventListener('change', () => {
-    const lift = product.querySelector('[data-hs-product-lift]');
-    lift.hidden = !carry.checked;
-    lift.querySelectorAll('input').forEach((input) => { input.disabled = !carry.checked; });
-  });
-
   const review = product.querySelector('[data-hs-product-review-text]');
   review?.addEventListener('input', () => {
     product.querySelector('[data-hs-product-review-count]').textContent =

@@ -28,11 +28,7 @@
             <h3>Куда доставить</h3>
             <label>Город или населённый пункт * <input class="form-control" name="city" autocomplete="address-level2" placeholder="Например, Москва или посёлок Лесной" required /></label>
             <label>Адрес * <input class="form-control" name="address" autocomplete="street-address" placeholder="Улица, дом, корпус или СНТ и номер участка" required /><small>Адрес можно вписать вручную, включая СНТ и коттеджные посёлки.</small></label>
-            <label class="form-check d-flex"><input class="form-check-input" type="checkbox" name="carryUp" data-hs-product-carry /><span>Нужен подъём на этаж</span></label>
-            <div class="hs-product-modal__fields" data-hs-product-lift hidden>
-              <label>Этаж <input class="form-control" name="floor" type="number" inputmode="numeric" disabled /></label>
-              <label class="form-check d-flex align-self-end"><input class="form-check-input" type="checkbox" name="lift" disabled /><span>Есть лифт</span></label>
-            </div>
+            <label class="form-check d-flex"><input class="form-check-input" type="checkbox" name="carryUp" /><span>Нужен подъём на этаж</span></label>
             <label>Комментарий <textarea class="form-control" name="comment" rows="3" placeholder="Подъезд, особенности проезда, размеры лифта, желаемая дата доставки"></textarea></label>
             <h3>Как с вами связаться</h3>
             <div class="hs-product-modal__fields">
