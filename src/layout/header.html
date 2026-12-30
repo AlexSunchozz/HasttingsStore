@@ -79,7 +79,7 @@
           <img src="@@root/img/header/phone.svg" alt="" />
         </button>
         <button class="hs-plain hs-header__search" aria-label="Поиск" data-hs-panel="search"></button>
-        <a class="hs-header__cart" aria-label="Корзина" data-hs-link></a>
+        <button class="hs-plain hs-header__cart" type="button" aria-label="Корзина" data-hs-cart-trigger data-bs-toggle="offcanvas" data-bs-target="#hs-cart" aria-controls="hs-cart"><span class="hs-cart-count" data-hs-cart-count hidden></span></button>
         <a class="hs-header__profile" aria-label="Профиль" data-hs-link></a>
         <button class="hs-plain hs-header__toggle d-xl-none" aria-label="Меню" data-hs-panel="menu"></button>
       </div>
@@ -89,7 +89,7 @@
     <a class="hs-plain" href="@@homeHref"><img src="@@root/img/header/home.svg" alt="" />Главная</a>
     <button class="hs-plain" type="button" data-hs-panel="catalog"><img src="@@root/img/header/catalog.svg" alt="" />Каталог</button>
     <button class="hs-plain" data-hs-panel="search"><img src="@@root/img/header/find.svg" alt="" />Поиск</button>
-    <a class="hs-plain" data-hs-link><img src="@@root/img/header/basket.svg" alt="" />Корзина</a>
+    <button class="hs-plain" type="button" data-hs-cart-trigger data-bs-toggle="offcanvas" data-bs-target="#hs-cart" aria-controls="hs-cart"><img src="@@root/img/header/basket.svg" alt="" />Корзина<span class="hs-cart-count" data-hs-cart-count hidden></span></button>
     <a class="hs-plain" data-hs-link><img src="@@root/img/header/person.svg" alt="" />Профиль</a>
   </nav>
 </header>

@@ -1,0 +1,103 @@
+<div class="modal fade hs-modal hs-product-modal@@if (context.wide) { hs-product-modal--wide}@@if (context.narrow) { hs-product-modal--narrow}" id="hs-product-@@code" tabindex="-1" aria-labelledby="hs-product-@@code-title">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content hs-modal__card">
+      <button class="btn-close hs-modal__close" type="button" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      <div class="modal-body hs-product-modal__body">
+        <div data-hs-product-form-header>
+          <h2 id="hs-product-@@code-title">@@title</h2>
+          @@if (context.copy) {<p>@@copy</p>}
+        </div>
+        <form data-hs-form="product-@@code" data-hs-product-form @@if (context.invoice || context.review) {data-hs-attachment-form}>
+          <input type="hidden" name="product" />
+          <input type="hidden" name="sku" />
+          @@if (context.invoice || context.deliveryForm || context.review) {
+            @@include('pages/catalog/product-detail/product-modal-summary.html',{"showQuantity":"@@quantity","showPackage":"@@packageDetails"})
+          }
+          @@if (context.invoice) {
+            <label>Имя <input class="form-control" name="name" autocomplete="name" placeholder="Имя" /></label>
+            <div class="hs-product-modal__fields">
+              <label>Телефон * @@include('ui/form-phone/form-phone.html',{"required":true})</label>
+              <label>Почта * <input class="form-control" type="email" name="email" autocomplete="email" placeholder="Для отправки счёта" required /></label>
+            </div>
+            <div><h3>Реквизиты и детали заказа</h3><p>Прикрепите реквизиты файлом или укажите их в комментарии. Также можно передать их менеджеру после обращения.</p></div>
+            <label>Компания / ИП <input class="form-control" name="company" autocomplete="organization" placeholder="Название компании или ФИО ИП" /></label>
+            <label>Комментарий <textarea class="form-control" name="comment" rows="3" placeholder="Реквизиты, город доставки и пожелания к заказу"></textarea></label>
+            @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"product-invoice","label":"Прикрепить реквизиты"})
+          }
+          @@if (context.deliveryForm) {
+            <h3>Куда доставить</h3>
+            <label>Город или населённый пункт * <input class="form-control" name="city" autocomplete="address-level2" placeholder="Например, Москва или посёлок Лесной" required /></label>
+            <label>Адрес * <input class="form-control" name="address" autocomplete="street-address" placeholder="Улица, дом, корпус или СНТ и номер участка" required /><small>Адрес можно вписать вручную, включая СНТ и коттеджные посёлки.</small></label>
+            <label class="form-check d-flex"><input class="form-check-input" type="checkbox" name="carryUp" data-hs-product-carry /><span>Нужен подъём на этаж</span></label>
+            <div class="hs-product-modal__fields" data-hs-product-lift hidden>
+              <label>Этаж <input class="form-control" name="floor" type="number" inputmode="numeric" disabled /></label>
+              <label class="form-check d-flex align-self-end"><input class="form-check-input" type="checkbox" name="lift" disabled /><span>Есть лифт</span></label>
+            </div>
+            <label>Комментарий <textarea class="form-control" name="comment" rows="3" placeholder="Подъезд, особенности проезда, размеры лифта, желаемая дата доставки"></textarea></label>
+            <h3>Как с вами связаться</h3>
+            <div class="hs-product-modal__fields">
+              <label>Имя <input class="form-control" name="name" autocomplete="name" placeholder="Имя" /></label>
+              <label>Телефон * @@include('ui/form-phone/form-phone.html',{"required":true})</label>
+            </div>
+          }
+          @@if (context.review) {
+            <fieldset class="hs-product-modal__rating">
+              <legend>Выберите оценку *</legend>
+              <!-- Figma 2:3593. Общий SVG для пяти полей рейтинга. -->
+              <div>
+                <input type="radio" name="rating" id="hs-product-rating-1" value="1" aria-label="1 из 5" required /><label for="hs-product-rating-1" aria-hidden="true"></label>
+                <input type="radio" name="rating" id="hs-product-rating-2" value="2" aria-label="2 из 5" /><label for="hs-product-rating-2" aria-hidden="true"></label>
+                <input type="radio" name="rating" id="hs-product-rating-3" value="3" aria-label="3 из 5" /><label for="hs-product-rating-3" aria-hidden="true"></label>
+                <input type="radio" name="rating" id="hs-product-rating-4" value="4" aria-label="4 из 5" /><label for="hs-product-rating-4" aria-hidden="true"></label>
+                <input type="radio" name="rating" id="hs-product-rating-5" value="5" aria-label="5 из 5" /><label for="hs-product-rating-5" aria-hidden="true"></label>
+              </div>
+            </fieldset>
+            <label>Что понравилось <textarea class="form-control" name="pros" rows="3" placeholder="Например: удобно тренироваться, тихо работает, легко складывается"></textarea></label>
+            <label>Что не понравилось <textarea class="form-control" name="cons" rows="3" placeholder="Например: что оказалось неудобным, чего не хватило или что хотелось бы улучшить."></textarea></label>
+            <label>Общие впечатления <textarea class="form-control" name="review" rows="3" maxlength="3000" data-hs-product-review-text aria-describedby="hs-product-review-count" placeholder="Как давно пользуетесь дорожкой? Удобно ли тренироваться, складывать и хранить её?"></textarea><small id="hs-product-review-count" data-hs-product-review-count>0 / 3 000</small></label>
+            <div><h3>Фотографии</h3><p>Покажите дорожку дома или детали, о которых пишете.</p></div>
+            @@include('pages/contacts/contacts-request/contacts-request-upload.html',{"id":"product-review","label":"Добавить фото или видео","accept":".jpg,.jpeg,.png,.webp,.mp4,.mov","uploadHint":"Фото: JPG, PNG, WEBP — до 5 файлов, каждый до 10 МБ.<br />Видео: MP4, MOV — до 1 файла.","reviewMedia":true})
+            <div class="hs-product-modal__fields">
+              <label>Имя * <input class="form-control" name="name" autocomplete="name" placeholder="Имя для публикации" required /><small>Будет видно рядом с отзывом</small></label>
+              <label>Электронная почта <input class="form-control" type="email" name="email" autocomplete="email" placeholder="Для связи по отзыву" /><small>Видна только сотрудникам</small></label>
+            </div>
+          }
+          @@if (context.priceMatch) {
+            <label>Имя * <input class="form-control" name="name" autocomplete="name" placeholder="Имя" required /></label>
+            <div class="hs-product-modal__fields">
+              <label>Телефон * @@include('ui/form-phone/form-phone.html',{"required":true})</label>
+              <label>Почта <input class="form-control" type="email" name="email" autocomplete="email" placeholder="Почта" /></label>
+            </div>
+            <label>Продукт * <input class="form-control" name="productName" readonly required /></label>
+            <label>Ссылка на товар другого магазина * <input class="form-control" type="url" name="competitorUrl" placeholder="https://" required /></label>
+            <label>Сообщение <textarea class="form-control" name="comment" rows="3" placeholder="Сообщение"></textarea></label>
+          }
+          @@if (context.oneClick || context.preorder) {
+            <input class="form-control" name="name" autocomplete="name" placeholder="Имя" aria-label="Имя" required />
+            @@include('ui/form-phone/form-phone.html',{"plain":true,"required":true})
+          }
+          @@if (context.manager) {
+            <textarea class="form-control" name="comment" rows="3" aria-label="Сообщение" placeholder="Сообщение" required></textarea>
+            <input class="form-control" name="contact" placeholder="Телефон или почта для ответа" aria-label="Телефон или почта для ответа" required />
+          }
+          @@include('layout/form-consents.html',{"id":"product-@@code","checkClass":"", "groupClass":""})
+          <div class="hs-modal__actions d-flex align-items-center">
+            <button class="hs-button flex-grow-1" type="submit">@@submit</button>
+            @@if (context.channels) {@@include('pages/contacts/contacts-messengers.html',{"light":false,"size":24})}
+          </div>
+          @@if (context.requiredNote) {<small>* Обязательные поля</small>}
+        </form>
+        @@if (context.invoice) {
+          <div data-hs-product-invoice-success hidden>
+            <header>
+              <h2 id="hs-product-invoice-success-title" tabindex="-1">Запрос на счёт отправлен</h2>
+              <p>Менеджер свяжется с вами в рабочее время, уточнит детали заказа и сообщит, когда счёт будет готов. Готовый счёт отправим на указанную почту.</p>
+            </header>
+            @@include('pages/catalog/product-detail/product-modal-summary.html',{"showQuantity":"","showPackage":"","success":true})
+            <button class="hs-button w-100" type="button" data-bs-dismiss="modal">Вернуться к товару</button>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>

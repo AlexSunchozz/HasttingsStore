@@ -7,7 +7,7 @@
       </div>
       <div class="modal-body">
         <!-- Источник видео подключается при интеграции. -->
-        <video class="hs-video-modal__player w-100" controls playsinline preload="none" aria-labelledby="@@id-modal-title"></video>
+        <video class="hs-video-modal__player w-100" controls playsinline preload="none" aria-labelledby="@@id-modal-title" @@if (context.src) {src="@@src"}></video>
       </div>
     </div>
   </div>

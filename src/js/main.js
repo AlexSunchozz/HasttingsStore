@@ -1,4 +1,6 @@
 import initCore from './core.js';
+import initCart from '../sections/cart/cart.js';
+import initProductDetail from '../pages/catalog/product-detail/product-detail.js';
 import initHero from '../pages/index/hero/hero.js';
 import initFeaturedProducts from '../pages/index/featured-products/featured-products.js';
 import initSpecialOffers from '../pages/index/special-offers/special-offers.js';
@@ -12,6 +14,8 @@ import initArticleContent from '../pages/blog/article-content/article-content.js
 import initHomeGym from '../pages/home-gym/home-gym.js';
 import initProfessionalCase from '../pages/professional-equipment/professional-case/professional-case.js';
 initCore();
+initCart();
+initProductDetail();
 initHero();
 initFeaturedProducts();
 initSpecialOffers();

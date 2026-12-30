@@ -1,0 +1,13 @@
+<nav class="hs-product-detail__navigation hs-product-detail__navigation--@@placement" aria-label="Разделы товара">
+  <ul class="list-unstyled">
+    @@if (context.description) {<li><a href="#hs-product-description">Описание</a></li>}
+    @@if (context.specs) {<li><a href="#hs-product-specs">Характеристики</a></li>}
+    @@if (context.videoPoster) {<li><a href="#hs-product-video">Видеообзор</a></li>}
+    @@if (context.support) {<li><a href="#hs-product-instructions">Инструкция</a></li>}
+    @@if (context.reviews || context.rating) {<li><a href="#hs-product-reviews">Отзывы</a></li>}
+    @@if (context.faq) {<li><a href="#hs-product-questions">Вопросы</a></li>}
+    @@if (context.delivery) {<li><a href="#hs-product-delivery">Доставка</a></li>}
+    @@if (context.support) {<li><a href="#hs-product-support">Гарантия и сервис</a></li>}
+    @@if (context.comparison) {<li><a href="#hs-product-comparison">Аналоги</a></li>}
+  </ul>
+</nav>

@@ -1,0 +1,56 @@
+<main class="hs-product-detail" aria-labelledby="hs-product-title" data-hs-product-detail data-hs-cart-product data-hs-cart-name="@@name" data-hs-cart-sku="@@sku" data-hs-cart-amount="@@amount" data-hs-cart-available="@@if (context.available) {true}@@if (!context.available) {false}" data-hs-product-id="@@id" @@if (context.primaryImage) {data-hs-product-image="@@root/img/@@primaryImage"} data-hs-product-package="@@packageLine">
+  @@include('ui/breadcrumbs/breadcrumbs.html',{"items":"[{label:'Главная',href:'/'},{label:'Каталог',href:'/catalog'},{label:'Беговые дорожки',href:'/catalog?type=treadmills'},{label:'@@name',href:''}]"})
+  @@include('pages/catalog/product-detail/product-navigation.html',{"description":"@@description","specs":"@@specs","videoPoster":"@@videoPoster","support":@@support,"reviews":"@@reviews","rating":"@@rating","faq":"@@faq","delivery":@@delivery,"comparison":"@@comparison","placement":"top"})
+  <section class="hs-product-detail__hero" data-hs-product-hero>
+    <div class="hs-wrap hs-product-detail__layout">
+      <header class="hs-product-detail__identity">
+        <p class="hs-product-detail__sku">Артикул @@sku</p>
+        <h1 id="hs-product-title">@@name</h1>
+        @@if (context.rating) {<a class="hs-plain hs-product-detail__rating-link" href="#hs-product-reviews"><span aria-hidden="true">★★★★★</span> @@rating · @@reviewCount</a>}
+        @@if (context.brand) {<a class="hs-product-detail__brand" href="@@brandHref">Бренд @@brand</a>}
+      </header>
+      @@if (context.gallery) {
+        <div class="hs-product-gallery" data-hs-product-gallery>
+          <div class="swiper hs-product-gallery__slider" data-hs-product-slider aria-label="Галерея товара">
+            <div class="swiper-wrapper">@@loop('pages/catalog/product-detail/product-photo.html','data/product-detail/@@gallery')</div>
+          </div>
+          <div class="hs-product-gallery__thumbs" data-hs-product-thumbs aria-label="Миниатюры"></div>
+          <template data-hs-product-thumb><button class="hs-plain" type="button"><img width="128" height="102" alt="" /></button></template>
+        </div>
+      }
+      <div class="hs-product-detail__intro">
+        @@if (context.summary) {<p class="hs-product-detail__use">@@use</p><p class="hs-product-detail__excerpt">@@summary</p>}
+        @@if (context.shortSpecs) {
+          <dl class="hs-product-detail__short">@@loop('pages/catalog/product-detail/product-spec.html','data/product-detail/@@shortSpecs')</dl>
+        }
+        @@if (context.specs) {<a class="hs-product-detail__all" href="#hs-product-specs">Все характеристики <span aria-hidden="true"></span></a>}
+        <div class="hs-product-detail__quick">
+          @@if (context.videoPoster) {<a href="#hs-product-video">Видеообзор</a>}
+          @@if (context.support) {<a href="#hs-product-instructions">Инструкция и документы</a>}
+          @@if (context.delivery) {<a href="#hs-product-showroom">Попробовать в шоуруме</a>}
+          @@if (context.categoryHref) {<a href="@@categoryHref">@@categoryLabel</a>}
+        </div>
+      </div>
+      @@include('pages/catalog/product-detail/product-purchase.html',{"id":"@@id","model":"@@model","available":@@available,"alternateHref":"@@alternateHref","alternateImage":"@@alternateImage","alternateName":"@@alternateName","alternateStock":"@@alternateStock","price":"@@price","stock":"@@stock","marketPrice":"@@marketPrice","split":@@split,"splitPayment":"@@splitPayment","splitTerms":"@@splitTerms","splitPeriod":"@@splitPeriod","splitToday":"@@splitToday","splitSchedule":"@@splitSchedule","promoCode":"@@promoCode","promoDiscount":"@@promoDiscount","promoTerms":"@@promoTerms","delivery":@@delivery,"support":@@support})
+    </div>
+  </section>
+  @@include('pages/catalog/product-detail/product-sticky.html',{"name":"@@name","primaryImage":"@@primaryImage","price":"@@price","monthly":"@@monthly","monthlyShort":"@@monthlyShort","id":"@@id","available":@@available,"description":"@@description","specs":"@@specs","videoPoster":"@@videoPoster","support":@@support,"reviews":"@@reviews","rating":"@@rating","faq":"@@faq","delivery":@@delivery,"comparison":"@@comparison","reviewCount":"@@reviewCount"})
+  @@include('pages/catalog/product-detail/product-benefits.html')
+  @@if (context.bundle) {@@include('pages/catalog/product-detail/product-bundle.html',{"bundle":"@@bundle","bundleName":"@@bundleName","bundleId":"@@bundleId","bundleAmount":"@@bundleAmount","bundlePrice":"@@bundlePrice","bundleSavings":"@@bundleSavings","bundleCopy":"@@bundleCopy","available":@@available})}
+  @@if (context.videoPoster) {@@include('pages/catalog/product-detail/product-video.html',{"videoPoster":"@@videoPoster","videoAlt":"@@videoAlt","videoCopy":"@@videoCopy","delivery":@@delivery})}
+  @@if (context.description) {@@include('pages/catalog/product-detail/product-description.html',{"descriptionTitle":"@@descriptionTitle","description":"@@description","features":"@@features","repeatFeatures":@@repeatFeatures,"storageCopy":"@@storageCopy","storageTitle":"@@storageTitle","storageImage":"@@storageImage","storageImageAlt":"@@storageImageAlt","storageFacts":"@@storageFacts","dimensions":"@@dimensions","specs":"@@specs","packageSpecs":"@@packageSpecs"})}
+  @@if (context.specs) {@@include('pages/catalog/product-detail/product-specifications.html',{"specs":"@@specs","model":"@@model","packageSpecs":"@@packageSpecs","includedItems":"@@includedItems"})}
+  @@if (context.delivery) {@@include('pages/catalog/product-detail/product-delivery.html',{"model":"@@shortModel","storageImage":"@@storageImage","storageImageAlt":"@@storageImageAlt"})}
+  @@if (context.support) {@@include('pages/catalog/product-detail/product-support.html',{"model":"@@shortModel","instructionHref":"@@instructionHref"})}
+  @@if (context.reviews || context.rating) {@@include('pages/catalog/product-detail/product-reviews.html',{"model":"@@model","reviews":"@@reviews","rating":"@@rating","ratingBreakdown":"@@ratingBreakdown","reviewCount":"@@reviewCount","faq":"@@faq"})}
+  @@if (context.faq) {@@include('pages/blog/article-faq/article-faq.html',{"productFaq":"@@faq","productTitle":"Вопросы о&nbsp;дорожке <span class='hs-accent'>и&nbsp;покупке</span>"})}
+  @@include('pages/index/equipment-selection/equipment-selection.html',{"productBusiness":true})
+  @@if (context.comparison) {@@include('pages/catalog/product-detail/product-comparison.html',{"comparison":"@@comparison"})}
+  @@include('pages/index/new-arrivals/new-arrivals.html',{"title":"Хиты продаж","modifier":"hs-new-arrivals--catalog"})
+  @@include('pages/index/journal/journal.html',{"related":true,"title":"Как выбрать беговую дорожку <span class='hs-accent'>для&nbsp;дома</span>"})
+  @@include('pages/catalog/catalog-popular-searches/catalog-popular-searches.html',{"productSearches":true})
+  @@include('pages/index/featured-products/featured-products.html',{"title":"Вы недавно посмотрели","modifier":"hs-featured-products--catalog"})
+  @@include('pages/catalog/catalog-newsletter/catalog-newsletter.html')
+  @@loop('pages/catalog/product-detail/product-modal.html','data/product-detail/forms.json')
+  @@if (context.videoPoster) {@@include('ui/video-modal/video-modal.html',{"id":"hs-product-video-modal","title":"Дорожка в работе","src":"@@videoUrl"})}
+</main>

@@ -1,0 +1,30 @@
+<!-- Figma 84:8151. -->
+<section class="hs-product-section hs-product-description" id="hs-product-description" aria-labelledby="hs-product-description-title">
+  <div class="hs-wrap">
+    <header class="hs-product-section__header">
+      <div><h2 class="hs-title" id="hs-product-description-title">@@descriptionTitle</h2><p>@@description</p></div>
+      @@if (context.specs) {<a class="hs-button hs-button--secondary" href="#hs-product-specs">К характеристикам</a>}
+    </header>
+    @@if (context.features) {
+      <div class="hs-product-description__features">
+        @@loop('pages/catalog/product-detail/product-feature.html','data/product-detail/@@features')
+        @@if (context.repeatFeatures) {@@loop('pages/catalog/product-detail/product-feature.html','data/product-detail/@@features')}
+      </div>
+    }
+    @@if (context.storageCopy) {
+      <div class="hs-product-description__storage">
+        <div class="hs-product-description__storage-intro">
+          <h3 class="hs-title">@@storageTitle</h3><p>@@storageCopy</p>
+        </div>
+        @@if (context.storageImage) {<img src="@@root/img/@@storageImage" width="768" height="512" alt="@@storageImageAlt" loading="lazy" />}
+        <div class="hs-product-description__storage-details">
+          @@if (context.packageSpecs) {<a class="hs-button hs-button--secondary" href="#hs-product-package">Размеры дорожки и упаковки</a>}
+          @@if (context.storageFacts) {<dl class="hs-product-description__facts">@@loop('pages/catalog/product-detail/product-spec.html','data/product-detail/@@storageFacts')</dl>}
+          @@if (context.dimensions) {
+            <dl class="hs-product-description__dimensions">@@loop('pages/catalog/product-detail/product-spec.html','data/product-detail/@@dimensions')</dl>
+          }
+        </div>
+      </div>
+    }
+  </div>
+</section>

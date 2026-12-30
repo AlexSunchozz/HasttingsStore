@@ -1,0 +1,72 @@
+[
+  {
+    "code": "price-match",
+    "title": "Нашли дешевле",
+    "copy": "Акция действует при наличии товара у конкурентов и актуальности цены.",
+    "submit": "Отправить",
+    "priceMatch": true,
+    "wide": true,
+    "requiredNote": true
+  },
+  {
+    "code": "one-click",
+    "title": "Купить в один клик",
+    "copy": "Оставьте контакт — менеджер свяжется, уточнит детали и поможет оформить заказ.",
+    "submit": "Жду звонка",
+    "oneClick": true,
+    "narrow": true,
+    "channels": true
+  },
+  {
+    "code": "invoice",
+    "title": "Запросить счёт",
+    "copy": "Для корпоративных и оптовых заказов рассчитаем специальную цену с учётом объёма. Оставьте контакты и реквизиты — менеджер подготовит предложение и счёт.",
+    "submit": "Запросить счёт",
+    "invoice": true,
+    "wide": true,
+    "quantity": "yes",
+    "packageDetails": "",
+    "channels": true,
+    "requiredNote": true
+  },
+  {
+    "code": "preorder",
+    "title": "Оформить предзаказ",
+    "copy": "Если нужна именно эта модель, оставьте контакты. Сообщим возможность поставки и ориентировочные сроки.",
+    "submit": "Отправить заявку",
+    "preorder": true,
+    "narrow": true,
+    "channels": true
+  },
+  {
+    "code": "delivery-request",
+    "title": "Рассчитать доставку",
+    "copy": "Укажите адрес и условия получения. Менеджер свяжется с вами и рассчитает стоимость доставки.",
+    "submit": "Рассчитать доставку",
+    "deliveryForm": true,
+    "wide": true,
+    "quantity": "yes",
+    "packageDetails": "yes",
+    "requiredNote": true
+  },
+  {
+    "code": "review",
+    "title": "Оставить отзыв",
+    "copy": "Поделитесь опытом использования дорожки. Отзыв поможет другим покупателям с выбором.",
+    "submit": "Отправить отзыв",
+    "review": true,
+    "wide": true,
+    "quantity": "",
+    "packageDetails": "",
+    "requiredNote": true
+  },
+  {
+    "code": "manager",
+    "title": "Связаться с отделом продаж",
+    "copy": "Поможем подобрать оборудование и подготовим предложение. Для какого объекта выбираете тренажёры?",
+    "submit": "Отправить сообщение",
+    "manager": true,
+    "narrow": true,
+    "channels": true
+  }
+]

@@ -1,0 +1,75 @@
+<!-- Figma 84:7939, 2:3449, 2:3706. -->
+<div class="hs-product-purchase@@if (!context.available) { hs-product-purchase--unavailable}" data-hs-purchase>
+  @@if (context.available) {
+    <div class="nav hs-product-purchase__tabs" role="tablist" aria-label="Тип покупателя">
+      <button class="hs-plain active" type="button" role="tab" id="hs-product-personal-tab" data-bs-toggle="tab" data-bs-target="#hs-product-personal" aria-controls="hs-product-personal" aria-selected="true">Для себя</button>
+      <button class="hs-plain" type="button" role="tab" id="hs-product-business-tab" data-bs-toggle="tab" data-bs-target="#hs-product-business" aria-controls="hs-product-business" aria-selected="false">Для бизнеса</button>
+    </div>
+    @@include('pages/catalog/product-detail/product-price.html',{"stock":"@@stock","price":"@@price","marketPrice":"@@marketPrice"})
+    <button class="hs-plain text-decoration-underline align-self-start" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-price-match">Нашли дешевле?</button>
+    <div class="tab-content">
+      <div class="tab-pane show active" id="hs-product-personal" role="tabpanel" aria-labelledby="hs-product-personal-tab">
+        <div class="hs-product-purchase__options">
+          @@if (context.split) {@@include('pages/catalog/product-detail/product-split.html',{"splitPayment":"@@splitPayment","splitTerms":"@@splitTerms","splitPeriod":"@@splitPeriod","splitToday":"@@splitToday","splitSchedule":"@@splitSchedule"})}
+          @@if (context.promoCode) {
+            <div class="hs-product-purchase__offer">
+              <p class="d-flex justify-content-between gap-2"><span>Промокод на этот товар</span><strong>@@promoDiscount</strong></p>
+              <button type="button" class="hs-plain hs-product-purchase__code" data-hs-product-copy="@@promoCode">
+                <strong>@@promoCode</strong><img src="@@root/img/product-detail/copy.svg" width="16" height="16" alt="" />
+              </button>
+              <p data-hs-product-copy-status aria-live="polite">@@promoTerms</p>
+            </div>
+          }
+          <div class="hs-product-purchase__action d-none d-md-grid">
+            <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-one-click">Купить в один клик</button>
+            <p>Оставьте телефон — менеджер уточнит детали и поможет оформить заказ.</p>
+          </div>
+          <div class="hs-product-purchase__action d-none d-md-grid">
+            <button class="hs-button hs-product-detail__dark-button" type="button" data-hs-product-cart="@@id">Добавить в корзину</button>
+            <p>Оформление без регистрации</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane" id="hs-product-business" role="tabpanel" aria-labelledby="hs-product-business-tab">
+        <div class="hs-product-purchase__action">
+          <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-invoice">Запросить счёт</button>
+          <p>Реквизиты можно приложить к заявке.</p>
+        </div>
+      </div>
+    </div>
+  }
+  @@if (!context.available) {
+    <div class="hs-product-purchase__unavailable-intro">
+      <p class="hs-product-purchase__stock hs-product-purchase__stock--out">Нет в наличии</p>
+      <h2>Этой модели сейчас нет</h2>
+      <p>Предложим похожий вариант с учётом задач и важных характеристик.</p>
+    </div>
+    @@if (context.alternateHref) {
+      <div class="hs-product-purchase__recommendation">
+        <p>Похожая модель</p>
+        <div class="hs-product-purchase__offer">
+          <div class="hs-product-purchase__alternate">
+            @@if (context.alternateImage) {<img src="@@root/img/@@alternateImage" width="72" height="72" alt="" loading="lazy" />}
+            <div><strong>@@alternateName</strong>@@if (context.alternateStock) {<p class="hs-product-purchase__stock">@@alternateStock</p>}</div>
+          </div>
+          <a class="hs-button hs-button--secondary w-100" href="@@alternateHref">Посмотреть аналог</a>
+        </div>
+      </div>
+    }
+    <div class="hs-product-purchase__action">
+      <strong>Ищете именно @@model?</strong>
+      <p>Оставьте заявку — менеджер уточнит возможность поставки и сообщит актуальные сроки.</p>
+      <button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-preorder">Оформить предзаказ</button>
+      <p>Сообщим, как только появится в наличии</p>
+    </div>
+  }
+  @@if (context.available) {<ul class="hs-product-purchase__services list-unstyled">
+    @@if (context.delivery) {
+      <li><a href="#hs-product-delivery"><img src="@@root/img/product-detail/delivery.svg" width="20" height="20" alt="" />Доставка и подъём на этаж</a></li>
+      <li><a href="#hs-product-showroom"><img src="@@root/img/product-detail/pickup.svg" width="20" height="20" alt="" />Шоурум и самовывоз в Москве</a></li>
+    }
+    @@if (context.support) {<li><a href="#hs-product-support"><img src="@@root/img/product-detail/warranty.svg" width="20" height="20" alt="" />Гарантия до 2 лет и сервис</a></li>}
+    <li data-hs-product-retail-service><a href="/buyers/assembly"><img src="@@root/img/product-detail/assembly.svg" width="20" height="20" alt="" />Услуги сборки и настройки</a></li>
+    <li data-hs-product-business-service hidden><a href="/buyers/return"><img src="@@root/img/product-detail/assembly.svg" width="20" height="20" alt="" />Условия возврата</a></li>
+  </ul>}
+</div>

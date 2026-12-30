@@ -1,0 +1,18 @@
+<article class="hs-product-review" @@if (context.extra) {data-hs-product-review-extra hidden}>
+  <header>
+    <h3>@@author</h3>
+    <time datetime="@@date">@@dateLabel</time>
+    @@if (context.attribution) {<p class="hs-product-review__attribution">@@attribution</p>}
+  </header>
+  <p>@@text@@if (context.continuation) { <span class="hs-product-review__continuation">@@continuation</span>}</p>
+  <div class="hs-product-review__actions">
+    @@if (context.fullText) {
+      <details><summary>Читать полностью</summary><p>@@fullText</p></details>
+    }
+    @@if (context.readMore && !context.fullText) {
+      <a data-hs-review-full @@if (context.fullHref) {href="@@fullHref"}@@if (!context.fullHref) {aria-disabled="true"}>Читать полностью</a>
+    }
+    <a data-hs-review-source @@if (context.source) {href="@@source"}@@if (!context.source) {aria-disabled="true"}>Источник отзыва</a>
+  </div>
+  @@if (context.image) {<img src="@@root/img/@@image" width="187" height="158" alt="@@imageAlt" loading="lazy" />}
+</article>

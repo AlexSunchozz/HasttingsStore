@@ -1,6 +1,7 @@
-<section class="hs-article-faq@@if (context.professional) { hs-article-faq--professional hs-professional__edge}@@if (context.rehabilitation) { hs-article-faq--rehabilitation}"@@if (context.homeGym) { id="hs-home-gym-faq"} aria-labelledby="hs-article-faq-title">
+<section class="hs-article-faq@@if (context.professional) { hs-article-faq--professional hs-professional__edge}@@if (context.rehabilitation) { hs-article-faq--rehabilitation}"@@if (context.homeGym) { id="hs-home-gym-faq"}@@if (context.productFaq) { id="hs-product-questions"} aria-labelledby="hs-article-faq-title">
   <div class="hs-wrap hs-article-faq__inner">
-    @@if (!context.homeGym && !context.professional && !context.rehabilitation) {<h2 class="hs-title" id="hs-article-faq-title">Частые вопросы</h2>}
+    @@if (!context.homeGym && !context.professional && !context.rehabilitation && !context.productFaq) {<h2 class="hs-title" id="hs-article-faq-title">Частые вопросы</h2>}
+    @@if (context.productFaq) {<h2 class="hs-title" id="hs-article-faq-title">@@productTitle</h2>}
     @@if (context.rehabilitation) {<h2 class="hs-title" id="hs-article-faq-title">Что&nbsp;важно знать <span class="hs-accent">до&nbsp;заказа</span></h2>}
     @@if (context.homeGym) {<h2 class="hs-title" id="hs-article-faq-title">Что&nbsp;важно знать <span class="hs-accent">перед&nbsp;заказом</span></h2>}
     @@if (context.professional) {
@@ -12,7 +13,8 @@
     <div class="hs-article-faq__layout">
       <div class="hs-article-faq__list">
         <!-- Тексты FAQ в Figma bANLTiRBVGmprSswDij02N: статья 17:5857, домашний зал 2:8992. -->
-        @@if (!context.homeGym && !context.professional && !context.rehabilitation) {@@loop('pages/blog/article-faq/question.html','data/article-faq.json')}
+        @@if (!context.homeGym && !context.professional && !context.rehabilitation && !context.productFaq) {@@loop('pages/blog/article-faq/question.html','data/article-faq.json')}
+        @@if (context.productFaq) {@@loop('pages/blog/article-faq/question.html','data/product-detail/@@productFaq')}
         @@if (context.homeGym) {@@loop('pages/blog/article-faq/question.html','data/home-gym/faq.json')}
         @@if (context.professional) {@@loop('pages/blog/article-faq/question.html','data/professional-equipment/faq.json')}
         @@if (context.rehabilitation) {@@loop('pages/blog/article-faq/question.html','data/rehabilitation/faq.json')}

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Больше места <span>для шага</span>",
+    "copy": "Модели с увеличенным беговым полотном",
+    "image": "product-detail/comparison-belt.png",
+    "width": 880,
+    "height": 888,
+    "alt": "Сравнение беговых дорожек с увеличенным полотном",
+    "href": "/catalog?type=treadmills#hs-catalog-products-title",
+    "mobileImage": "product-detail/comparison-belt-mobile.png"
+  },
+  {
+    "title": "Тренировки <span>с наклоном</span>",
+    "copy": "Дорожки с регулировкой угла наклона",
+    "image": "product-detail/comparison-incline.png",
+    "width": 880,
+    "height": 888,
+    "alt": "Тренировка на дорожке с наклоном",
+    "href": "/catalog?type=treadmills#hs-catalog-products-title",
+    "mobileImage": "product-detail/comparison-incline-mobile.png"
+  },
+  {
+    "title": "Похожие <span>модели</span>",
+    "copy": "Беговые дорожки<br>с близкими характеристиками",
+    "image": "product-detail/comparison-similar.png",
+    "width": 880,
+    "height": 888,
+    "alt": "Беговая дорожка в домашнем зале",
+    "href": "/catalog?type=treadmills#hs-catalog-products-title",
+    "mobileImage": "product-detail/comparison-similar-mobile.png"
+  }
+]

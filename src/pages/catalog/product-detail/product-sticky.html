@@ -1,0 +1,28 @@
+<!-- Figma 2:3323, 2:4604. -->
+<div class="hs-product-sticky" data-hs-product-sticky hidden>
+  <div class="hs-wrap">
+    <div class="hs-product-sticky__info">
+      @@if (context.primaryImage) {<img class="hs-product-sticky__photo" src="@@root/img/@@primaryImage" width="72" height="72" alt="" loading="lazy" />}
+      <div class="hs-product-sticky__identity">
+        <strong>@@name</strong>
+        @@if (context.rating) {<a class="hs-plain" href="#hs-product-reviews"><span aria-hidden="true">★★★★★</span> @@rating · @@reviewCount</a>}
+      </div>
+      <div class="hs-product-sticky__price">
+        @@if (context.available) {
+          <strong>@@price</strong>
+          @@if (context.monthly) {<small data-hs-product-monthly>@@if (context.monthlyShort) {<span class="d-md-none">@@monthlyShort</span><span class="d-none d-md-inline">@@monthly</span>}@@if (!context.monthlyShort) {@@monthly}</small>}
+        }
+        @@if (!context.available) {<strong>Нет в наличии</strong>}
+      </div>
+      <div class="hs-product-sticky__actions">
+        @@if (context.available) {
+          <button type="button" class="hs-button" data-hs-product-sticky-personal data-bs-toggle="modal" data-bs-target="#hs-product-one-click"><span class="d-none d-md-inline">Купить в один клик</span><span class="d-md-none">Купить</span></button>
+          <button type="button" class="hs-button hs-product-sticky__cart" data-hs-product-cart="@@id" data-hs-product-sticky-personal aria-label="Добавить в корзину"><img src="@@root/img/featured-products/cart.svg" width="20" height="20" alt="" /></button>
+          <button type="button" class="hs-button" data-hs-product-sticky-business data-bs-toggle="modal" data-bs-target="#hs-product-invoice" hidden>Запросить счёт</button>
+        }
+        @@if (!context.available) {<button type="button" class="hs-button" data-bs-toggle="modal" data-bs-target="#hs-product-preorder">Оформить предзаказ</button>}
+      </div>
+    </div>
+    @@include('pages/catalog/product-detail/product-navigation.html',{"description":"@@description","specs":"@@specs","videoPoster":"@@videoPoster","support":@@support,"reviews":"@@reviews","rating":"@@rating","faq":"@@faq","delivery":@@delivery,"comparison":"@@comparison","placement":"sticky"})
+  </div>
+</div>

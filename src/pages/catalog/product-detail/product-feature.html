@@ -1,0 +1,9 @@
+<article class="hs-product-description__feature">
+  @@if (context.image) {
+  <picture>
+    @@if (context.mobileImage) {<source media="(max-width: 767.98px)" srcset="@@root/img/@@mobileImage" />}
+    <img src="@@root/img/@@image" width="@@width" height="@@height" alt="@@alt" loading="lazy" />
+  </picture>
+  }
+  <div><h3>@@value</h3><h4>@@title</h4><p>@@copy</p></div>
+</article>

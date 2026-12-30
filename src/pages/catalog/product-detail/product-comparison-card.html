@@ -1,0 +1,15 @@
+<article class="hs-formats__card hs-product-comparison__card">
+  <div class="hs-formats__media">
+    <div class="hs-formats__frame">
+      <picture>
+        @@if (context.mobileImage) {<source media="(max-width: 767.98px)" srcset="@@root/img/@@mobileImage" />}
+        <img src="@@root/img/@@image" width="@@width" height="@@height" loading="lazy" alt="@@alt" />
+      </picture>
+    </div>
+  </div>
+  <div class="hs-formats__copy hs-product-comparison__copy">
+    <h3>@@title</h3>
+    <p>@@copy</p>
+    <a class="hs-button hs-button--secondary" href="@@href">Посмотреть модели</a>
+  </div>
+</article>

@@ -1,0 +1,19 @@
+<!-- Figma 84:8442. -->
+<section class="hs-product-section hs-product-reviews" id="hs-product-reviews" aria-labelledby="hs-product-reviews-title">
+  <div class="hs-wrap">
+    <header class="hs-product-section__header">
+      <h2 class="hs-title" id="hs-product-reviews-title">Отзывы о <span class="hs-accent">@@model</span></h2>
+    </header>
+    <div class="hs-product-reviews__layout">
+      @@include('pages/catalog/product-detail/product-review-rating.html',{"rating":"@@rating","ratingBreakdown":"@@ratingBreakdown","reviewCount":"@@reviewCount"})
+      @@if (context.reviews) {
+        <div class="hs-product-reviews__list">
+          <p>Отзывы покупателей</p>
+          @@loop('pages/catalog/product-detail/product-review-card.html','data/product-detail/@@reviews')
+          <button class="hs-button hs-button--secondary w-100" type="button" data-hs-product-more-reviews disabled>Показать больше отзывов</button>
+        </div>
+      }
+    </div>
+    @@if (context.faq) {<a class="hs-button hs-button--secondary hs-product-reviews__questions" href="#hs-product-questions">Перейти к вопросам</a>}
+  </div>
+</section>

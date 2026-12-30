@@ -1,11 +1,13 @@
 <article class="hs-product-card @@if (context.slider) {swiper-slide hs-product-card--slide} @@if (context.editorial) {hs-product-card--editorial} @@if (!context.slider && !context.editorial) {hs-product-card--catalog}@@if (context.featuredBrand && !context.slider) { swiper-slide}@@if (context.homeGymExtra) { hs-home-gym__product--extra}@@if (context.homeGymWide) { hs-home-gym__product--wide}" @@if (context.catalogDemo) {data-hs-catalog-item="@@type" data-hs-catalog-price="@@amount" data-hs-catalog-facets='@@facets'} @@if (context.featuredBrand) {data-hs-featured-brand="@@featuredBrand"}>
+  @@if (context.sku) {<span hidden data-hs-product-sku="@@sku"></span>}
   <img class="hs-product-card__media" src="@@root/img/@@if (!context.catalogDemo) {featured-products/}@@photo" width="309" height="225" alt="" loading="lazy" />
   <div class="hs-product-card__content d-flex flex-column">
     <div class="hs-product-card__details">
-      <h3>@@name</h3>
+      <h3>@@if (context.href) {<a class="hs-plain" href="@@href">@@name</a>}@@if (!context.href) {@@name}</h3>
       <p class="hs-product-card__price">@@price</p>
       <p class="hs-product-card__comparison"><s>@@marketPrice</s> <span>на&nbsp;маркетплейсах</span></p>
     </div>
+    @@if (!context.bundleCard) {
     <div class="hs-product-card__actions d-flex align-items-center">
       <button class="hs-button hs-product-card__buy" type="button" data-bs-toggle="modal" data-bs-target="#hs-buy" data-hs-product="@@product">Купить в&nbsp;1&nbsp;клик</button>
       <button class="hs-button hs-product-card__cart" type="button" aria-label="В корзину — @@name" data-hs-product-cart="@@product">
@@ -13,5 +15,6 @@
         @@if (!context.slider && !context.editorial) {<span class="hs-product-card__cart-label">В&nbsp;корзину</span>}
       </button>
     </div>
+    }
   </div>
 </article>

@@ -1,0 +1,23 @@
+<!-- Figma 84:8222. -->
+<section class="hs-product-section hs-product-specifications" id="hs-product-specs" aria-labelledby="hs-product-specs-title">
+  <div class="hs-wrap">
+    <h2 class="hs-title" id="hs-product-specs-title">Характеристики <span class="hs-accent">@@model</span></h2>
+    <div class="hs-product-specifications__groups">@@loop('pages/catalog/product-detail/product-spec-group.html','data/product-detail/@@specs')</div>
+    @@if (context.packageSpecs || context.includedItems) {
+      <div class="hs-product-specifications__package" id="hs-product-package">
+        @@if (context.packageSpecs) {
+          <div>
+            <p>Доставка и размещение</p><h3>Информация об упаковке</h3>
+            <dl>@@loop('pages/catalog/product-detail/product-spec.html','data/product-detail/@@packageSpecs')</dl>
+          </div>
+        }
+        @@if (context.includedItems) {
+          <div>
+            <h3>Комплектация</h3>
+            <ul class="hs-product-specifications__contents list-unstyled">@@loop('pages/catalog/product-detail/product-list-item.html','data/product-detail/@@includedItems')</ul>
+          </div>
+        }
+      </div>
+    }
+  </div>
+</section>

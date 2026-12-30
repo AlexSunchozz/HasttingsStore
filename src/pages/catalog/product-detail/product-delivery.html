@@ -1,0 +1,31 @@
+<!-- Figma 84:8364. -->
+<section class="hs-product-section hs-product-delivery" id="hs-product-delivery" aria-labelledby="hs-product-delivery-title">
+  <div class="hs-wrap">
+    <h2 class="hs-title" id="hs-product-delivery-title">Доставка <span class="hs-accent">и самовывоз</span></h2>
+    <div class="hs-product-delivery__layout">
+      <div class="hs-product-delivery__details">
+        @@if (context.storageImage) {<img class="hs-product-delivery__photo" src="@@root/img/@@storageImage" width="768" height="512" alt="@@storageImageAlt" loading="lazy" />}
+        <article><h3>Москва и МО</h3><p>Доставим заказ собственными силами по Москве и Московской области. Для отдельных товаров <br class="d-lg-none" />и категорий возможна бесплатная доставка <br class="d-none d-md-inline d-lg-none" />по Москве. Точные условия менеджер уточнит при подтверждении заказа.</p></article>
+        <article><h3>Доставка по России</h3><p>Подберём подходящий вариант по цене и срокам. Стоимость и дату рассчитаем по адресу и составу заказа.</p><button class="hs-button" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-delivery-request">Рассчитать доставку</button></article>
+        <article class="hs-product-delivery__return"><h3>Получение и возврат</h3><p>При получении проверьте упаковку и комплектность. Порядок обращения <br class="d-lg-none" />по возврату собран на отдельной странице.</p><a href="/buyers/return">Условия возврата</a></article>
+        <article class="hs-product-delivery__carry"><h3>Подъём на этаж</h3><p>Укажите этаж, наличие и размеры лифта. Менеджер согласует возможность <br class="d-lg-none" />и стоимость подъёма с учётом упаковки.</p></article>
+      </div>
+      <div class="hs-product-delivery__pickup">
+        <article id="hs-product-showroom">
+          <header>
+            <h3>Шоурум Hasttings в Москве</h3>
+            <p class="hs-product-delivery__address"><img src="@@root/img/header/pin.svg" width="24" height="24" alt="" /><span class="hs-product-delivery__address-short">Кировоградская, 11 к1</span><span class="hs-product-delivery__address-full">Кировоградская, 11, корпус 1</span></p>
+          </header>
+          <p class="hs-product-delivery__pill">Самовывоз сегодня бесплатно</p>
+          @@include('sections/showroom-map/showroom-map.html',{"modifier":"hs-product-delivery__map"})
+          <div class="hs-product-delivery__schedule">
+            <strong>График работы</strong>
+            <dl><div><dt>Будни</dt><dd>09:00–19:00</dd></div><div><dt>Выходные дни</dt><dd>Не работаем</dd></div></dl>
+          </div>
+          <p>Перед поездкой уточните, представлена ли @@model для тест-драйва и доступна ли выдача заказа <br class="d-md-none d-lg-inline d-xl-none" />по этому адресу.</p>
+        </article>
+        <a class="hs-button hs-button--secondary" href="/buyers/delivery">Все условия доставки</a>
+      </div>
+    </div>
+  </div>
+</section>

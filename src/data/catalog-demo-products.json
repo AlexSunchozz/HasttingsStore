@@ -286,5 +286,12 @@
     "name": "Беговая дорожка Spirit Run T80", "photo": "movement/cardio.webp",
     "price": "73&nbsp;440&#8201;₽", "marketPrice": "82&nbsp;250&#8201;₽", "type": "treadmills", "amount": 73440,
     "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Spirit\",\"purpose\":\"Для дома\",\"availability\":\"В наличии\",\"rating\":[\"Только с отзывами\"],\"offers\":[\"Со скидкой\"],\"weight\":160,\"treadmills-max-weight\":\"от 150 кг\",\"treadmills-incline\":\"С регулировкой\",\"treadmills-folding\":\"Нескладная\",\"treadmills-display\":\"Сенсорный\",\"treadmills-pulse\":\"Совместимость с нагрудным датчиком\",\"treadmills-speed-band\":\"от 20 км/ч\",\"treadmills-speed\":25,\"treadmills-belt-length\":150,\"treadmills-belt-width\":54}"
+  },
+  {
+    "catalogDemo": true, "slider": false, "product": "hasttings-evok",
+    "name": "Беговая дорожка Hasttings Evok", "photo": "product-detail/evok.png",
+    "href": "/catalog/hasttings-evok", "sku": "OMA-1016EB",
+    "price": "34&nbsp;900&nbsp;₽", "marketPrice": "38&nbsp;940&nbsp;₽", "type": "treadmills", "amount": 34900,
+    "facets": "{\"category\":\"Домашнее оборудование\",\"brand\":\"Hasttings\",\"purpose\":\"Для дома\",\"availability\":[\"В наличии\"],\"treadmills-max-weight\":\"до 110 кг\",\"treadmills-incline\":\"Без регулировки\",\"treadmills-folding\":\"Складная\",\"treadmills-speed\":14,\"treadmills-belt-length\":122,\"treadmills-belt-width\":45}"
   }
 ]

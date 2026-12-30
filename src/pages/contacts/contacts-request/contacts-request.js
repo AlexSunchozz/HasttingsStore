@@ -11,18 +11,26 @@ export default function initContactsRequest() {
     const acceptedFormats = extensionLabels.slice(0, -1).join(', ') + ' или ' + extensionLabels.at(-1);
 
     const updateAttachment = () => {
-      const file = attachment.files[0];
+      const files = [...attachment.files];
+      const isReview = attachment.hasAttribute('data-hs-review-media');
+      const photos = files.filter((file) => /\.(jpe?g|png|webp)$/i.test(file.name));
+      const videos = files.filter((file) => /\.(mp4|mov)$/i.test(file.name));
+      const videoLimit = Number(attachment.dataset.hsVideoMaxBytes);
       let error = '';
-      if (file && !extensions.some((extension) => file.name.toLowerCase().endsWith(extension))) {
+      if (files.some((file) => !extensions.some((extension) => file.name.toLowerCase().endsWith(extension)))) {
         error = `Выберите файл ${acceptedFormats}.`;
-      } else if (file && file.size > maxAttachmentSize) {
+      } else if (isReview && (photos.length > 5 || videos.length > 1)) {
+        error = 'Можно добавить до 5 фотографий и одного видео.';
+      } else if ((isReview ? photos : files).some((file) => file.size > maxAttachmentSize)) {
         error = 'Размер файла превышает 10 МБ.';
+      } else if (isReview && videoLimit > 0 && videos.some((file) => file.size > videoLimit)) {
+        error = 'Видео превышает допустимый размер.';
       }
 
       attachment.setCustomValidity(error);
       if (error) attachment.setAttribute('aria-invalid', 'true');
       else attachment.removeAttribute('aria-invalid');
-      status.textContent = error || file?.name || '';
+      status.textContent = error || files.map((file) => file.name).join(', ');
     };
 
     attachment.addEventListener('change', updateAttachment);

@@ -1,0 +1,14 @@
+<!-- Figma 84:8416. -->
+<section class="hs-product-section hs-product-support" id="hs-product-support" aria-labelledby="hs-product-support-title">
+  <div class="hs-wrap">
+    <h2 class="hs-title" id="hs-product-support-title">Поддержка <span class="hs-accent">после покупки</span></h2>
+    <ul class="hs-product-support__cards list-unstyled">
+      <li id="hs-product-instructions">
+        @@include('ui/benefit-card/benefit-card.html',{"standalone":true,"icon":"product-detail/manual.svg","title":"Инструкция и запуск","copy":"Изучите порядок подготовки дорожки, настройки и безопасного использования. При вопросах обратитесь за консультацией."})
+        <a data-hs-product-instruction @@if (context.instructionHref) {href="@@instructionHref" download}@@if (!context.instructionHref) {aria-disabled="true"}>Скачать инструкцию @@model</a>
+      </li>
+      <li>@@include('ui/benefit-card/benefit-card.html',{"standalone":true,"icon":"product-detail/guarantee.svg","title":"Официальная гарантия","copy":"Гарантия производителя с условиями для отдельных узлов. Сроки и порядок обращения указаны в гарантийных документах.","action":"Условия гарантии","href":"/buyers/warranty"})</li>
+      <li>@@include('ui/benefit-card/benefit-card.html',{"standalone":true,"icon":"product-detail/service.svg","title":"Сервисное обслуживание","copy":"Поможем разобраться с работой тренажёра и порядком сервисного обращения. Для заявки подготовьте модель, серийный номер и описание вопроса.","action":"Обратиться в сервис","href":"/contacts#hs-contacts-request"})</li>
+    </ul>
+  </div>
+</section>

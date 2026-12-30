@@ -1,5 +1,5 @@
 <!-- Figma: 125:2632 (390), 125:2578 (576), 125:2551 (768), 125:2524 (992), 125:2497 (1200), 125:2443 (1440). -->
-<section class="hs-equipment-selection@@if (typeof spirit !== 'undefined') { hs-equipment-selection--spirit}@@if (context.callback) { hs-equipment-selection--professional}" @@if (typeof spirit !== 'undefined') {id="hs-spirit-selection"} aria-labelledby="hs-equipment-selection-title">
+<section class="hs-equipment-selection@@if (typeof spirit !== 'undefined') { hs-equipment-selection--spirit}@@if (context.callback) { hs-equipment-selection--professional}@@if (context.productBusiness) { hs-equipment-selection--product}" @@if (typeof spirit !== 'undefined') {id="hs-spirit-selection"} aria-labelledby="hs-equipment-selection-title">
   <div class="hs-wrap hs-equipment-selection__inner">
     <div class="hs-equipment-selection__intro@@if (typeof spirit !== 'undefined') { hs-contacts-request__intro} d-flex flex-column">
       @@if (typeof spirit !== 'undefined') {
@@ -7,15 +7,16 @@
       }
       @@if (context.callback) {<p class="hs-professional__callback-label">Можно начать с&nbsp;разговора</p>}
       <h2 class="hs-title" id="hs-equipment-selection-title">
-        @@if (typeof spirit === 'undefined' && !context.callback) {
+        @@if (typeof spirit === 'undefined' && !context.callback && !context.productBusiness) {
           <span>Подберём оборудование</span> <span class="hs-accent">или&nbsp;спроектируем зал</span>
         }
         @@if (typeof spirit !== 'undefined') {
           Поможем подобрать тренажер <span class="hs-accent">Spirit Fitness</span>
         }
         @@if (context.callback) {Какое оборудование ищете?}
+        @@if (context.productBusiness) {Ищете оборудование <span class="hs-accent">для&nbsp;бизнеса?</span>}
       </h2>
-      @@if (typeof spirit === 'undefined' && !context.callback) {
+      @@if (typeof spirit === 'undefined' && !context.callback && !context.productBusiness) {
         <p>Блог о&nbsp;тренажёрах, тренировках и&nbsp;оборудовании.</p>
       }
       @@if (context.callback) {
@@ -26,7 +27,20 @@
         <p><a class="hs-plain" href="tel:+74993021590">+7&nbsp;(499)&nbsp;302-15-90</a></p>
         @@include('pages/contacts/contacts-messengers.html',{"light":true,"size":"24"})
       }
+      @@if (context.productBusiness) {
+        <p>Подберём оборудование для&nbsp;фитнес-клуба, реабилитационного центра, клиники, спортивного или&nbsp;другого специализированного учреждения. Учтём задачи, площадь, состав оборудования и&nbsp;условия поставки.</p>
+        <a href="/professional-equipment">Профессиональное оборудование</a>
+      }
     </div>
+    @@if (context.productBusiness) {
+      <!-- Figma 84:8534, 84:9721. Оригинальный PNG, подсветка задана у секции. -->
+      <img class="hs-equipment-selection__product-photo" src="@@root/img/product-detail/business-equipment.png" width="635" height="464" alt="" loading="lazy" />
+      <aside class="hs-equipment-selection__expert">
+        @@include('pages/professional-equipment/professional-expert.html')
+        <button class="hs-button w-100" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-manager">Написать менеджеру</button>
+      </aside>
+    }
+    @@if (!context.productBusiness) {
     <form class="hs-equipment-selection__form@@if (typeof spirit !== 'undefined') { hs-contacts-request__form} d-flex flex-column" data-hs-form="@@if (context.callback) {professional-callback}@@if (!context.callback) {equipment-selection}" method="post">
       <div class="hs-equipment-selection__contacts d-flex flex-column flex-md-row">
         @@if (typeof spirit !== 'undefined') {<label class="hs-equipment-selection__field">Имя *}
@@ -61,7 +75,7 @@
       }
       <div class="hs-equipment-selection__actions d-flex align-items-center">
         <button type="submit" class="hs-button hs-equipment-selection__submit">@@if (context.callback) {Пусть менеджер позвонит}@@if (!context.callback) {Подобрать оборудование}</button>
-        @@if (typeof spirit === 'undefined' && !context.callback) {
+        @@if (typeof spirit === 'undefined' && !context.callback && !context.productBusiness) {
         <div class="hs-equipment-selection__messengers d-none d-md-flex gap-2">
           <a class="hs-plain" data-hs-link><img src="@@root/img/header/max.svg" width="24" height="24" alt="MAX" loading="lazy" /></a>
           <a class="hs-plain" data-hs-link><img src="@@root/img/header/telegram.svg" width="24" height="24" alt="Telegram" loading="lazy" /></a>
@@ -69,6 +83,7 @@
         }
       </div>
     </form>
+    }
     @@if (context.callback) {@@include('pages/professional-equipment/professional-expert.html')}
   </div>
 </section>

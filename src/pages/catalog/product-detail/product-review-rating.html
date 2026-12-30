@@ -1,0 +1,15 @@
+<aside class="hs-product-review-rating" aria-label="Рейтинг товара">
+  @@if (context.rating) {
+    <div class="hs-product-review-rating__headline">
+      <p class="hs-product-review-rating__value"><strong>@@rating</strong><span> / 5</span></p>
+      <p class="hs-product-review-rating__stars" aria-hidden="true">★★★★★</p>
+    </div>
+    <p class="hs-product-review-rating__count">@@reviewCount на маркетплейсах</p>
+    @@if (context.ratingBreakdown) {
+      <ul class="list-unstyled">
+        @@loop('pages/catalog/product-detail/product-review-rating-row.html','data/product-detail/@@ratingBreakdown')
+      </ul>
+    }
+  }
+  <button class="hs-button hs-button--secondary" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-review">Оставить отзыв</button>
+</aside>

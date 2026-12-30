@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="459" height="758" viewBox="0 0 459 758" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2087328384" opacity="0.8">
+<g id="Decoration / Ellipse" filter="url(#filter0_f_0_21)">
+<ellipse cx="229.5" cy="379" rx="129.5" ry="279" fill="white" fill-opacity="0.2"/>
+</g>
+<g id="Decoration / Ellipse_2" filter="url(#filter1_f_0_21)">
+<ellipse cx="251.497" cy="413.001" rx="79.5" ry="171" fill="url(#paint0_radial_0_21)" fill-opacity="0.2"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_21" x="0" y="0" width="459" height="758" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_0_21"/>
+</filter>
+<filter id="filter1_f_0_21" x="71.9967" y="142.001" width="359" height="542" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_0_21"/>
+</filter>
+<radialGradient id="paint0_radial_0_21" cx="0" cy="0" r="1" gradientTransform="matrix(6.27632 -133.5 62.0658 13.5 251.497 413.001)" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#999999"/>
+</radialGradient>
+</defs>
+</svg>

@@ -1,0 +1,5 @@
+<div class="hs-product-purchase__price">
+  @@if (context.stock) {<p class="hs-product-purchase__stock">@@stock</p>}
+  <strong>@@price</strong>
+  @@if (context.marketPrice) {<p><s>@@marketPrice</s> <span>цена на маркетплейсах</span></p>}
+</div>

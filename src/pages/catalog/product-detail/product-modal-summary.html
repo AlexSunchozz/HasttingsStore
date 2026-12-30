@@ -1,0 +1,10 @@
+<div class="hs-product-modal__summary">
+  <img data-hs-product-form-image width="72" height="72" alt="" loading="lazy" hidden />
+  <div>
+    @@if (!context.success) {<small data-hs-product-form-sku></small>}
+    <strong data-hs-product-form-name></strong>
+    @@if (showPackage === "yes") {<small data-hs-product-form-package hidden></small>}
+    @@if (context.success) {<small>Количество: <span data-hs-product-invoice-quantity></span> шт.<br />Счёт отправим на указанную почту.</small>}
+  </div>
+  @@if (showQuantity === "yes") {@@include('ui/quantity/quantity.html',{"name":"quantity"})}
+</div>

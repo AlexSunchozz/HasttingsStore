@@ -1,0 +1,24 @@
+[
+  {
+    "image": "product-detail/evok.png",
+    "width": 1200,
+    "height": 720,
+    "alt": "Беговая дорожка Hasttings Evok в рабочем положении",
+    "badge": "Для дома",
+    "first": true
+  },
+  {
+    "image": "product-detail/gallery-folded.png",
+    "width": 1200,
+    "height": 800,
+    "alt": "Дека и сложенные поручни беговой дорожки Hasttings Evok",
+    "badge": "Для дома"
+  },
+  {
+    "image": "product-detail/console.png",
+    "width": 1200,
+    "height": 800,
+    "alt": "Панель управления беговой дорожки Hasttings Evok",
+    "badge": "Для дома"
+  }
+]

@@ -1,0 +1,72 @@
+<!-- Figma 2:2951, 2:3138. -->
+<div class="offcanvas offcanvas-end hs-cart" id="hs-cart" tabindex="-1" aria-labelledby="hs-cart-title" data-hs-cart>
+  <div class="offcanvas-header hs-cart__header">
+    <div>
+      <p data-hs-cart-progress>Шаг 1 из&nbsp;2</p>
+      <h2 id="hs-cart-title" tabindex="-1" data-hs-cart-heading>Корзина</h2>
+    </div>
+    <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Закрыть корзину"></button>
+  </div>
+  <div class="offcanvas-body">
+    <section class="hs-cart__step" data-hs-cart-step="1">
+      <p data-hs-cart-empty>Корзина пока пуста.</p>
+      <ul class="hs-cart__items list-unstyled" data-hs-cart-items></ul>
+      <div class="hs-cart__total" data-hs-cart-summary hidden>
+        <p><strong>Итого за&nbsp;товары</strong><strong data-hs-cart-total></strong></p>
+        <p>Стоимость и&nbsp;сроки доставки менеджер уточнит по&nbsp;вашему адресу.</p>
+      </div>
+      <div class="hs-cart__footer">
+        <section class="hs-cart__summary" aria-labelledby="hs-cart-how">
+          <h3 id="hs-cart-how">Как&nbsp;оформляется заказ?</h3>
+          <p>Отправьте корзину менеджеру. Он&nbsp;проверит наличие, рассчитает доставку, согласует детали и&nbsp;поможет оформить покупку. Регистрация не&nbsp;нужна.</p>
+        </section>
+        <div class="hs-cart__actions">
+          <button class="hs-button" type="button" data-hs-cart-next disabled>Отправить корзину менеджеру</button>
+          <button class="hs-button hs-button--secondary" type="button" data-bs-dismiss="offcanvas">Продолжить покупки</button>
+        </div>
+        <p class="hs-cart__hint">Доставка рассчитывается отдельно. Итоговую сумму подтвердит менеджер.</p>
+      </div>
+    </section>
+    <section class="hs-cart__step" data-hs-cart-step="2" hidden>
+      <div class="hs-cart__intro">
+        <h3>Отправить корзину менеджеру</h3>
+        <p>Оставьте телефон&nbsp;— менеджер свяжется с&nbsp;вами, уточнит доставку и&nbsp;оформит заказ.</p>
+      </div>
+      <section class="hs-cart__summary" aria-label="Ваш заказ">
+        <h3>Ваш заказ</h3>
+        <ul class="hs-cart__order list-unstyled" data-hs-cart-order></ul>
+        <p class="hs-cart__order-total" data-hs-cart-order-total><strong>Итого за&nbsp;товары</strong><strong data-hs-cart-total></strong></p>
+      </section>
+      <form class="hs-cart__form" data-hs-form="cart-request">
+        <input type="hidden" name="items" />
+        <div class="hs-cart__contacts">
+          <label>Имя <input class="form-control" name="name" autocomplete="name" placeholder="Имя" /></label>
+          <label>Телефон * @@include('ui/form-phone/form-phone.html',{"required":true})</label>
+        </div>
+        <label>Комментарий <textarea class="form-control" name="comment" rows="3" placeholder="Город доставки, удобное время звонка или другие пожелания"></textarea></label>
+        <div class="hs-cart__footer">
+          @@include('layout/form-consents.html',{"id":"cart-request","checkClass":"","groupClass":""})
+          <div class="hs-cart__actions">
+            <button class="hs-button" type="submit">Отправить заявку</button>
+            <button class="hs-button hs-button--secondary" type="button" data-hs-cart-back>Назад</button>
+          </div>
+        </div>
+      </form>
+    </section>
+    <p class="visually-hidden" role="status" data-hs-cart-status></p>
+  </div>
+  <template data-hs-cart-row>
+    <li class="hs-cart__item">
+      <img width="72" height="72" alt="" data-hs-cart-image />
+      <div class="hs-cart__item-details">
+        <small data-hs-cart-sku></small>
+        <strong data-hs-cart-name></strong>
+        <span data-hs-cart-price></span>
+      </div>
+      <div class="hs-cart__actions hs-cart__actions--row">
+        @@include('ui/quantity/quantity.html',{"name":"quantity"})
+        <button class="hs-plain" type="button" data-hs-cart-remove>Удалить</button>
+      </div>
+    </li>
+  </template>
+</div>

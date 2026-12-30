@@ -1,0 +1,10 @@
+<!-- Figma 84:8535. Вариант карточек «Выберите свой формат» со ссылками на подборки. -->
+<section class="hs-product-section hs-product-comparison" id="hs-product-comparison" aria-labelledby="hs-product-comparison-title">
+  <div class="hs-wrap">
+    <header class="hs-product-section__header">
+      <h2 class="hs-title" id="hs-product-comparison-title">Сравните <span class="hs-accent">с другими дорожками</span></h2>
+      <a class="hs-button hs-button--secondary" href="/catalog?type=treadmills#hs-catalog-products-title">Все беговые дорожки</a>
+    </header>
+    <div class="hs-product-comparison__cards">@@loop('pages/catalog/product-detail/product-comparison-card.html','data/product-detail/@@comparison')</div>
+  </div>
+</section>

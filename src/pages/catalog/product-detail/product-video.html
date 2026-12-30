@@ -1,0 +1,14 @@
+<!-- Figma 84:8137. Общие кнопка и Bootstrap Modal из видеоблоков проекта. -->
+<section class="hs-product-section hs-product-video" id="hs-product-video" aria-labelledby="hs-product-video-title">
+  <div class="hs-wrap hs-product-video__layout">
+    <div class="hs-product-video__media">
+      <img src="@@root/img/@@videoPoster" width="532" height="319" alt="@@videoAlt" loading="lazy" />
+      <button class="hs-plain" type="button" data-bs-toggle="modal" data-bs-target="#hs-product-video-modal" aria-label="Смотреть видеообзор">@@include('ui/video-play/video-play.html')</button>
+    </div>
+    <div class="hs-product-video__copy">
+      <header><p>Посмотрите перед покупкой</p><h2 class="hs-title" id="hs-product-video-title">Дорожка в работе</h2></header>
+      <p>@@videoCopy</p>
+      @@if (context.delivery) {<a class="hs-button hs-button--secondary" href="#hs-product-showroom">Оценить модель в шоуруме</a>}
+    </div>
+  </div>
+</section>

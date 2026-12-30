@@ -1,0 +1,4 @@
+<div class="swiper-slide hs-product-gallery__slide" data-hs-product-photo>
+  <img src="@@root/img/@@image" width="@@width" height="@@height" alt="@@alt" @@if (context.first) {data-hs-cart-product-image fetchpriority="high"}@@if (!context.first) {loading="lazy"} />
+  @@if (context.badge) {<span>@@badge</span>}
+</div>
