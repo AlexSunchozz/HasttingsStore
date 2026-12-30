@@ -1,5 +1,8 @@
 .hs-modal {
   --bs-modal-width: 439px;
+  &, .modal-body, textarea {
+    scrollbar-width: thin;
+  }
   &__card {
     border: none;
     border-radius: 16px;
