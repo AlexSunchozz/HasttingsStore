@@ -1,4 +1,4 @@
-<section class="hs-contacts-request hs-wrap@@if (variant !== 'contacts') { hs-contacts-request--@@variant}" id="hs-@@requestId" tabindex="-1" aria-labelledby="hs-@@requestId-title">
+<section class="hs-contacts-request hs-wrap@@if (variant !== 'contacts') { hs-contacts-request--@@variant}" id="hs-@@requestId" @@if (variant !== 'contacts') {tabindex="-1" }aria-labelledby="hs-@@requestId-title">
   <div class="hs-contacts-request__intro@@if (variant === 'selection' || variant === 'professional') { hs-contacts-request__intro--treadmill}">
     @@if (variant !== 'rehabilitation-expert') {@@include('pages/contacts/contacts-request/contacts-request-photo.html')}
     @@if (variant === 'rehabilitation-expert') {

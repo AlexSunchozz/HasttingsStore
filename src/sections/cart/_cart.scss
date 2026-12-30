@@ -74,6 +74,8 @@
 
   &__item-details, &__summary, &__intro { display: grid; gap: 8px; min-width: 0; }
   &__item-details { align-content: center; gap: 4px; @include text(small); }
+  // У позиций без фото описание занимает и колонку миниатюры.
+  &__item-details:first-child { grid-column: 1 / span 2; }
   &__item-details [data-hs-cart-price] { @include text(price); }
   &__item-details small { @include text(caption); color: $secondary-text; }
   &__hint { color: $secondary-text; @include text(small); }
@@ -104,6 +106,9 @@
     display: flex;
     align-items: center;
     flex-wrap: wrap;
+  }
+  @include media-breakpoint-down(sm) {
+    &__item-details:first-child + &__actions--row { grid-column: 1 / -1; }
   }
   &__actions--row [data-hs-cart-remove] {
     display: flex;
